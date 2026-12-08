@@ -19,7 +19,9 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH = os.path.join(ROOT, "index.html")
-D = datetime.date.today().isoformat()
+_now = datetime.datetime.now(datetime.timezone.utc)
+D = _now.date().isoformat()                 # data-added: the day a card was added
+NOW = _now.strftime("%Y-%m-%dT%H:%M")       # data-updated: last real change (UTC), used by "Newest first"
 
 # section id -> data-cat of the cards that live in it
 SECTIONS = {"chunks": "chunk", "words": "word", "phrases": "phrase", "sentences": "sentence",
@@ -60,7 +62,7 @@ def card(cat, hw, zh, core, exs, note=None, added=None):
     assert cat in SECTIONS.values(), cat
     lis = "\n".join(f"          <li>{e}</li>" for e in exs)
     n = f'\n        <p class="note">{note}</p>' if note else ""
-    return f'''      <article class="card" data-cat="{cat}" data-added="{added or D}">
+    return f'''      <article class="card" data-cat="{cat}" data-added="{added or D}" data-updated="{NOW}">
         <div class="card-h"><h3 class="hw">{hw}</h3><span class="badge b-{cat}">{cat}</span></div>
         <p class="zh">{zh}</p>
         <p class="core">{core}</p>
@@ -74,7 +76,7 @@ def card(cat, hw, zh, core, exs, note=None, added=None):
 
 def cluster(hw, zh, core, groups, note, added=None):
     """groups = [(heading, [(english, chinese), ...]), ...]"""
-    return (f'''      <article class="card" data-cat="cluster" data-added="{added or D}">
+    return (f'''      <article class="card" data-cat="cluster" data-added="{added or D}" data-updated="{NOW}">
         <div class="card-h"><h3 class="hw">{hw}</h3><span class="badge b-cluster">cluster</span></div>
         <p class="zh">{zh}</p>
         <p class="core">{core}</p>
@@ -103,13 +105,25 @@ def find_card(html, hw):
     return ms[0]
 
 
-def edit_card(html, hw, add_note=None, add_ex=None, tr=None):
+def touch(blk):
+    """Set data-updated on a card block to now, keeping data-added as it is."""
+    head = blk[:blk.index('>')]
+    if 'data-updated="' in head:
+        new = re.sub(r'data-updated="[^"]*"', f'data-updated="{NOW}"', head, count=1)
+    else:
+        new = head + f' data-updated="{NOW}"'
+    return new + blk[len(head):]
+
+
+def edit_card(html, hw, add_note=None, add_ex=None, tr=None, touched=True):
     """Append to a card's note, add examples, or attach Chinese translations to examples.
 
     tr = [(exact text that ends an <li>, chinese), ...]
+    touched=True marks the card as updated now, so it shows up under "Newest first".
+    Pass touched=False for changes that are not new content (cross-references, typo fixes).
     """
     m = find_card(html, hw)
-    blk = m.group(0)
+    blk = touch(m.group(0)) if touched else m.group(0)
     for frag, zh in (tr or []):
         k = frag + "</li>"
         assert blk.count(k) == 1, (hw, frag)
@@ -131,4 +145,4 @@ def edit_card(html, hw, add_note=None, add_ex=None, tr=None):
 
 def see(html, hw, txt):
     """Add a cross-reference sentence to a card's note: see(html, "splinter", "tweezers 卡")."""
-    return edit_card(html, hw, add_note=" 另见 " + txt + "。")
+    return edit_card(html, hw, add_note=" 另见 " + txt + "。", touched=False)

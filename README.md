@@ -6,9 +6,9 @@ Open `index.html` in a browser, or serve the repo with GitHub Pages. It has no b
 
 ## Using the page
 
-- **Search** matches every word you type, in any order, across headwords, Chinese, examples and notes. Curly and straight apostrophes are treated as the same. A date such as `2026-12-08` finds the cards added that day. Press `Esc` to clear the search.
+- **Search** matches every word you type, in any order, across headwords, Chinese, examples and notes. Curly and straight apostrophes are treated as the same. A date such as `2026-12-08` finds the cards added or updated that day. Press `Esc` to clear the search.
 - **Category chips** filter to one section. The number on each chip is how many cards match the current search.
-- **Sort** switches between browsing by category and one list ordered by date added (newest or oldest first).
+- **Sort** switches between browsing by category and one list by date. "Newest first" orders cards by their last real change, so a card that was just expanded comes up with the new ones; its date tag reads `2026-11-25 · 更新 2026-12-08`. "Oldest first" uses the date added.
 - **另见 links**: card names in "另见 … 卡 / cluster" notes are clickable and jump to that card.
 - **The URL keeps state.** `#q=hold%20back&f=chunk&s=new` reopens a search, filter and sort; `#c-tweezers` opens one card. Both are shareable.
 - **Theme button** cycles Auto → Light → Dark. The choice is remembered in this browser.
@@ -35,7 +35,7 @@ tools/check.py  integrity check (also runs on GitHub on every push)
 ### A card
 
 ```html
-<article class="card" data-cat="word" data-added="2026-12-08">
+<article class="card" data-cat="word" data-added="2026-12-08" data-updated="2026-12-08T15:21">
   <div class="card-h"><h3 class="hw">tweezers <span class="ph">/ˈtwiːzəz/ n.</span></h3><span class="badge b-word">word</span></div>
   <p class="zh">镊子</p>
   <p class="core">A small two-pronged tool for picking up tiny things.</p>
@@ -48,7 +48,8 @@ tools/check.py  integrity check (also runs on GitHub on every push)
 
 Rules the page relies on:
 
-- `data-cat` must match the section the card sits in. `data-added` is `YYYY-MM-DD`.
+- `data-cat` must match the section the card sits in. `data-added` is `YYYY-MM-DD`, the day the card was added, and never changes.
+- `data-updated` (`YYYY-MM-DDTHH:MM`, UTC) is the last time the card got new content. `card()`, `cluster()` and `edit_card()` set it; `see()` and `edit_card(..., touched=False)` leave it alone, because a cross-reference or a typo fix isn't new content. Cards untouched since the first import don't have it.
 - Headwords are unique. A cross-reference is written as `另见 <headword> 卡` (or `cluster`). Several targets are separated by `、`. The name must match the start of the target's headword up to a ` · `, ` / ` or `(`.
 - Clusters use `<div class="map">` with `<div class="mg"><h4>…</h4><div class="row"><b>en</b><span>中文</span></div>…</div>` instead of `<ul class="ex">`.
 - New cards go at the **top** of their section. The page shows each section newest-first anyway.

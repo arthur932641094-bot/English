@@ -57,6 +57,12 @@ for m in cards:
         err(f"line {line}: {hw!r} has no data-added date")
     elif not re.fullmatch(r"\d{4}-\d{2}-\d{2}", added.group(1)):
         err(f"line {line}: {hw!r} has a malformed date {added.group(1)!r}")
+    upd = re.search(r'data-updated="([^"]*)"', attrs)
+    if upd:
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", upd.group(1)):
+            err(f"line {line}: {hw!r} has a malformed data-updated {upd.group(1)!r}")
+        elif added and upd.group(1)[:10] < added.group(1):
+            err(f"line {line}: {hw!r} data-updated is earlier than data-added")
     badge = re.search(r'<span class="badge b-([a-z]+)">', body)
     if cat and badge and badge.group(1) != cat.group(1):
         err(f"line {line}: {hw!r} badge b-{badge.group(1)} does not match data-cat {cat.group(1)}")
