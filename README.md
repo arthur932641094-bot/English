@@ -1,0 +1,78 @@
+# Arthur's English Notebook
+
+A personal English vocabulary notebook in a single static page, `index.html`. It holds words, phrasal verbs, phrases, sentences, grammar, Aussie slang and word clusters. Each card gives a Chinese feel for the word, a plain-English core meaning, and real examples.
+
+Open `index.html` in a browser, or serve the repo with GitHub Pages. It has no build step and no dependencies.
+
+## Using the page
+
+- **Search** matches every word you type, in any order, across headwords, Chinese, examples and notes. Curly and straight apostrophes are treated as the same. A date such as `2026-12-08` finds the cards added that day. Press `Esc` to clear the search.
+- **Category chips** filter to one section. The number on each chip is how many cards match the current search.
+- **Sort** switches between browsing by category and one list ordered by date added (newest or oldest first).
+- **另见 links**: card names in "另见 … 卡 / cluster" notes are clickable and jump to that card.
+- **The URL keeps state.** `#q=hold%20back&f=chunk&s=new` reopens a search, filter and sort; `#c-tweezers` opens one card. Both are shareable.
+- **Theme button** cycles Auto → Light → Dark. The choice is remembered in this browser.
+
+## File layout
+
+```
+index.html
+  <head>        meta, favicon, theme bootstrap, all CSS
+  header.cover  title, entry count, last-updated date (both filled in by the script)
+  nav.filter    search, category chips, sort select, result count, theme button
+  section#chunks    data-sec="chunk"
+  section#words     data-sec="word"
+  section#phrases   data-sec="phrase"
+  section#sentences data-sec="sentence"
+  section#grammar   data-sec="grammar"
+  section#slang     data-sec="slang"
+  section#clusters  data-sec="cluster"
+  <script>      search, filters, sort, 另见 links, URL state, theme
+tools/lib.py    helpers for adding / editing cards
+tools/check.py  integrity check (also runs on GitHub on every push)
+```
+
+### A card
+
+```html
+<article class="card" data-cat="word" data-added="2026-12-08">
+  <div class="card-h"><h3 class="hw">tweezers <span class="ph">/ˈtwiːzəz/ n.</span></h3><span class="badge b-word">word</span></div>
+  <p class="zh">镊子</p>
+  <p class="core">A small two-pronged tool for picking up tiny things.</p>
+  <ul class="ex">
+    <li>Grab the <b class="t">tweezers</b> and pull the splinter out. <span class="cjk">拿镊子把刺夹出来。</span></li>
+  </ul>
+  <p class="note">另见 splinter 卡。</p>
+</article>
+```
+
+Rules the page relies on:
+
+- `data-cat` must match the section the card sits in. `data-added` is `YYYY-MM-DD`.
+- Headwords are unique. A cross-reference is written as `另见 <headword> 卡` (or `cluster`). Several targets are separated by `、`. The name must match the start of the target's headword up to a ` · `, ` / ` or `(`.
+- Clusters use `<div class="map">` with `<div class="mg"><h4>…</h4><div class="row"><b>en</b><span>中文</span></div>…</div>` instead of `<ul class="ex">`.
+- New cards go at the **top** of their section. The page shows each section newest-first anyway.
+
+## Adding cards
+
+```python
+import sys; sys.path.insert(0, "tools")
+from lib import *
+
+html = load()
+html = insert_top(html, "words", card(
+    "word", 'tweezers <span class="ph">/ˈtwiːzəz/ n.</span>', "镊子",
+    "A small two-pronged tool for picking up tiny things.",
+    [f"Grab the {T('tweezers')} and pull the splinter out." + cjk("拿镊子把刺夹出来。")],
+    note="另见 splinter 卡。"))
+html = see(html, "splinter", "tweezers 卡")      # add the link back
+save(html)
+```
+
+Then check and commit:
+
+```
+python3 tools/check.py && git add index.html && git commit -m "Add tweezers"
+```
+
+`check.py` fails on unbalanced tags, duplicate headwords, missing or malformed dates, badge/category mismatches, or a card in the wrong section. It lists any `另见` name that doesn't match a card as a warning.
