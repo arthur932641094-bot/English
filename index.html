@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<style>body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style>
-</head>
-<body>
 <title>Arthur's English Notebook</title>
+<meta name="description" content="Arthur's personal English notebook: words, phrasal verbs, phrases, sentences, grammar and Aussie slang, each with a Chinese feel, a plain-English core meaning and real examples.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E%F0%9F%93%92%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
 <style>
   :root{
     --bg:#ECEAE3; --surface:#FAF9F6; --surface-2:#F2F0EA; --line:#DEDBD1;
-    --ink:#23272F; --muted:#6E7178; --soft:#8A8C90;
+    --ink:#23272F; --muted:#5F6268; --soft:#64676C;
     --teal:#0F776A; --teal-ink:#0B5C52; --teal-soft:#E2EFEC;
     --amber-wash:#FBEBCB; --amber-ink:#7A4E12;
     --badge-word:#0F776A; --badge-chunk:#B26A18; --badge-phrase:#6B5BB0;
@@ -25,7 +25,7 @@
   @media (prefers-color-scheme:dark){
     :root{
       --bg:#15181D; --surface:#1D2128; --surface-2:#232830; --line:#2E343D;
-      --ink:#E8E7E2; --muted:#9A9E9C; --soft:#787C7C;
+      --ink:#E8E7E2; --muted:#9A9E9C; --soft:#8C9090;
       --teal:#5FCBB7; --teal-ink:#7FD9C8; --teal-soft:#1B2F2C;
       --amber-wash:#33291339; --amber-ink:#E9C67C;
       --badge-word:#5FCBB7; --badge-chunk:#E0A24E; --badge-phrase:#A99BE6;
@@ -33,18 +33,18 @@
       --shadow:0 1px 2px rgba(0,0,0,.2),0 8px 22px rgba(0,0,0,.28);
     }
   }
-  :root[data-theme="light"]{
+  :root[data-theme="light"]{ color-scheme:light;
     --bg:#ECEAE3; --surface:#FAF9F6; --surface-2:#F2F0EA; --line:#DEDBD1;
-    --ink:#23272F; --muted:#6E7178; --soft:#8A8C90;
+    --ink:#23272F; --muted:#5F6268; --soft:#64676C;
     --teal:#0F776A; --teal-ink:#0B5C52; --teal-soft:#E2EFEC;
     --amber-wash:#FBEBCB; --amber-ink:#7A4E12;
     --badge-word:#0F776A; --badge-chunk:#B26A18; --badge-phrase:#6B5BB0;
     --badge-sentence:#B24A6A; --badge-slang:#3E8A46; --badge-grammar:#4A6478; --badge-cluster:#C0392B;
     --shadow:0 1px 2px rgba(30,34,42,.04),0 6px 18px rgba(30,34,42,.05);
   }
-  :root[data-theme="dark"]{
+  :root[data-theme="dark"]{ color-scheme:dark;
     --bg:#15181D; --surface:#1D2128; --surface-2:#232830; --line:#2E343D;
-    --ink:#E8E7E2; --muted:#9A9E9C; --soft:#787C7C;
+    --ink:#E8E7E2; --muted:#9A9E9C; --soft:#8C9090;
     --teal:#5FCBB7; --teal-ink:#7FD9C8; --teal-soft:#1B2F2C;
     --amber-wash:#33291339; --amber-ink:#E9C67C;
     --badge-word:#5FCBB7; --badge-chunk:#E0A24E; --badge-phrase:#A99BE6;
@@ -104,7 +104,7 @@
   .chip:hover{color:var(--ink);border-color:var(--soft);}
   .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink);}
   .chip:focus-visible{outline:2px solid var(--teal);outline-offset:2px;}
-  .sort-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;}
+  .sort-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;}
   .sort-row .sort-label{font-family:var(--cjk);font-size:12.5px;color:var(--muted);}
   .noresult{display:none;text-align:center;color:var(--muted);
     font-family:var(--cjk);padding:48px 0;font-size:15px;}
@@ -135,7 +135,8 @@
   .b-word{color:var(--badge-word);} .b-chunk{color:var(--badge-chunk);}
   .b-phrase{color:var(--badge-phrase);} .b-sentence{color:var(--badge-sentence);}
   .b-slang{color:var(--badge-slang);} .b-grammar{color:var(--badge-grammar);} .b-cluster{color:var(--badge-cluster);}
-  .added-badge{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-left:auto;white-space:nowrap;}
+  .added-badge{display:none;font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-left:auto;white-space:nowrap;}
+  .date-mode .added-badge{display:inline;}
 
   .card .map{display:flex;flex-direction:column;gap:15px;margin-top:2px;}
   .card .mg h4{font-family:var(--sans);font-size:12.5px;font-weight:700;color:var(--teal-ink);
@@ -155,8 +156,6 @@
     border-left:3px solid var(--amber-ink);}
   .core{color:var(--teal-ink);font-size:15px;font-weight:500;margin:0 0 12px;
     font-style:italic;}
-  :root[data-theme="dark"] .core, :root:not([data-theme]) .core{}
-  @media (prefers-color-scheme:dark){.core{color:var(--teal-ink);}}
 
   ul.ex{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;}
   ul.ex li{position:relative;padding-left:18px;font-size:15px;line-height:1.55;color:var(--ink);}
@@ -180,7 +179,41 @@
   table.tense td b{color:var(--teal);}
   table.tense td i{color:var(--muted);font-style:italic;}
   table.tense td:last-child{font-family:var(--cjk);color:var(--muted);white-space:nowrap;}
+  /* ---- added: utilities, links, controls, mobile ---- */
+  [hidden]{display:none !important;}
+  .card{content-visibility:auto;contain-intrinsic-size:auto 320px;}
+  .chip .n{margin-left:6px;font-family:var(--mono);font-size:11px;font-weight:400;opacity:.75;}
+  .chip.zero{opacity:.45;}
+  .sec-count{white-space:nowrap;}
+  mark{background:#F5D27E;}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) mark{background:#6A5420;}}
+  :root[data-theme="dark"] mark{background:#6A5420;}
+  .ctl{font-family:var(--sans);font-size:13px;color:var(--ink);background:var(--surface);
+    border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;}
+  .ctl:focus-visible{outline:2px solid var(--teal);outline-offset:2px;}
+  #resultCount{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--muted);}
+  a.xref{color:inherit;text-decoration:underline dotted var(--teal);text-underline-offset:3px;}
+  a.xref:hover{color:var(--teal);text-decoration-style:solid;}
+  a.xref:focus-visible{outline:2px solid var(--teal);outline-offset:1px;border-radius:3px;}
+  @keyframes flash{0%,40%{box-shadow:0 0 0 3px var(--teal);}100%{box-shadow:var(--shadow);}}
+  .card.flash{animation:flash 1.8s ease-out;}
+  nav.filter{transition:transform .2s ease;}
+  @media (max-width:600px){
+    .wrap{padding:0 16px 80px;}
+    nav.filter{padding:10px 0 9px;gap:8px;}
+    nav.filter.tuck{transform:translateY(-105%);}
+    #search{font-size:16px;padding:9px 40px 9px 38px;}
+    .chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:2px 16px;
+      scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+    .chips::-webkit-scrollbar{display:none;}
+    .chip{flex:none;padding:5px 11px;}
+    .sort-row .sort-label{display:none;}
+    .ctl{padding:5px 10px;font-size:12.5px;}
+    .sec-h{flex-wrap:wrap;gap:4px 10px;}
+  }
 </style>
+</head>
+<body>
 
 <div class="wrap">
   <header class="cover">
@@ -189,9 +222,8 @@
     <p class="subtitle">口语笔记整理版。每条只做三件事：一句中文底色给你砸下来的感觉，一句自然英文抓核心，几个自带情景的例句让你一看就懂。</p>
     <div class="meta">
       <span><b id="entryCount">150+</b> entries · 7 categories</span>
-      <span>Source · English_improvement</span>
-      <span>Compiled 2026</span>
-    </div>
+      <span>Last updated <b id="lastUpdated">2026</b></span>
+          </div>
     <div class="legend">
       <span><i class="dot zh"></i>中文底色 — 那个感觉</span>
       <span><i class="dot core"></i>English core meaning</span>
@@ -216,13 +248,17 @@
       <button class="chip" data-f="cluster" aria-pressed="false">词群 Cluster</button>
     </div>
     <div class="sort-row">
-      <span class="sort-label">排序 Sort:</span>
-      <button class="chip" data-sort="default" aria-pressed="true">分类浏览 Default</button>
-      <button class="chip" data-sort="new" aria-pressed="false">最新添加 Newest first</button>
-      <button class="chip" data-sort="old" aria-pressed="false">最早添加 Oldest first</button>
+      <label class="sort-label" for="sortSel">排序 Sort:</label>
+      <select id="sortSel" class="ctl">
+        <option value="default">分类浏览 By category</option>
+        <option value="new">最新添加 Newest first</option>
+        <option value="old">最早添加 Oldest first</option>
+      </select>
+      <span id="resultCount" role="status" aria-live="polite"></span>
+      <button id="themeBtn" class="ctl" type="button">🌓 自动 Auto</button>
     </div>
   </nav>
-  <div class="noresult" id="noresult">没找到匹配的条目 · No matches</div>
+  <div class="noresult" id="noresult" role="status" aria-live="polite">没找到匹配的条目 · No matches</div>
   <div class="grid" id="dateView" hidden></div>
 
   <!-- ============ SECTION 1: CHUNKS ============ -->
@@ -352,7 +388,7 @@
           <li>The coach announced the starting <b class="t">lineup</b>. <span class="cjk">教练公布了首发阵容。</span></li>
           <li>The witness picked him out of a police <b class="t">lineup</b>. <span class="cjk">目击者在警察局的列队指认中认出了他。</span></li>
         </ul>
-        <p class="note">排队：🇦🇺/英 <b>queue</b> /kjuː/（join the queue）；🇺🇸 <b>line</b>（wait in line）；<b>jump the queue</b>（🇦🇺/英）/ <b>cut in line</b>（🇺🇸）= 插队；<b>shuffle along</b> = 排队慢慢挪（另见 shuffle 卡）。对齐：<b>align</b> /əˈlaɪn/；<b>in line with</b> = 跟……一致（另见 bring in line 卡）。安排：<b>set up / organise / arrange</b>；<b>have something lined up</b> = 已经安排好了。阵容：<b>starting lineup / squad / roster</b>；<b>bill</b> = 演出节目单（top of the bill 压轴）；<b>headliner</b> = 压轴表演者；<b>finalist</b>（另见 finalist 卡）。⚠️ 动词两个词 <b>line up</b>；名词一个词 <b>lineup</b> 或 <b>line-up</b>（🇦🇺/英常写 line-up）；澳洲日常排队说 <b>queue</b>（Is this the queue?）；line up 也可以是“对准”（Line up the shot.）。🇦🇺 排队很守规矩，插队（<b>queue jumping</b>）会被说 “Oi, there's a queue, mate!”；🎸 音乐节公布阵容：“Have you seen the lineup?”（<b>Splendour in the Grass</b>、<b>Laneway</b>）；🏉 AFL、NRL 每周赛前公布 <b>team lineups</b>（另见 play-off 卡）。</p>
+        <p class="note">排队：🇦🇺/英 <b>queue</b> /kjuː/（join the queue）；🇺🇸 <b>line</b>（wait in line）；<b>jump the queue</b>（🇦🇺/英）/ <b>cut in line</b>（🇺🇸）= 插队；<b>shuffle along</b> = 排队慢慢挪（另见 shuffle 卡）。对齐：<b>align</b> /əˈlaɪn/；<b>in line with</b> = 跟……一致（另见 bring (something) in / into line (with) 卡）。安排：<b>set up / organise / arrange</b>；<b>have something lined up</b> = 已经安排好了。阵容：<b>starting lineup / squad / roster</b>；<b>bill</b> = 演出节目单（top of the bill 压轴）；<b>headliner</b> = 压轴表演者；<b>finalist</b>（另见 finalist 卡）。⚠️ 动词两个词 <b>line up</b>；名词一个词 <b>lineup</b> 或 <b>line-up</b>（🇦🇺/英常写 line-up）；澳洲日常排队说 <b>queue</b>（Is this the queue?）；line up 也可以是“对准”（Line up the shot.）。🇦🇺 排队很守规矩，插队（<b>queue jumping</b>）会被说 “Oi, there's a queue, mate!”；🎸 音乐节公布阵容：“Have you seen the lineup?”（<b>Splendour in the Grass</b>、<b>Laneway</b>）；🏉 AFL、NRL 每周赛前公布 <b>team lineups</b>（另见 play-off 卡）。</p>
       </article>
 
       <article class="card" data-cat="chunk" data-added="2026-12-03">
@@ -865,7 +901,7 @@
           <li>Too many pies this winter — hello, <b class="t">love handles</b>!</li>
           <li>You can't spot-reduce <b class="t">love handles</b> — you need to lose overall body fat.</li>
         </ul>
-        <p class="note"><b>muffin top</b> = 裤腰上挤出来的一圈肉；<b>beer belly / beer gut</b> = 啤酒肚；<b>spare tyre</b>（澳/英）= 腰上一圈游泳圈；<b>dad bod</b> = 老爸身材（有点肉、不太练，网络用语）；<b>belly fat</b> = 肚子上的脂肪。健身：<b>obliques</b> = 腹斜肌（另见健身肌肉 cluster）；<b>spot reduction</b> = 局部减脂（健身圈常说这是误区）；<b>body fat percentage</b> = 体脂率。</p>
+        <p class="note"><b>muffin top</b> = 裤腰上挤出来的一圈肉；<b>beer belly / beer gut</b> = 啤酒肚；<b>spare tyre</b>（澳/英）= 腰上一圈游泳圈；<b>dad bod</b> = 老爸身材（有点肉、不太练，网络用语）；<b>belly fat</b> = 肚子上的脂肪。健身：<b>obliques</b> = 腹斜肌（另见 健身肌肉名称 cluster）；<b>spot reduction</b> = 局部减脂（健身圈常说这是误区）；<b>body fat percentage</b> = 体脂率。</p>
       </article>
 
       <article class="card" data-cat="chunk" data-added="2026-11-10">
@@ -4873,7 +4909,7 @@
           <li>Keep your feet flat on the floor when you do <b class="t">sit-ups</b>.</li>
           <li>How many <b class="t">sit-ups</b> can you do in a minute?</li>
         </ul>
-        <p class="note">⚠️ 名词带连字符 <b>sit-up</b>（复数 sit-ups）；动词短语 <b>sit up</b> 不带连字符 = 坐直、坐起来（Sit up straight! 坐直！）；另有 <b>sit up (late)</b> = 熬夜不睡。腹部训练：<b>crunch</b> = 卷腹（只抬肩膀，幅度比仰卧起坐小）；<b>plank</b> = 平板支撑；<b>leg raise</b> = 举腿；<b>Russian twist</b> = 俄罗斯转体。其他：<b>push-up</b>（美/澳）/ <b>press-up</b>（英）= 俯卧撑；<b>burpee</b> = 波比跳；<b>squat</b> = 深蹲（另见 squat 卡）。<b>abs</b> = 腹肌；<b>core</b> = 核心；<b>six-pack</b> = 六块腹肌。另见 gym 相关卡（delts 等）。 另见 <b>身体动作 · 姿势 · roll, crouch, duck, kneel, lean &amp; co.</b> cluster。</p>
+        <p class="note">⚠️ 名词带连字符 <b>sit-up</b>（复数 sit-ups）；动词短语 <b>sit up</b> 不带连字符 = 坐直、坐起来（Sit up straight! 坐直！）；另有 <b>sit up (late)</b> = 熬夜不睡。腹部训练：<b>crunch</b> = 卷腹（只抬肩膀，幅度比仰卧起坐小）；<b>plank</b> = 平板支撑；<b>leg raise</b> = 举腿；<b>Russian twist</b> = 俄罗斯转体。其他：<b>push-up</b>（美/澳）/ <b>press-up</b>（英）= 俯卧撑；<b>burpee</b> = 波比跳；<b>squat</b> = 深蹲（另见 squat 卡）。<b>abs</b> = 腹肌；<b>core</b> = 核心；<b>six-pack</b> = 六块腹肌。另见 健身肌肉名称 cluster（delts 等）。 另见 <b>身体动作 · 姿势 · roll, crouch, duck, kneel, lean &amp; co.</b> cluster。</p>
       </article>
 
       <article class="card" data-cat="word" data-added="2026-11-14">
@@ -11356,7 +11392,7 @@
           <li>They <b class="t">traversed</b> the mountain range on foot. <span class="cjk">他们徒步穿越了那片山脉。</span></li>
           <li>The climber did a tricky <b class="t">traverse</b> across the rock face. <span class="cjk">那名攀岩者在岩壁上完成了一段棘手的横移。</span></li>
         </ul>
-        <p class="note">发音：动词常读 /trəˈvɜːs/（重音在后），名词也常读 /ˈtrævɜːs/（重音在前）。澳洲很多徒步路线就叫 "... <b>Traverse</b>"，意思是“横穿某片山或地形的长线”。日常口语一般直接说 <b>cross</b>（穿过）或 <b>hike across</b>。相关：<b>trek</b> = 长途跋涉；<b>navigate</b> = 找路、导航；编程里 traverse = 遍历（traverse a list）。另见 <b>trans-</b> 词族 cluster（trans- = 穿过、横跨）。</p>
+        <p class="note">发音：动词常读 /trəˈvɜːs/（重音在后），名词也常读 /ˈtrævɜːs/（重音在前）。澳洲很多徒步路线就叫 "... <b>Traverse</b>"，意思是“横穿某片山或地形的长线”。日常口语一般直接说 <b>cross</b>（穿过）或 <b>hike across</b>。相关：<b>trek</b> = 长途跋涉；<b>navigate</b> = 找路、导航；编程里 traverse = 遍历（traverse a list）。另见 <b>trans- · 词族</b> cluster（trans- = 穿过、横跨）。</p>
       </article>
 
       <article class="card" data-cat="word" data-added="2026-08-29">
@@ -16730,131 +16766,392 @@
 </div>
 
 <script>
-  const chips = document.querySelectorAll('.chip[data-f]');
-  const sortChips = document.querySelectorAll('.chip[data-sort]');
-  const cards = document.querySelectorAll('.card');
-  const sections = document.querySelectorAll('section[data-sec]');
-  const search = document.getElementById('search');
-  const clearBtn = document.getElementById('clear');
-  const noresult = document.getElementById('noresult');
-  const dateView = document.getElementById('dateView');
-  let activeCat = 'all';
-  let sortMode = 'default';
+(() => {
+  'use strict';
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const root = document.documentElement;
+  const nav = $('nav.filter');
+  const chips = $$('.chip[data-f]');
+  const sortSel = $('#sortSel');
+  const cards = $$('.card');
+  const sections = $$('section[data-sec]');
+  const search = $('#search');
+  const clearBtn = $('#clear');
+  const noresult = $('#noresult');
+  const dateView = $('#dateView');
+  const resultCount = $('#resultCount');
+  const themeBtn = $('#themeBtn');
+  const total = cards.length;
+  let activeCat = 'all', sortMode = 'default', layout = 'default';
+  let hlRe = null, hlKey = '';
 
-  // cache each card's plain text for fast searching, and remember its original home container
+  // ---------- helpers ----------
+  const norm = s => s.toLowerCase()
+    .replace(/[‘’ʼ`´]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/\s+/g, ' ');
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const slug = s => s.toLowerCase().replace(/&/g, ' and ')
+    .replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '').slice(0, 80) || 'card';
+  const keyOf = s => norm(s).replace(/\u{1F1E6}\u{1F1FA}/gu, '').replace(/\s*·\s*/g, ' · ').trim()
+    .replace(/\s*(卡|cluster)$/, '').replace(/[.!?。]+$/, '').replace(/^["']+|["']+$/g, '').trim();
+  function headword(card) {
+    const h = card.querySelector('.hw');
+    if (!h) return '';
+    const c = h.cloneNode(true);
+    c.querySelectorAll('.ph').forEach(e => e.remove());
+    return c.textContent.replace(/\s+/g, ' ').trim();
+  }
+
+  // ---------- stable ids + headword index ----------
+  const byKey = new Map(), used = new Set();
   cards.forEach(c => {
-    c.dataset.text = c.textContent.toLowerCase();
-    c._home = c.parentElement;
+    const hw = headword(c);
+    const base = 'c-' + slug(hw);
+    let id = base, i = 2;
+    while (used.has(id)) id = base + '-' + i++;
+    used.add(id);
+    c.id = id;
+    const k = keyOf(hw);
+    if (k && !byKey.has(k)) byKey.set(k, c);
   });
-
-  const entryCount = document.getElementById('entryCount');
-  if(entryCount) entryCount.textContent = cards.length;
-
-  function restoreHome(){
-    cards.forEach(c => { if(c.parentElement !== c._home) c._home.appendChild(c); });
-    document.querySelectorAll('.added-badge').forEach(b => b.remove());
-  }
-
-  function highlight(q){
-    // restore the DOM to its unhighlighted state (mark -> text, then merge split text nodes)
-    document.querySelectorAll('mark').forEach(m => {
-      const p = m.parentNode; p.replaceChild(document.createTextNode(m.textContent), m); p.normalize();
-    });
-    if(!q) return;
-    const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'), 'gi');
-    cards.forEach(card=>{
-      if(card.classList.contains('hidden')) return;
-      // walk every text node in the card so notes, cluster rows and tables highlight too
-      const walker = document.createTreeWalker(card, NodeFilter.SHOW_TEXT, {
-        acceptNode(n){
-          if(!n.nodeValue.toLowerCase().includes(q)) return NodeFilter.FILTER_REJECT;
-          if(n.parentElement.classList.contains('added-badge')) return NodeFilter.FILTER_REJECT;
-          return NodeFilter.FILTER_ACCEPT;
-        }
-      });
-      const targets = [];
-      while(walker.nextNode()) targets.push(walker.currentNode);
-      targets.forEach(node=>{
-        const text = node.nodeValue;
-        const frag = document.createDocumentFragment();
-        let last = 0, m;
-        re.lastIndex = 0;
-        while((m = re.exec(text)) !== null){
-          if(m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
-          const mk = document.createElement('mark');
-          mk.textContent = m[0];
-          frag.appendChild(mk);
-          last = m.index + m[0].length;
-        }
-        if(last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
-        node.parentNode.replaceChild(frag, node);
-      });
-    });
-  }
-
-  function apply(){
-    const q = search.value.trim().toLowerCase();
-    clearBtn.classList.toggle('show', q.length>0);
-    let shown = 0;
-    const visibleList = [];
-    cards.forEach(card=>{
-      const catOk = activeCat==='all' || card.dataset.cat===activeCat;
-      const textOk = !q || card.dataset.text.includes(q);
-      const show = catOk && textOk;
-      card.classList.toggle('hidden', !show);
-      if(show){ shown++; visibleList.push(card); }
-    });
-
-    if(sortMode === 'default'){
-      restoreHome();
-      dateView.hidden = true;
-      sections.forEach(sec=>{
-        const grid = sec.querySelector('.grid');
-        const secCards = grid ? visibleList.filter(c => c._home === grid) : [];
-        secCards.sort((a,b) => b.dataset.added.localeCompare(a.dataset.added)); // newest first within category
-        secCards.forEach(c => grid.appendChild(c));
-        sec.classList.toggle('hidden', secCards.length === 0);
-      });
-    } else {
-      restoreHome();
-      sections.forEach(sec => sec.classList.add('hidden'));
-      dateView.hidden = false;
-      visibleList.sort((a,b)=>{
-        const cmp = a.dataset.added.localeCompare(b.dataset.added);
-        return sortMode === 'new' ? -cmp : cmp;
-      });
-      visibleList.forEach(card=>{
-        dateView.appendChild(card);
-        const badge = document.createElement('span');
-        badge.className = 'added-badge';
-        badge.textContent = card.dataset.added;
-        const h = card.querySelector('.card-h');
-        if(h) h.appendChild(badge);
-      });
+  const keys = [...byKey.keys()];
+  function resolve(name) {
+    const k = keyOf(name);
+    if (!k || k.length < 2) return null;
+    if (byKey.has(k)) return byKey.get(k);
+    let best = null;
+    // "be capable of" -> "be capable of + noun / doing sth"
+    for (const key of keys) {
+      if (key.startsWith(k) && /^\s*[·\/(（+]/.test(key.slice(k.length)) && (!best || key.length < best.length)) best = key;
     }
-
-    noresult.classList.toggle('show', shown===0);
-    highlight(q);
+    // "explain 家族" -> "“说明 / 解释” · explain 家族"
+    if (!best) {
+      const c = keys.filter(key => key.endsWith(k) && /[·\/]\s*$/.test(key.slice(0, key.length - k.length)));
+      if (c.length === 1) best = c[0];
+    }
+    // "Feng Shui" -> "Feng Shui is a traditional …" (only when unambiguous)
+    if (!best && k.length >= 5) {
+      const c = keys.filter(key => key.startsWith(k + ' '));
+      if (c.length === 1) best = c[0];
+    }
+    return best ? byKey.get(best) : null;
   }
 
-  chips.forEach(chip=>{
-    chip.addEventListener('click',()=>{
-      activeCat = chip.dataset.f;
-      chips.forEach(c=>c.setAttribute('aria-pressed', c===chip ? 'true':'false'));
-      apply();
+  // ---------- turn “另见 X” into links ----------
+  const STOP = /[。；]/;
+  function afterSeeAlso(el) {
+    let n = el.previousSibling, acc = '';
+    while (n && acc.length < 200) {
+      acc = n.textContent + acc;
+      const i = acc.lastIndexOf('另见');
+      if (i >= 0) return !STOP.test(acc.slice(i));
+      if (STOP.test(n.textContent)) return false;
+      n = n.previousSibling;
+    }
+    return false;
+  }
+  function xref(target, child) {
+    const a = document.createElement('a');
+    a.href = '#' + target.id;
+    a.className = 'xref';
+    a.append(child);
+    return a;
+  }
+  let xrefCount = 0;
+  cards.forEach(card => {
+    // bold names: 另见 <b>X</b>、<b>Y</b> 卡
+    card.querySelectorAll('b').forEach(b => {
+      if (b.closest('a, .hw') || !afterSeeAlso(b)) return;
+      const t = resolve(b.textContent);
+      if (!t || t === card) return;
+      const a = xref(t, '');
+      b.parentNode.insertBefore(a, b);
+      a.appendChild(b);
+      xrefCount++;
+    });
+    // plain names: 另见 X、Y 卡
+    const walker = document.createTreeWalker(card, NodeFilter.SHOW_TEXT, {
+      acceptNode: n => (n.nodeValue.includes('另见') && !n.parentElement.closest('a, b, .hw')) ? 1 : 2
+    });
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(node => {
+      const text = node.nodeValue, re = /另见\s*([^。；（）]+?)\s*(?:句子)?(?:卡|cluster)/g;
+      const frag = document.createDocumentFragment();
+      let last = 0, m, changed = false;
+      while ((m = re.exec(text))) {
+        const start = m.index + m[0].indexOf(m[1]);
+        frag.append(text.slice(last, start));
+        // try the whole name first, then split on 、/， and only then on commas:
+        // many cluster titles contain commas themselves
+        const pieces = [];
+        (resolve(m[1]) ? [m[1]] : m[1].split(/([、，])/)).forEach(part => {
+          if (/^[、，]$/.test(part) || resolve(part)) pieces.push(part);
+          else pieces.push(...part.split(/(,)/));
+        });
+        pieces.forEach(part => {
+          const name = part.trim();
+          const t = /^[、，,]$/.test(part) ? null : resolve(name);
+          if (t && t !== card) {
+            const at = part.indexOf(name);
+            if (at > 0) frag.append(part.slice(0, at));
+            frag.append(xref(t, name));
+            if (at + name.length < part.length) frag.append(part.slice(at + name.length));
+            changed = true;
+            xrefCount++;
+          } else {
+            frag.append(part);
+          }
+        });
+        last = start + m[1].length;
+      }
+      if (!changed) return;
+      frag.append(text.slice(last));
+      node.replaceWith(frag);
     });
   });
-  sortChips.forEach(chip=>{
-    chip.addEventListener('click',()=>{
-      sortMode = chip.dataset.sort;
-      sortChips.forEach(c=>c.setAttribute('aria-pressed', c===chip ? 'true':'false'));
-      apply();
-    });
-  });
-  search.addEventListener('input', apply);
-  clearBtn.addEventListener('click', ()=>{ search.value=''; search.focus(); apply(); });
+  root.dataset.xrefs = xrefCount;
 
+  // ---------- search cache, home order, date badges ----------
+  cards.forEach(c => {
+    c._text = norm(c.textContent + ' ' + (c.dataset.added || ''));
+    c._home = c.parentElement;
+    c._cat = c.dataset.cat;
+    c._shown = true;
+  });
+  const homeOrder = new Map();
+  sections.forEach(sec => {
+    const g = sec.querySelector('.grid');
+    if (!g) return;
+    const arr = $$(':scope > .card', g).sort((a, b) => b.dataset.added.localeCompare(a.dataset.added));
+    arr.forEach(c => g.appendChild(c));
+    homeOrder.set(g, arr);
+  });
+  const byNew = [...cards].sort((a, b) => b.dataset.added.localeCompare(a.dataset.added));
+  const byOld = [...cards].sort((a, b) => a.dataset.added.localeCompare(b.dataset.added));
+  cards.forEach(c => {
+    const h = c.querySelector('.card-h');
+    if (!h) return;
+    const badge = document.createElement('span');
+    badge.className = 'added-badge';
+    badge.textContent = c.dataset.added;
+    h.appendChild(badge);
+  });
+
+  // ---------- static info ----------
+  const lastDate = cards.reduce((m, c) => (c.dataset.added > m ? c.dataset.added : m), '');
+  const ec = $('#entryCount'); if (ec) ec.textContent = total;
+  const lu = $('#lastUpdated'); if (lu && lastDate) lu.textContent = lastDate;
+  $$('.zh, .note, .cjk, .cn, .mg .row span, .subtitle, .noresult, .sort-label').forEach(e => { e.lang = 'zh-Hans'; });
+  chips.forEach(ch => {
+    const s = document.createElement('span');
+    s.className = 'n';
+    ch.append(s);
+    ch._n = s;
+  });
+
+  // ---------- layout (category sections vs date list) ----------
+  function setLayout(mode) {
+    if (mode === layout) return;
+    layout = mode;
+    if (mode === 'default') {
+      homeOrder.forEach((arr, g) => arr.forEach(c => g.appendChild(c)));
+      dateView.hidden = true;
+    } else {
+      (mode === 'new' ? byNew : byOld).forEach(c => dateView.appendChild(c));
+      dateView.hidden = false;
+    }
+    root.classList.toggle('date-mode', mode !== 'default');
+  }
+
+  // ---------- lazy highlighting (only cards near the screen) ----------
+  const onScreen = new Set();
+  function unpaint(card) {
+    card.querySelectorAll('mark').forEach(m => {
+      const p = m.parentNode;
+      m.replaceWith(m.textContent);
+      p.normalize();
+    });
+  }
+  function paint(card) {
+    const want = card.classList.contains('hidden') ? '' : hlKey;
+    if ((card._hl || '') === want) return;
+    if (card._hl) unpaint(card);
+    card._hl = want;
+    if (!want) return;
+    const test = new RegExp(hlRe.source, 'i');
+    const walker = document.createTreeWalker(card, NodeFilter.SHOW_TEXT, {
+      acceptNode: n => (test.test(n.nodeValue) && !n.parentElement.closest('.added-badge')) ? 1 : 2
+    });
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(node => {
+      const text = node.nodeValue, frag = document.createDocumentFragment();
+      let last = 0, m;
+      hlRe.lastIndex = 0;
+      while ((m = hlRe.exec(text))) {
+        if (!m[0]) { hlRe.lastIndex++; continue; }
+        if (m.index > last) frag.append(text.slice(last, m.index));
+        const mk = document.createElement('mark');
+        mk.textContent = m[0];
+        frag.append(mk);
+        last = m.index + m[0].length;
+      }
+      frag.append(text.slice(last));
+      node.replaceWith(frag);
+    });
+  }
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { onScreen.add(e.target); paint(e.target); }
+      else onScreen.delete(e.target);
+    });
+  }, { rootMargin: '600px 0px' });
+  cards.forEach(c => io.observe(c));
+  function setHighlight(terms) {
+    const hl = terms.filter(t => t.length >= 2 || /[^\x00-\x7f]/.test(t));
+    hlKey = hl.join('\u0001');
+    hlRe = hl.length
+      ? new RegExp([...hl].sort((a, b) => b.length - a.length).map(t => esc(t).replace(/'/g, "['’]")).join('|'), 'gi')
+      : null;
+    onScreen.forEach(paint);
+  }
+
+  // ---------- URL state ----------
+  function saveState() {
+    const p = new URLSearchParams();
+    const q = search.value.trim();
+    if (q) p.set('q', q);
+    if (activeCat !== 'all') p.set('f', activeCat);
+    if (sortMode !== 'default') p.set('s', sortMode);
+    const h = p.toString();
+    if (!h && location.hash.startsWith('#c-')) return; // keep a card link
+    const want = h ? '#' + h : '';
+    if (want !== location.hash) history.replaceState(null, '', want || location.pathname + location.search);
+  }
+  function loadState() {
+    const h = location.hash.slice(1);
+    if (!h || h.startsWith('c-')) return;
+    const p = new URLSearchParams(h);
+    search.value = p.get('q') || '';
+    const f = p.get('f');
+    if (f && chips.some(c => c.dataset.f === f)) activeCat = f;
+    const s = p.get('s');
+    if (s === 'new' || s === 'old') sortMode = s;
+  }
+  function syncControls() {
+    chips.forEach(c => c.setAttribute('aria-pressed', String(c.dataset.f === activeCat)));
+    sortSel.value = sortMode;
+  }
+
+  // ---------- main filter ----------
+  function apply() {
+    const q = norm(search.value).trim();
+    const terms = q ? q.split(' ') : [];
+    clearBtn.classList.toggle('show', q.length > 0);
+    setLayout(sortMode);
+    const counts = { all: 0 };
+    const secShown = new Map();
+    let shown = 0;
+    cards.forEach(c => {
+      const textOk = terms.every(t => c._text.includes(t));
+      if (textOk) { counts.all++; counts[c._cat] = (counts[c._cat] || 0) + 1; }
+      const show = textOk && (activeCat === 'all' || c._cat === activeCat);
+      if (c._shown !== show) { c.classList.toggle('hidden', !show); c._shown = show; }
+      if (show) { shown++; secShown.set(c._home, (secShown.get(c._home) || 0) + 1); }
+    });
+    sections.forEach(sec => {
+      const n = secShown.get(sec.querySelector('.grid')) || 0;
+      sec.classList.toggle('hidden', layout !== 'default' || n === 0);
+      const sc = sec.querySelector('.sec-count');
+      if (sc) { if (sc._base == null) sc._base = sc.textContent; sc.textContent = sc._base + ' · ' + n + ' 条'; }
+    });
+    chips.forEach(ch => { const n = counts[ch.dataset.f] || 0; ch._n.textContent = n; ch.classList.toggle('zero', n === 0); });
+    noresult.classList.toggle('show', shown === 0);
+    resultCount.textContent = shown === total ? total + ' 条' : shown + ' / ' + total + ' 条';
+    setHighlight(terms);
+    saveState();
+  }
+
+  // ---------- jump to a card ----------
+  function goToCard(id) {
+    const card = document.getElementById(id);
+    if (!card || !card.classList.contains('card')) return false;
+    if (card.classList.contains('hidden') || card.closest('section.hidden')) {
+      search.value = '';
+      activeCat = 'all';
+      if (sortMode !== 'default' && !dateView.contains(card)) sortMode = 'default';
+      syncControls();
+      apply();
+    }
+    nav.classList.remove('tuck');
+    card.style.scrollMarginTop = (nav.offsetHeight + 14) + 'px';
+    card.scrollIntoView({ block: 'start' });
+    // offscreen cards are lazily rendered, so correct the position once they have real heights
+    setTimeout(() => card.scrollIntoView({ block: 'start' }), 80);
+    card.classList.remove('flash');
+    void card.offsetWidth;
+    card.classList.add('flash');
+    setTimeout(() => card.classList.remove('flash'), 1800);
+    return true;
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a.xref');
+    if (!a) return;
+    e.preventDefault();
+    const id = a.getAttribute('href').slice(1);
+    history.pushState(null, '', '#' + id);
+    goToCard(id);
+  });
+  window.addEventListener('hashchange', () => {
+    if (location.hash.startsWith('#c-')) goToCard(decodeURIComponent(location.hash.slice(1)));
+  });
+
+  // ---------- events ----------
+  let timer = 0;
+  const schedule = () => { clearTimeout(timer); timer = setTimeout(apply, 160); };
+  search.addEventListener('input', e => { if (!e.isComposing) schedule(); });
+  search.addEventListener('compositionend', schedule);
+  search.addEventListener('keydown', e => { if (e.key === 'Escape' && search.value) { search.value = ''; apply(); } });
+  clearBtn.addEventListener('click', () => { search.value = ''; search.focus(); apply(); });
+  chips.forEach(ch => ch.addEventListener('click', () => { activeCat = ch.dataset.f; syncControls(); apply(); }));
+  sortSel.addEventListener('change', () => { sortMode = sortSel.value; apply(); });
+
+  // hide the sticky bar while scrolling down on phones
+  let lastY = window.scrollY;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY, dy = y - lastY;
+    lastY = y;
+    if (window.innerWidth > 600 || document.activeElement === search) { nav.classList.remove('tuck'); return; }
+    if (y < 240 || dy < -6) nav.classList.remove('tuck');
+    else if (dy > 6) nav.classList.add('tuck');
+  }, { passive: true });
+
+  // ---------- theme toggle ----------
+  const THEMES = [['', '🌓 自动 Auto'], ['light', '☀️ 浅色 Light'], ['dark', '🌙 深色 Dark']];
+  function showTheme() {
+    const t = root.dataset.theme || '';
+    const x = THEMES.find(z => z[0] === t) || THEMES[0];
+    themeBtn.textContent = x[1];
+    themeBtn.setAttribute('aria-label', 'Colour theme: ' + (t || 'follow system'));
+  }
+  themeBtn.addEventListener('click', () => {
+    const t = root.dataset.theme || '';
+    const next = THEMES[(THEMES.findIndex(z => z[0] === t) + 1) % THEMES.length][0];
+    if (next) root.dataset.theme = next; else delete root.dataset.theme;
+    try { if (next) localStorage.setItem('theme', next); else localStorage.removeItem('theme'); } catch (e) { /* storage unavailable */ }
+    showTheme();
+  });
+  showTheme();
+
+  // ---------- start ----------
+  loadState();
+  syncControls();
   apply();
+  if (location.hash.startsWith('#c-')) goToCard(decodeURIComponent(location.hash.slice(1)));
+})();
 </script>
 
 </body></html>
