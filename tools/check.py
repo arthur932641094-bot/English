@@ -57,6 +57,15 @@ for m in cards:
         err(f"line {line}: {hw!r} has no data-added date")
     elif not re.fullmatch(r"\d{4}-\d{2}-\d{2}", added.group(1)):
         err(f"line {line}: {hw!r} has a malformed date {added.group(1)!r}")
+    if cat and cat.group(1) == "spatial":
+        lv = re.search(r'data-level="([^"]*)"', attrs)
+        tp = re.search(r'data-topic="([^"]*)"', attrs)
+        if not lv or lv.group(1) not in ("1", "2", "3"):
+            err(f"line {line}: {hw!r} spatial card needs data-level 1, 2 or 3")
+        if not tp or not tp.group(1).isdigit() or not 1 <= int(tp.group(1)) <= 14:
+            err(f"line {line}: {hw!r} spatial card needs data-topic 1-14")
+        if '<ul class="ex">' in body and "🔧" not in body:
+            err(f"line {line}: {hw!r} spatial card has no engineering (🔧) example")
     upd = re.search(r'data-updated="([^"]*)"', attrs)
     if upd:
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", upd.group(1)):

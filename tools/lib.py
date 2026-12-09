@@ -25,7 +25,26 @@ NOW = _now.strftime("%Y-%m-%dT%H:%M")       # data-updated: last real change (UT
 
 # section id -> data-cat of the cards that live in it
 SECTIONS = {"chunks": "chunk", "words": "word", "phrases": "phrase", "sentences": "sentence",
-            "grammar": "grammar", "slang": "slang", "clusters": "cluster"}
+            "grammar": "grammar", "slang": "slang", "clusters": "cluster", "spatial": "spatial"}
+
+# Spatial Vocabulary topic: level tags and the 14 sub-topics (id sp-01 … sp-14)
+LEVELS = {"1": "日常高频", "2": "工程高频", "3": "进阶专业"}
+TOPICS = {
+    1: ("基础空间方位", "Basic position"),
+    2: ("三维物体结构与表面", "Parts & surfaces of 3D objects"),
+    3: ("相对位置与空间关系", "Relative position"),
+    4: ("地理方位与指南针方向", "Compass & geographic direction"),
+    5: ("包围、环绕、覆盖与嵌入", "Surrounding, covering & embedding"),
+    6: ("二维几何关系", "2D geometry"),
+    7: ("三维空间与工程方向", "3D space & engineering directions"),
+    8: ("移动与运动方向", "Movement & direction of motion"),
+    9: ("三维旋转与姿态", "Rotation & attitude"),
+    10: ("凸起、凹陷及表面形态", "Raised, recessed & surface features"),
+    11: ("安装位置与物体朝向", "Mounting position & orientation"),
+    12: ("空间排列与分布", "Arrangement & distribution"),
+    13: ("管道、容器与流体方向", "Pipes, vessels & flow direction"),
+    14: ("工程图纸与观察视角", "Drawings & viewpoints"),
+}
 
 
 def load(path=PATH):
@@ -86,6 +105,38 @@ def cluster(hw, zh, core, groups, note, added=None):
       </article>
 
 ''')
+
+
+def spatial_card(hw, ipa, pos, level, topic, zh, core, examples, eng_examples, note="", added=None):
+    """A card for the Spatial Vocabulary section.
+
+    examples / eng_examples = [(english with {target}, chinese), ...]; engineering ones get a 🔧.
+    level is "1" 日常高频, "2" 工程高频 or "3" 进阶专业; topic is 1-14 (see TOPICS).
+    """
+    assert str(level) in LEVELS and int(topic) in TOPICS and examples and eng_examples, hw
+    tgt = lambda s: re.sub(r"\{(.+?)\}", lambda m: T(m.group(1)), s)
+    ph = f'{ipa} <i>{pos}</i>' if ipa else f'<i>{pos}</i>'
+    lis = [tgt(en) + cjk(zh) for en, zh in examples] + ["🔧 " + tgt(en) + cjk(zh) for en, zh in eng_examples]
+    body = "\n".join(f"          <li>{x}</li>" for x in lis)
+    n = f'\n        <p class="note">{note}</p>' if note else ""
+    return f'''      <article class="card" data-cat="spatial" data-added="{added or D}" data-updated="{NOW}" data-level="{level}" data-topic="{int(topic)}">
+        <div class="card-h"><h3 class="hw">{hw} <span class="ph">{ph}</span></h3><span class="badge b-spatial">spatial</span><span class="lvl l{level}">{LEVELS[str(level)]}</span></div>
+        <p class="zh">{zh}</p>
+        <p class="core">{core}</p>
+        <ul class="ex">
+{body}
+        </ul>{n}
+      </article>
+
+'''
+
+
+def insert_topic(html, topic, block, top=False):
+    """Add a card to a Spatial sub-topic grid (at the end, or at the top with top=True)."""
+    m = re.search(rf'<div class="sub" id="sp-{int(topic):02d}">.*?<div class="grid">\n\n(.*?)    </div>\n  </div>', html, re.S)
+    assert m, topic
+    i = m.start(1) if top else m.end(1)
+    return html[:i] + block + html[i:]
 
 
 def insert_top(html, sec_id, block):

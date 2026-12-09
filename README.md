@@ -8,6 +8,7 @@ Open `index.html` in a browser, or serve the repo with GitHub Pages. It has no b
 
 - **Search** matches every word you type, in any order, across headwords, Chinese, examples and notes. Curly and straight apostrophes are treated as the same. A date such as `2026-12-08` finds the cards added or updated that day. Press `Esc` to clear the search.
 - **Category chips** filter to one section. The number on each chip is how many cards match the current search.
+- **Level** (等级) filters the Spatial Vocabulary cards by 日常高频 / 工程高频 / 进阶专业. Choosing a level hides cards that have no level.
 - **Sort** switches between browsing by category and one list by date. "Newest first" orders cards by their last real change, so a card that was just expanded comes up with the new ones; its date tag reads `2026-11-25 · 更新 2026-12-08`. "Oldest first" uses the date added.
 - **另见 links**: card names in "另见 … 卡 / cluster" notes are clickable and jump to that card.
 - **The URL keeps state.** `#q=hold%20back&f=chunk&s=new` reopens a search, filter and sort; `#c-tweezers` opens one card. Both are shareable.
@@ -27,6 +28,7 @@ index.html
   section#grammar   data-sec="grammar"
   section#slang     data-sec="slang"
   section#clusters  data-sec="cluster"
+  section#spatial   data-sec="spatial" data-order="fixed"   Spatial Vocabulary, 14 sub-topics div.sub#sp-01 … #sp-14
   <script>      search, filters, sort, 另见 links, URL state, theme
 tools/lib.py    helpers for adding / editing cards
 tools/check.py  integrity check (also runs on GitHub on every push)
@@ -53,6 +55,18 @@ Rules the page relies on:
 - Headwords are unique. A cross-reference is written as `另见 <headword> 卡` (or `cluster`). Several targets are separated by `、`. The name must match the start of the target's headword up to a ` · `, ` / ` or `(`.
 - Clusters use `<div class="map">` with `<div class="mg"><h4>…</h4><div class="row"><b>en</b><span>中文</span></div>…</div>` instead of `<ul class="ex">`.
 - New cards go at the **top** of their section. The page shows each section newest-first anyway.
+
+### Spatial Vocabulary cards
+
+The Spatial section keeps its own order: topics 1–14, and a hand-made order inside each topic. Each card also has `data-level` (1 日常高频, 2 工程高频, 3 进阶专业) and `data-topic` (1–14). It shows a level tag, and engineering examples start with 🔧. `check.py` requires both attributes and at least one 🔧 example. Each topic heading has a 本专题相关的已有词条 line linking to older cards that cover the same ground, so those words are not duplicated.
+
+```python
+html = insert_topic(html, 6, spatial_card(
+    "oblique", "/əˈbliːk/", "adj.", "3", 6, "斜的、倾斜的", "Sloping at an angle that is not 90°.",
+    [("He made an {oblique} reference to it.", "他拐弯抹角地提了一下。")],
+    [("The {oblique} view shows the bracket from above.", "斜视图从上方展示支架。")],
+    note="<b>搭配</b>：oblique angle · oblique view。另见 diagonal 卡。"))
+```
 
 ## Adding cards
 
