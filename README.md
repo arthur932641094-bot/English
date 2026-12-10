@@ -8,7 +8,7 @@ Open `index.html` in a browser, or serve the repo with GitHub Pages. It has no b
 
 - **Search** matches every word you type, in any order, across headwords, Chinese, examples and notes. Curly and straight apostrophes are treated as the same. A date such as `2026-12-08` finds the cards added or updated that day. Press `Esc` to clear the search.
 - **Category chips** filter to one section. The number on each chip is how many cards match the current search.
-- **Level** (等级) filters the Spatial Vocabulary cards by 日常高频 / 工程高频 / 进阶专业. Choosing a level hides cards that have no level.
+- **Level** (等级) filters the topic sections (Spatial Vocabulary and RE- Vocabulary Family) by level: 1 日常高频, 2 职场 / 工程高频, 3 进阶, 4 专业词汇 (RE only). Choosing a level hides cards that have no level.
 - **Sort** switches between browsing by category and one list by date. "Newest first" orders cards by their last real change, so a card that was just expanded comes up with the new ones; its date tag reads `2026-11-25 · 更新 2026-12-08`. "Oldest first" uses the date added.
 - **另见 links**: card names in "另见 … 卡 / cluster" notes are clickable and jump to that card.
 - **The URL keeps state.** `#q=hold%20back&f=chunk&s=new` reopens a search, filter and sort; `#c-tweezers` opens one card. Both are shareable.
@@ -29,6 +29,7 @@ index.html
   section#slang     data-sec="slang"
   section#clusters  data-sec="cluster"
   section#spatial   data-sec="spatial" data-order="fixed"   Spatial Vocabulary, 14 sub-topics div.sub#sp-01 … #sp-14
+  section#re        data-sec="re" data-order="fixed"        RE- Vocabulary Family, 10 sub-topics div.sub#re-01 … #re-10
   <script>      search, filters, sort, 另见 links, URL state, theme
 tools/lib.py    helpers for adding / editing cards
 tools/check.py  integrity check (also runs on GitHub on every push)
@@ -66,6 +67,19 @@ html = insert_topic(html, 6, spatial_card(
     [("He made an {oblique} reference to it.", "他拐弯抹角地提了一下。")],
     [("The {oblique} view shows the bracket from above.", "斜视图从上方展示支架。")],
     note="<b>搭配</b>：oblique angle · oblique view。另见 diagonal 卡。"))
+```
+
+### RE- Vocabulary Family cards
+
+The RE section works like Spatial: a fixed order, topics 1–10 (`#re-01` … `#re-10`), and a 本组已有词条 line under each topic heading that links to older cards instead of duplicating them. Levels are 1 日常高频, 2 职场高频, 3 进阶词汇, 4 专业词汇. Each word card has IPA, part of speech, a Chinese and an English definition, collocations, examples, and notes on 词形 / 用法 / 辨析. Topic 10 holds the Semantic Comparison cards: one block per word with its core meaning, where it is used and an example. `check.py` requires `data-level` (1–4) and `data-topic` (1–10). No 🔧 example is required.
+
+```python
+html = insert_topic(html, 2, re_card(
+    "retain", "/rɪˈteɪn/", "v.", "2", 2, "保留、留住", "To keep something rather than lose it.",
+    [("The wall {retains} the soil.", "挡土墙挡住土。")],
+    note="<b>词形</b>：retention n.。另见 retention 卡。"), prefix="re")
+html = insert_topic(html, 10, compare_card("reserve / preserve / conserve", "2", "…", "…",
+    [("reserve", "keep for later", "bookings, budgets", "{Reserve} a table.")], [], "…"), prefix="re")
 ```
 
 ## Adding cards

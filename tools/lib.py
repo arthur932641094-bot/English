@@ -144,7 +144,7 @@ RE_TOPICS = {
     7: ("商务、职场、责任、获取", "Business, work, getting things"),
     8: ("工程与技术词汇", "Engineering & technical"),
     9: ("其他值得掌握的独立词汇", "Other useful words"),
-    10: ("易混词对比 Semantic Comparison", "Semantic comparison"),
+    10: ("易混词对比", "Semantic Comparison"),
 }
 
 
