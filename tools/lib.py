@@ -25,7 +25,8 @@ NOW = _now.strftime("%Y-%m-%dT%H:%M")       # data-updated: last real change (UT
 
 # section id -> data-cat of the cards that live in it
 SECTIONS = {"chunks": "chunk", "words": "word", "phrases": "phrase", "sentences": "sentence",
-            "grammar": "grammar", "slang": "slang", "clusters": "cluster", "spatial": "spatial"}
+            "grammar": "grammar", "slang": "slang", "clusters": "cluster", "spatial": "spatial",
+            "re": "re"}
 
 # Spatial Vocabulary topic: level tags and the 14 sub-topics (id sp-01 … sp-14)
 LEVELS = {"1": "日常高频", "2": "工程高频", "3": "进阶专业"}
@@ -131,9 +132,74 @@ def spatial_card(hw, ipa, pos, level, topic, zh, core, examples, eng_examples, n
 '''
 
 
-def insert_topic(html, topic, block, top=False):
-    """Add a card to a Spatial sub-topic grid (at the end, or at the top with top=True)."""
-    m = re.search(rf'<div class="sub" id="sp-{int(topic):02d}">.*?<div class="grid">\n\n(.*?)    </div>\n  </div>', html, re.S)
+# RE- Vocabulary Family topic: four frequency levels and ten sub-topics (id re-01 … re-10)
+RE_LEVELS = {"1": "日常高频", "2": "职场高频", "3": "进阶词汇", "4": "专业词汇"}
+RE_TOPICS = {
+    1: ("返回、恢复、反转", "Return, recover, reverse"),
+    2: ("保留、限制、抵抗", "Keep, limit, resist"),
+    3: ("拒绝、撤销、放弃、解除", "Reject, cancel, give up, release"),
+    4: ("减少、调整、解决、改善", "Reduce, adjust, fix, improve"),
+    5: ("表达、交流、认知、信息", "Expressing, communicating, knowing"),
+    6: ("情绪、态度、性格、行为", "Feelings, attitude, behaviour"),
+    7: ("商务、职场、责任、获取", "Business, work, getting things"),
+    8: ("工程与技术词汇", "Engineering & technical"),
+    9: ("其他值得掌握的独立词汇", "Other useful words"),
+    10: ("易混词对比 Semantic Comparison", "Semantic comparison"),
+}
+
+
+def re_card(hw, ipa, pos, level, topic, zh, core, examples, note="", added=None):
+    """A word card for the RE- Vocabulary Family section.
+
+    examples = [(english with {target}, chinese), ...]; start the English with 🔧 for an engineering example.
+    level: "1" 日常高频, "2" 职场高频, "3" 进阶词汇, "4" 专业词汇; topic 1-9 (10 is for compare_card).
+    """
+    assert str(level) in RE_LEVELS and 1 <= int(topic) <= 9 and len(examples) >= 2, hw
+    tgt = lambda s: re.sub(r"\{(.+?)\}", lambda m: T(m.group(1)), s)
+    ph = f'{ipa} <i>{pos}</i>' if ipa else f'<i>{pos}</i>'
+    body = "\n".join(f"          <li>{tgt(en)}{cjk(zh)}</li>" for en, zh in examples)
+    n = f'\n        <p class="note">{note}</p>' if note else ""
+    return f'''      <article class="card" data-cat="re" data-added="{added or D}" data-updated="{NOW}" data-level="{level}" data-topic="{int(topic)}">
+        <div class="card-h"><h3 class="hw">{hw} <span class="ph">{ph}</span></h3><span class="badge b-re">re-</span><span class="lvl l{level}">{RE_LEVELS[str(level)]}</span></div>
+        <p class="zh">{zh}</p>
+        <p class="core">{core}</p>
+        <ul class="ex">
+{body}
+        </ul>{n}
+      </article>
+
+'''
+
+
+def compare_card(hw, level, zh, core, words, examples, note, added=None, topic=10):
+    """A Semantic Comparison card: one block per word (core meaning / where it is used / example),
+    then contrast examples and a note on what cannot be swapped.
+
+    words = [(word, core, used_for, example), ...]; examples = [(english with {target}, chinese), ...]
+    """
+    assert str(level) in RE_LEVELS and len(words) >= 2 and examples, hw
+    tgt = lambda s: re.sub(r"\{(.+?)\}", lambda m: T(m.group(1)), s)
+    groups = "".join(mg(w, [("核心", c), ("用在", u), ("例", e)]) for w, c, u, e in words)
+    body = "\n".join(f"          <li>{tgt(en)}{cjk(zh)}</li>" for en, zh in examples)
+    return f'''      <article class="card" data-cat="re" data-added="{added or D}" data-updated="{NOW}" data-level="{level}" data-topic="{topic}">
+        <div class="card-h"><h3 class="hw">{hw}</h3><span class="badge b-re">re- 对比</span><span class="lvl l{level}">{RE_LEVELS[str(level)]}</span></div>
+        <p class="zh">{zh}</p>
+        <p class="core">{core}</p>
+        <div class="map">
+{groups}        </div>
+        <ul class="ex">
+{body}
+        </ul>
+        <p class="note">{note}</p>
+      </article>
+
+'''
+
+
+def insert_topic(html, topic, block, top=False, prefix="sp"):
+    """Add a card to a topic sub-grid, e.g. prefix "sp" (Spatial) or "re" (RE family);
+    at the end, or at the top with top=True."""
+    m = re.search(rf'<div class="sub" id="{prefix}-{int(topic):02d}">.*?<div class="grid">\n\n(.*?)    </div>\n  </div>', html, re.S)
     assert m, topic
     i = m.start(1) if top else m.end(1)
     return html[:i] + block + html[i:]

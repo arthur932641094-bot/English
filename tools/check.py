@@ -57,14 +57,17 @@ for m in cards:
         err(f"line {line}: {hw!r} has no data-added date")
     elif not re.fullmatch(r"\d{4}-\d{2}-\d{2}", added.group(1)):
         err(f"line {line}: {hw!r} has a malformed date {added.group(1)!r}")
-    if cat and cat.group(1) == "spatial":
+    # topic sections: spatial (levels 1-3, topics 1-14, needs a 🔧 example) and re (levels 1-4, topics 1-10)
+    rules = {"spatial": ("123", 14, True), "re": ("1234", 10, False)}
+    if cat and cat.group(1) in rules:
+        levels, ntopics, need_eng = rules[cat.group(1)]
         lv = re.search(r'data-level="([^"]*)"', attrs)
         tp = re.search(r'data-topic="([^"]*)"', attrs)
-        if not lv or lv.group(1) not in ("1", "2", "3"):
-            err(f"line {line}: {hw!r} spatial card needs data-level 1, 2 or 3")
-        if not tp or not tp.group(1).isdigit() or not 1 <= int(tp.group(1)) <= 14:
-            err(f"line {line}: {hw!r} spatial card needs data-topic 1-14")
-        if '<ul class="ex">' in body and "🔧" not in body:
+        if not lv or lv.group(1) not in levels:
+            err(f"line {line}: {hw!r} {cat.group(1)} card needs data-level in {'/'.join(levels)}")
+        if not tp or not tp.group(1).isdigit() or not 1 <= int(tp.group(1)) <= ntopics:
+            err(f"line {line}: {hw!r} {cat.group(1)} card needs data-topic 1-{ntopics}")
+        if need_eng and '<ul class="ex">' in body and "🔧" not in body:
             err(f"line {line}: {hw!r} spatial card has no engineering (🔧) example")
     upd = re.search(r'data-updated="([^"]*)"', attrs)
     if upd:
