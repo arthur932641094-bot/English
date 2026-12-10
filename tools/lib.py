@@ -190,7 +190,7 @@ def edit_card(html, hw, add_note=None, add_ex=None, tr=None, touched=True):
             blk = blk[:i] + add_note + blk[i:]
         else:
             i = blk.rfind('      </article>')
-            blk = blk[:i] + f'  <p class="note">{add_note}</p>\n' + blk[i:]
+            blk = blk[:i] + f'        <p class="note">{add_note}</p>\n' + blk[i:]
     return html[:m.start()] + blk + html[m.end():]
 
 
