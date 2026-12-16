@@ -245,6 +245,11 @@
   :root[data-theme="dark"]{--badge-re:#7CC8D6;}
   .b-re{color:var(--badge-re);}
   .lvl.l4{color:var(--badge-cluster);}
+  /* ---- Electrical & Electronics section ---- */
+  :root{--badge-ee:#B5651D;}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--badge-ee:#E8A563;}}
+  :root[data-theme="dark"]{--badge-ee:#E8A563;}
+  .b-ee{color:var(--badge-ee);}
 </style>
 </head>
 <body>
@@ -255,7 +260,7 @@
     <h1 class="title">Arthur's English Notebook</h1>
     <p class="subtitle">口语笔记整理版。每条只做三件事：一句中文底色给你砸下来的感觉，一句自然英文抓核心，几个自带情景的例句让你一看就懂。</p>
     <div class="meta">
-      <span><b id="entryCount">150+</b> entries · 9 categories</span>
+      <span><b id="entryCount">150+</b> entries · 10 categories</span>
       <span>Last updated <b id="lastUpdated">2026</b></span>
           </div>
     <div class="legend">
@@ -282,6 +287,7 @@
       <button class="chip" data-f="cluster" aria-pressed="false">词群 Cluster</button>
       <button class="chip" data-f="spatial" aria-pressed="false">空间 Spatial</button>
       <button class="chip" data-f="re" aria-pressed="false">RE 词群</button>
+      <button class="chip" data-f="ee" aria-pressed="false">电气 EE</button>
     </div>
     <div class="sort-row">
       <label class="sort-label" for="sortSel">排序 Sort:</label>
@@ -307,7 +313,7 @@
 
   <!-- ============ SECTION 1: CHUNKS ============ -->
   <section id="chunks" data-sec="chunk">
-    <div class="sec-h"><h2>Phrasal Verbs &amp; Chunks</h2><span class="cn">动词短语 · 搭配</span><span class="sec-count">1 / 9</span></div>
+    <div class="sec-h"><h2>Phrasal Verbs &amp; Chunks</h2><span class="cn">动词短语 · 搭配</span><span class="sec-count">1 / 10</span></div>
     <div class="sec-rule"></div>
     <div class="grid">
 
@@ -2849,7 +2855,7 @@
 
   <!-- ============ SECTION 2: WORDS ============ -->
   <section id="words" data-sec="word">
-    <div class="sec-h"><h2>Single Words</h2><span class="cn">词</span><span class="sec-count">2 / 9</span></div>
+    <div class="sec-h"><h2>Single Words</h2><span class="cn">词</span><span class="sec-count">2 / 10</span></div>
     <div class="sec-rule"></div>
     <div class="grid">
 
@@ -14100,7 +14106,7 @@
 
   <!-- ============ SECTION 3: PHRASES ============ -->
   <section id="phrases" data-sec="phrase">
-    <div class="sec-h"><h2>Phrases &amp; Expressions</h2><span class="cn">短语 · 表达</span><span class="sec-count">3 / 9</span></div>
+    <div class="sec-h"><h2>Phrases &amp; Expressions</h2><span class="cn">短语 · 表达</span><span class="sec-count">3 / 10</span></div>
     <div class="sec-rule"></div>
     <div class="grid">
 
@@ -14614,7 +14620,7 @@
 
   <!-- ============ SECTION 4: SENTENCES ============ -->
   <section id="sentences" data-sec="sentence">
-    <div class="sec-h"><h2>Whole Sentences</h2><span class="cn">句子</span><span class="sec-count">4 / 9</span></div>
+    <div class="sec-h"><h2>Whole Sentences</h2><span class="cn">句子</span><span class="sec-count">4 / 10</span></div>
     <div class="sec-rule"></div>
     <div class="grid">
 
@@ -15310,7 +15316,7 @@
 
   <!-- ============ SECTION 5: GRAMMAR ============ -->
   <section id="grammar" data-sec="grammar">
-    <div class="sec-h"><h2>Grammar &amp; Usage</h2><span class="cn">语法 · 辨析</span><span class="sec-count">5 / 9</span></div>
+    <div class="sec-h"><h2>Grammar &amp; Usage</h2><span class="cn">语法 · 辨析</span><span class="sec-count">5 / 10</span></div>
     <div class="sec-rule"></div>
     <div class="grid">
 
@@ -15612,7 +15618,7 @@
 
   <!-- ============ SECTION 6: SLANG ============ -->
   <section id="slang" data-sec="slang">
-    <div class="sec-h"><h2>Aussie Slang</h2><span class="cn">澳洲俚语</span><span class="sec-count">6 / 9</span></div>
+    <div class="sec-h"><h2>Aussie Slang</h2><span class="cn">澳洲俚语</span><span class="sec-count">6 / 10</span></div>
     <div class="sec-rule"></div>
     <div class="grid">
 
@@ -16608,7 +16614,7 @@
 
   <!-- ============ SECTION 7: CLUSTERS ============ -->
   <section id="clusters" data-sec="cluster">
-    <div class="sec-h"><h2>Theme Clusters</h2><span class="cn">词群 · 词汇地图</span><span class="sec-count">7 / 9</span></div>
+    <div class="sec-h"><h2>Theme Clusters</h2><span class="cn">词群 · 词汇地图</span><span class="sec-count">7 / 10</span></div>
     <div class="sec-rule"></div>
     <div class="grid">
 
@@ -18897,7 +18903,7 @@
 
   <!-- ============ SECTION 8: SPATIAL VOCABULARY ============ -->
   <section id="spatial" data-sec="spatial" data-order="fixed">
-    <div class="sec-h"><h2>Spatial Vocabulary</h2><span class="cn">空间 · 方位 · 方向 · 几何</span><span class="sec-count">8 / 9</span></div>
+    <div class="sec-h"><h2>Spatial Vocabulary</h2><span class="cn">空间 · 方位 · 方向 · 几何</span><span class="sec-count">8 / 10</span></div>
     <div class="sec-rule"></div>
     <p class="sp-intro">按 14 个小专题排列。每张卡标了等级：<span class="lvl l1">日常高频</span> <span class="lvl l2">工程高频</span> <span class="lvl l3">进阶专业</span>，可以用上方的“等级 Level”筛选；🔧 = 工程现场例句。</p>
     <nav class="sub-nav" aria-label="Spatial topics"><a class="subnav" href="#sp-01">1 基础空间方位</a><a class="subnav" href="#sp-02">2 三维物体结构与表面</a><a class="subnav" href="#sp-03">3 相对位置与空间关系</a><a class="subnav" href="#sp-04">4 地理方位与指南针方向</a><a class="subnav" href="#sp-05">5 包围、环绕、覆盖与嵌入</a><a class="subnav" href="#sp-06">6 二维几何关系</a><a class="subnav" href="#sp-07">7 三维空间与工程方向</a><a class="subnav" href="#sp-08">8 移动与运动方向</a><a class="subnav" href="#sp-09">9 三维旋转与姿态</a><a class="subnav" href="#sp-10">10 凸起、凹陷及表面形态</a><a class="subnav" href="#sp-11">11 安装位置与物体朝向</a><a class="subnav" href="#sp-12">12 空间排列与分布</a><a class="subnav" href="#sp-13">13 管道、容器与流体方向</a><a class="subnav" href="#sp-14">14 工程图纸与观察视角</a></nav>
@@ -23726,7 +23732,7 @@
 
   <!-- ============ SECTION 9: RE- VOCABULARY FAMILY ============ -->
   <section id="re" data-sec="re" data-order="fixed">
-    <div class="sec-h"><h2>RE- Vocabulary Family</h2><span class="cn">RE 开头的词群</span><span class="sec-count">9 / 9</span></div>
+    <div class="sec-h"><h2>RE- Vocabulary Family</h2><span class="cn">RE 开头的词群</span><span class="sec-count">9 / 10</span></div>
     <div class="sec-rule"></div>
     <p class="sp-intro">收录以 re 开头、意思不能靠“re + 动词”直接拆出来的词，按语义分 9 组，第 10 组是易混词对比。每张卡标了等级：<span class="lvl l1">日常高频</span> <span class="lvl l2">职场高频</span> <span class="lvl l3">进阶词汇</span> <span class="lvl l4">专业词汇</span>，可以用上方的“等级 Level”筛选；🔧 = 工程现场例句。各组标题下列出单词本里已有的相关卡。</p>
     <nav class="sub-nav" aria-label="RE topics"><a class="subnav" href="#re-01">1 返回、恢复、反转</a><a class="subnav" href="#re-02">2 保留、限制、抵抗</a><a class="subnav" href="#re-03">3 拒绝、撤销、放弃、解除</a><a class="subnav" href="#re-04">4 减少、调整、解决、改善</a><a class="subnav" href="#re-05">5 表达、交流、认知、信息</a><a class="subnav" href="#re-06">6 情绪、态度、性格、行为</a><a class="subnav" href="#re-07">7 商务、职场、责任、获取</a><a class="subnav" href="#re-08">8 工程与技术词汇</a><a class="subnav" href="#re-09">9 其他值得掌握的独立词汇</a><a class="subnav" href="#re-10">10 易混词对比</a></nav>
@@ -25755,6 +25761,757 @@
           <li>🔧 Never leave live conductors <b class="t">exposed</b> — fit the shrouds. <span class="cjk">绝不能让带电导体裸露在外，装上护罩。</span></li>
         </ul>
         <p class="note"><b>不能互换</b>：disclose 用于<b>信息</b>，强调“有义务、正式地”说出来（disclose a person ✗）；expose 揭露的通常是<b>坏事</b>，或者让人、物<b>暴露于危险</b>（exposed to noise / heat）；reveal 最中性，可以是好消息，也可以是“揭开后看见”。 🇦🇺 <b>non-disclosure agreement (NDA)</b> = 保密协议；WHS 里常说 <b>exposure</b> to noise、silica、heat。另见 reveal、exposed 卡。 另见 conspiracy · conspire 卡。</p>
+      </article>
+
+    </div>
+  </div>
+  </section>
+
+  <!-- ============ SECTION 10: ELECTRICAL & ELECTRONICS ============ -->
+  <section id="ee" data-sec="ee" data-order="fixed">
+    <div class="sec-h"><h2>Electrical &amp; Electronics</h2><span class="cn">电气电子工程词汇</span><span class="sec-count">10 / 10</span></div>
+    <div class="sec-rule"></div>
+    <p class="sp-intro">按 13 个小专题排列。每组先有一张“EE 词表”，列出这一组的全部术语和中文；常用、易混的词另有完整单词卡。等级：<span class="lvl l2">职场高频</span> <span class="lvl l3">进阶词汇</span> <span class="lvl l4">专业词汇</span>；🔧 = 工程现场例句。各组标题下列出单词本里已有的相关卡。</p>
+    <nav class="sub-nav" aria-label="EE topics"><a class="subnav" href="#ee-01">1 电学基础</a><a class="subnav" href="#ee-02">2 电子元器件</a><a class="subnav" href="#ee-03">3 电路设计</a><a class="subnav" href="#ee-04">4 信号与信号处理</a><a class="subnav" href="#ee-05">5 电力电子</a><a class="subnav" href="#ee-06">6 PCB 设计与制造</a><a class="subnav" href="#ee-07">7 嵌入式与通信</a><a class="subnav" href="#ee-08">8 测量与故障排查</a><a class="subnav" href="#ee-09">9 工业电气</a><a class="subnav" href="#ee-10">10 传感器与仪表</a><a class="subnav" href="#ee-11">11 阴极保护与腐蚀</a><a class="subnav" href="#ee-12">12 工程动词</a><a class="subnav" href="#ee-13">13 工程形容词</a></nav>
+  <div class="sub" id="ee-01">
+    <div class="sub-h"><h3 class="sub-title">1 · 电学基础 <span class="en">Electrical fundamentals</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 resistance、reactance、resistivity、conduct、discharge 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="1">
+        <div class="card-h"><h3 class="hw">EE 词表 · 电学基础 · Electrical fundamentals</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">电学最基本的量和概念：电压、电流、电阻这“三兄弟”，交流电里的阻抗、电抗，还有电场、磁场和材料特性。看懂说明书、规格书、计算书都离不开。</p>
+        <p class="core">Basic electrical quantities and concepts: voltage, current, resistance, impedance, fields and material properties.</p>
+        <div class="map">
+          <div class="mg"><h4>① 电压、电流、电阻 · V, I, R</h4>
+            <div class="row"><b>voltage (V)</b><span>电压：推动电流的“压力”，单位 volt（伏）</span></div>
+            <div class="row"><b>current (I)</b><span>电流：电荷流动，单位 ampere / amp（安）；口语 amps</span></div>
+            <div class="row"><b>resistance (R)</b><span>电阻：阻碍电流，单位 ohm（Ω，欧）（另见 resistance 卡）</span></div>
+            <div class="row"><b>conductance (G)</b><span>电导：电阻的倒数，单位 siemens（S）</span></div>
+            <div class="row"><b>potential difference (p.d.)</b><span>电势差：两点之间的电压，教材说法</span></div>
+            <div class="row"><b>electromotive force (EMF)</b><span>电动势：电源本身产生的电压（电池、发电机）</span></div>
+            <div class="row"><b>electrical charge (Q)</b><span>电荷：单位 coulomb（C，库仑）</span></div>
+          </div>
+          <div class="mg"><h4>② 交流电里的“阻” · Impedance & reactance</h4>
+            <div class="row"><b>impedance (Z)</b><span>阻抗：交流电路的总“阻力”= 电阻 + 电抗，单位 Ω</span></div>
+            <div class="row"><b>reactance (X)</b><span>电抗：电感、电容对交流电的阻碍（另见 reactance 卡）</span></div>
+            <div class="row"><b>admittance (Y)</b><span>导纳：阻抗的倒数</span></div>
+            <div class="row"><b>capacitance (C)</b><span>电容：储存电荷的能力，单位 farad（F，法拉），常用 µF、nF、pF</span></div>
+            <div class="row"><b>inductance (L)</b><span>电感：阻碍电流变化的能力，单位 henry（H，亨利）</span></div>
+          </div>
+          <div class="mg"><h4>③ 材料特性 · Material properties</h4>
+            <div class="row"><b>conductivity (σ)</b><span>电导率：材料导电好不好（铜、铝高）</span></div>
+            <div class="row"><b>resistivity (ρ)</b><span>电阻率：材料本身的电阻特性，土壤电阻率影响接地（另见 resistivity 卡）</span></div>
+            <div class="row"><b>permittivity (ε)</b><span>介电常数、介电率：材料“存电场”的能力</span></div>
+            <div class="row"><b>permeability (µ)</b><span>磁导率：材料让磁力线通过的能力（铁芯高）</span></div>
+            <div class="row"><b>dielectric</b><span>电介质：绝缘材料，放在电容两极之间</span></div>
+            <div class="row"><b>dielectric strength</b><span>介电强度：绝缘材料能承受的最高电场，单位 kV/mm</span></div>
+            <div class="row"><b>electrical breakdown</b><span>电击穿：绝缘扛不住，突然导电、打火</span></div>
+          </div>
+          <div class="mg"><h4>④ 电场与磁场 · Fields</h4>
+            <div class="row"><b>electric field (E)</b><span>电场：单位 V/m</span></div>
+            <div class="row"><b>magnetic field (H / B)</b><span>磁场</span></div>
+            <div class="row"><b>magnetic flux (Φ)</b><span>磁通量：单位 weber（Wb）</span></div>
+            <div class="row"><b>magnetic flux density (B)</b><span>磁通密度：单位 tesla（T）</span></div>
+            <div class="row"><b>electromagnetic induction</b><span>电磁感应：磁场变化产生电压，变压器、发电机的原理</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>欧姆定律</b>读作 Ohm's law：V = I × R，“V equals I R”。<b>voltage vs current</b>：voltage 是“压力”，current 是“流量”，说电工伤害时 “it's the current that kills”。<b>resistance vs impedance</b>：直流只有 resistance；交流里有电感、电容，总阻碍叫 impedance。<b>conductivity vs conductance</b>：-ivity 是材料特性，-ance 是具体某个东西的数值（resistivity / resistance 同理）。读音：impedance im-PEE-dence；capacitance ka-PA-si-tence；permittivity per-mi-TIV-i-ty。🇦🇺 澳洲民用电是 230 V、50 Hz 单相，工业常见 400 V 三相；单位写法用 V、A、Ω、Hz，数字和单位之间空一格（230 V）。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-02">
+    <div class="sub-h"><h3 class="sub-title">2 · 电子元器件 <span class="en">Electronic components</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 relay、rectifier、oscillator、proximity、strain、decouple 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="2">
+        <div class="card-h"><h3 class="hw">EE 词表 · 电子元器件 · Electronic components</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">电路板和电气柜里最常见的元器件：被动元件（电阻、电容、电感）、半导体（二极管、晶体管）、开关保护（继电器、接触器、熔断器、断路器），以及把物理量和电信号互相转换的传感器、执行器。</p>
+        <p class="core">Common electronic and electrical components: passive parts, semiconductors, switching and protection devices, sensors and actuators.</p>
+        <div class="map">
+          <div class="mg"><h4>① 被动元件 · Passive components</h4>
+            <div class="row"><b>resistor</b><span>电阻器（零件）；resistance 是电阻值</span></div>
+            <div class="row"><b>capacitor</b><span>电容器：储能、滤波、去耦；俗称 cap</span></div>
+            <div class="row"><b>inductor / choke</b><span>电感器 / 扼流圈</span></div>
+            <div class="row"><b>potentiometer (pot)</b><span>电位器：可调电阻，旋钮那种</span></div>
+            <div class="row"><b>thermistor (NTC / PTC)</b><span>热敏电阻：电阻随温度变</span></div>
+            <div class="row"><b>varistor (MOV)</b><span>压敏电阻：过压时导通，防浪涌</span></div>
+            <div class="row"><b>shunt resistor</b><span>分流电阻：很小的电阻，测它两端电压来算电流</span></div>
+            <div class="row"><b>ferrite bead</b><span>磁珠：套在线上或焊在板上，滤高频干扰</span></div>
+          </div>
+          <div class="mg"><h4>② 半导体 · Semiconductors</h4>
+            <div class="row"><b>diode</b><span>二极管：电流只能单向流</span></div>
+            <div class="row"><b>Zener diode</b><span>稳压二极管：反向击穿时电压稳定</span></div>
+            <div class="row"><b>Schottky diode</b><span>肖特基二极管：压降小、开关快</span></div>
+            <div class="row"><b>TVS diode</b><span>瞬态电压抑制二极管：吸收浪涌、ESD</span></div>
+            <div class="row"><b>transistor</b><span>晶体管：放大或开关</span></div>
+            <div class="row"><b>BJT (bipolar junction transistor)</b><span>双极型晶体管</span></div>
+            <div class="row"><b>MOSFET</b><span>场效应管：读 MOSS-fet，开关电源、电机驱动常用</span></div>
+            <div class="row"><b>IGBT</b><span>绝缘栅双极型晶体管：变频器、逆变器里的大功率开关</span></div>
+            <div class="row"><b>thyristor / SCR</b><span>晶闸管、可控硅：软启动、调压</span></div>
+            <div class="row"><b>rectifier</b><span>整流器：交流变直流（另见 rectifier 卡）</span></div>
+            <div class="row"><b>optocoupler / opto-isolator</b><span>光耦：用光传信号，两边电气隔离</span></div>
+          </div>
+          <div class="mg"><h4>③ 集成电路与时钟 · ICs & timing</h4>
+            <div class="row"><b>integrated circuit (IC) / chip</b><span>集成电路、芯片</span></div>
+            <div class="row"><b>operational amplifier (op-amp)</b><span>运算放大器：读 OP-amp</span></div>
+            <div class="row"><b>instrumentation amplifier</b><span>仪表放大器：放大传感器的小差分信号</span></div>
+            <div class="row"><b>comparator</b><span>比较器：比较两个电压，输出高或低</span></div>
+            <div class="row"><b>multiplexer (mux)</b><span>多路复用器：多路信号选一路</span></div>
+            <div class="row"><b>voltage regulator</b><span>稳压器</span></div>
+            <div class="row"><b>crystal oscillator</b><span>有源晶振：自带电路，直接输出时钟</span></div>
+            <div class="row"><b>quartz crystal</b><span>无源晶振：需要外部电路才起振</span></div>
+          </div>
+          <div class="mg"><h4>④ 开关与保护 · Switching & protection</h4>
+            <div class="row"><b>relay</b><span>继电器：小电流控制大电流的开关（另见 relay 卡）</span></div>
+            <div class="row"><b>contactor</b><span>接触器：大功率的“继电器”，控制电机、加热器</span></div>
+            <div class="row"><b>reed switch</b><span>干簧管：磁铁靠近就吸合，门磁、液位开关</span></div>
+            <div class="row"><b>fuse</b><span>熔断器、保险丝：过流就熔断，一次性</span></div>
+            <div class="row"><b>circuit breaker (CB)</b><span>断路器：过流跳闸，可复位；MCB 小型断路器、MCCB 塑壳断路器</span></div>
+            <div class="row"><b>transformer</b><span>变压器：改变交流电压，也做隔离</span></div>
+          </div>
+          <div class="mg"><h4>⑤ 传感、执行 · Sensors & actuators</h4>
+            <div class="row"><b>transducer</b><span>换能器：把一种能量变成另一种（压力 → 电信号）</span></div>
+            <div class="row"><b>strain gauge</b><span>应变片：贴在构件上测变形</span></div>
+            <div class="row"><b>load cell</b><span>称重传感器</span></div>
+            <div class="row"><b>Hall effect sensor</b><span>霍尔传感器：测磁场、电流、转速</span></div>
+            <div class="row"><b>actuator</b><span>执行器：把电信号变成动作（阀门执行器、气缸）</span></div>
+            <div class="row"><b>solenoid</b><span>电磁线圈、电磁阀线圈：通电吸合，推动阀芯或锁舌</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>-or 是零件，-ance 是数值</b>：resistor / resistance、capacitor / capacitance、inductor / inductance。<b>relay vs contactor</b>：relay 小，多用于控制信号；contactor 大，用来通断电机等主回路负载。<b>fuse vs circuit breaker</b>：fuse 熔了要换；breaker 跳了可以 reset。读音：thyristor thy-RIS-tor；varistor va-RIS-tor；solenoid SOL-uh-noyd；Zener ZEE-ner。🇦🇺 澳洲电工口语：breaker 也说 “the CB”，配电盘里的漏电保护器叫 RCD 或 “safety switch”（见工业电气组）；坏的 contactor 常听到 “the contactor's welded”（触点粘死了）。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-03">
+    <div class="sub-h"><h3 class="sub-title">3 · 电路设计 <span class="en">Circuit design</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 offset、decouple、coupling、attenuate、regulate 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="3">
+        <div class="card-h"><h3 class="hw">EE 词表 · 电路设计 · Circuit design</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">画原理图、设计电路时常用的说法：分压、上拉下拉、去耦旁路、反馈、增益、偏置、隔离、接地方式，以及寄生参数、时间常数这类“看不见但影响很大”的东西。</p>
+        <p class="core">Terms used when drawing schematics and designing circuits: dividers, pull-ups, feedback, gain, bias, isolation, grounding and parasitics.</p>
+        <div class="map">
+          <div class="mg"><h4>① 图纸与结构 · Drawings & structure</h4>
+            <div class="row"><b>schematic / circuit diagram</b><span>电路原理图</span></div>
+            <div class="row"><b>circuit topology</b><span>电路拓扑：电路的结构形式（半桥、全桥、Buck…）</span></div>
+            <div class="row"><b>equivalent circuit</b><span>等效电路</span></div>
+            <div class="row"><b>power rail</b><span>电源轨：板上的电源线（3V3 rail、5 V rail）</span></div>
+          </div>
+          <div class="mg"><h4>② 常用小电路 · Building blocks</h4>
+            <div class="row"><b>voltage divider</b><span>分压电路：两个电阻把电压按比例分</span></div>
+            <div class="row"><b>current divider</b><span>分流电路</span></div>
+            <div class="row"><b>pull-up / pull-down resistor</b><span>上拉 / 下拉电阻：让输入脚在没接东西时有确定电平</span></div>
+            <div class="row"><b>decoupling capacitor</b><span>去耦电容：芯片电源脚旁边的小电容（另见 decouple 卡）</span></div>
+            <div class="row"><b>bypass capacitor</b><span>旁路电容：把高频噪声旁路到地</span></div>
+            <div class="row"><b>coupling capacitor</b><span>耦合电容：隔直流、通交流信号</span></div>
+            <div class="row"><b>current limiting</b><span>限流</span></div>
+            <div class="row"><b>impedance matching</b><span>阻抗匹配：射频、长线传输要匹配才不反射</span></div>
+          </div>
+          <div class="mg"><h4>③ 放大与反馈 · Gain & feedback</h4>
+            <div class="row"><b>feedback loop</b><span>反馈回路</span></div>
+            <div class="row"><b>positive / negative feedback</b><span>正反馈 / 负反馈：负反馈让系统稳定</span></div>
+            <div class="row"><b>gain</b><span>增益：放大倍数，常用 dB</span></div>
+            <div class="row"><b>attenuation</b><span>衰减</span></div>
+            <div class="row"><b>bias</b><span>偏置：给晶体管、运放设置工作点</span></div>
+            <div class="row"><b>offset</b><span>偏移、失调（运放 input offset voltage）（另见 offset 卡）</span></div>
+            <div class="row"><b>saturation / cut-off</b><span>饱和 / 截止：晶体管当开关时的两个状态</span></div>
+            <div class="row"><b>threshold voltage</b><span>阈值电压</span></div>
+            <div class="row"><b>forward / reverse bias</b><span>正向 / 反向偏置</span></div>
+            <div class="row"><b>hysteresis</b><span>迟滞：上升和下降的切换点不同，防止来回抖动</span></div>
+            <div class="row"><b>slew rate</b><span>压摆率：输出电压最快能变多快，V/µs</span></div>
+            <div class="row"><b>time constant (τ)</b><span>时间常数：RC 或 L/R，决定充放电快慢</span></div>
+          </div>
+          <div class="mg"><h4>④ 接地与隔离 · Grounding & isolation</h4>
+            <div class="row"><b>galvanic isolation</b><span>电气隔离：两边没有直接导电通路（变压器、光耦、隔离电源）</span></div>
+            <div class="row"><b>common ground</b><span>公共地</span></div>
+            <div class="row"><b>floating ground</b><span>浮地：不和大地或其他地相连</span></div>
+            <div class="row"><b>virtual ground</b><span>虚拟地：运放电路里电位等于地但没接地</span></div>
+            <div class="row"><b>ground loop</b><span>接地回路：两点接地形成环路，引入干扰、嗡嗡声</span></div>
+            <div class="row"><b>input / output impedance</b><span>输入 / 输出阻抗</span></div>
+            <div class="row"><b>common-mode / differential voltage</b><span>共模 / 差模电压</span></div>
+            <div class="row"><b>CMRR (common-mode rejection ratio)</b><span>共模抑制比</span></div>
+            <div class="row"><b>parasitic capacitance / inductance</b><span>寄生电容 / 寄生电感：走线、引脚自带的“不想要的”参数</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>decoupling vs bypass capacitor</b>：很多人混用；严格说 decoupling 强调“给芯片就近供电、隔开噪声”，bypass 强调“把噪声旁路到地”，实际常是同一颗电容。<b>ground（美）vs earth（澳、英）</b>：电路板里的参考地两边都说 ground / GND；接大地、保护接地澳洲说 earth。<b>positive feedback</b> 在工程里不是“好评”，而是会让系统越来越偏、甚至振荡的反馈。读音：schematic skee-MAT-ik；hysteresis his-tuh-REE-sis；parasitic pa-ruh-SIT-ik。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-04">
+    <div class="sub-h"><h3 class="sub-title">4 · 信号与信号处理 <span class="en">Signals & signal processing</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 resonance、envelope、noise、ripple、oscillator、fluctuate、acquire · acquisition 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="4">
+        <div class="card-h"><h3 class="hw">EE 词表 · 信号与信号处理 · Signals & signal processing</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">描述信号和波形的词：幅值、频率、相位、频谱、噪声干扰、采样，以及滤波器和系统动态响应（超调、稳定时间、阻尼、裕度）。看示波器、做振动分析、调 PID 都用得上。</p>
+        <p class="core">Words for describing signals and waveforms, noise, sampling, filters and dynamic response.</p>
+        <div class="map">
+          <div class="mg"><h4>① 波形基本量 · Waveform basics</h4>
+            <div class="row"><b>waveform</b><span>波形：正弦波 sine wave、方波 square wave、三角波 triangle wave</span></div>
+            <div class="row"><b>amplitude</b><span>振幅；peak / peak-to-peak 峰值 / 峰峰值</span></div>
+            <div class="row"><b>frequency (f)</b><span>频率，单位 Hz</span></div>
+            <div class="row"><b>period (T)</b><span>周期：T = 1/f</span></div>
+            <div class="row"><b>phase shift / phase difference</b><span>相移 / 相位差，单位度或弧度</span></div>
+            <div class="row"><b>duty cycle</b><span>占空比：一个周期里高电平占多少 %</span></div>
+            <div class="row"><b>pulse width</b><span>脉冲宽度</span></div>
+            <div class="row"><b>rising / falling edge</b><span>上升沿 / 下降沿</span></div>
+            <div class="row"><b>envelope</b><span>包络：振动分析里的包络解调（另见 envelope 卡）</span></div>
+          </div>
+          <div class="mg"><h4>② 频域 · Frequency domain</h4>
+            <div class="row"><b>time domain / frequency domain</b><span>时域 / 频域</span></div>
+            <div class="row"><b>frequency spectrum</b><span>频谱</span></div>
+            <div class="row"><b>bandwidth</b><span>带宽</span></div>
+            <div class="row"><b>fundamental frequency</b><span>基频：电网里就是 50 Hz</span></div>
+            <div class="row"><b>harmonics</b><span>谐波：基频的整数倍（3rd、5th harmonic），变频器、开关电源产生</span></div>
+            <div class="row"><b>resonance / resonant frequency</b><span>谐振 / 谐振频率（另见 resonance 卡）</span></div>
+            <div class="row"><b>oscillation</b><span>振荡</span></div>
+            <div class="row"><b>Fourier transform / fast Fourier transform (FFT)</b><span>傅里叶变换 / 快速傅里叶变换：把时域信号变成频谱</span></div>
+            <div class="row"><b>modulation / demodulation</b><span>调制 / 解调</span></div>
+          </div>
+          <div class="mg"><h4>③ 噪声与采样 · Noise & sampling</h4>
+            <div class="row"><b>noise</b><span>噪声（另见 noise 卡）</span></div>
+            <div class="row"><b>interference</b><span>干扰</span></div>
+            <div class="row"><b>ripple</b><span>纹波：直流上叠的小波动（另见 ripple 卡）</span></div>
+            <div class="row"><b>distortion</b><span>失真：波形变形</span></div>
+            <div class="row"><b>jitter</b><span>时序抖动：时钟边沿时间不稳</span></div>
+            <div class="row"><b>signal-to-noise ratio (SNR)</b><span>信噪比，dB</span></div>
+            <div class="row"><b>sampling rate</b><span>采样率：每秒采多少点，S/s</span></div>
+            <div class="row"><b>aliasing</b><span>混叠：采样太慢，高频被“看成”低频</span></div>
+            <div class="row"><b>quantisation</b><span>量化：把连续值变成离散的数字台阶</span></div>
+            <div class="row"><b>signal conditioning</b><span>信号调理：放大、滤波、隔离，让信号能被采集</span></div>
+          </div>
+          <div class="mg"><h4>④ 滤波器 · Filters</h4>
+            <div class="row"><b>low-pass / high-pass filter</b><span>低通 / 高通滤波器</span></div>
+            <div class="row"><b>band-pass filter</b><span>带通滤波器</span></div>
+            <div class="row"><b>notch filter</b><span>陷波滤波器：专门去掉某个频率（比如 50 Hz 工频干扰）</span></div>
+            <div class="row"><b>cut-off frequency</b><span>截止频率，-3 dB 点</span></div>
+          </div>
+          <div class="mg"><h4>⑤ 动态响应 · Dynamic response</h4>
+            <div class="row"><b>transient / steady-state response</b><span>瞬态 / 稳态响应</span></div>
+            <div class="row"><b>frequency response</b><span>频率响应</span></div>
+            <div class="row"><b>overshoot</b><span>超调：冲过目标值</span></div>
+            <div class="row"><b>settling time</b><span>稳定时间：进入允许误差带所需的时间</span></div>
+            <div class="row"><b>damping</b><span>阻尼：抑制振荡（under-damped 欠阻尼、over-damped 过阻尼）</span></div>
+            <div class="row"><b>phase margin / gain margin</b><span>相位裕度 / 增益裕度：控制系统稳定性的指标</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>period vs frequency</b>：period 是时间（ms），frequency 是每秒次数（Hz），互为倒数。<b>noise vs interference</b>：noise 偏随机、来自器件本身；interference 偏外来、有来源（电机、变频器、对讲机）。<b>harmonics</b> 一般说复数；THD（total harmonic distortion）= 总谐波畸变率，电能质量报告常见。读音：aliasing AY-lee-uh-sing；Fourier FOO-ree-ay；quantisation（澳、英拼 -isation）。🇦🇺 澳洲电网 50 Hz，所以 notch filter 常设在 50 Hz；电能质量要求见各配电公司（如西澳 Western Power）的技术规范。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-05">
+    <div class="sub-h"><h3 class="sub-title">5 · 电力电子 <span class="en">Power electronics</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 rectifier、rectify、discharge、energise、exceed、factor 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="5">
+        <div class="card-h"><h3 class="hw">EE 词表 · 电力电子 · Power electronics</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">交直流、功率、各种电源和变换器，以及过流过压这些保护功能。看电机铭牌、电源规格书、做负载计算都会碰到。</p>
+        <p class="core">AC and DC, power quantities, converters and power supplies, losses, protection features and ratings.</p>
+        <div class="map">
+          <div class="mg"><h4>① 交直流与功率 · AC/DC & power</h4>
+            <div class="row"><b>alternating current (AC)</b><span>交流电</span></div>
+            <div class="row"><b>direct current (DC)</b><span>直流电</span></div>
+            <div class="row"><b>single-phase / three-phase</b><span>单相 / 三相</span></div>
+            <div class="row"><b>active power (P)</b><span>有功功率，单位 W / kW</span></div>
+            <div class="row"><b>reactive power (Q)</b><span>无功功率，单位 var / kvar</span></div>
+            <div class="row"><b>apparent power (S)</b><span>视在功率，单位 VA / kVA</span></div>
+            <div class="row"><b>power factor (PF)</b><span>功率因数：P / S，越接近 1 越好</span></div>
+            <div class="row"><b>root mean square (RMS)</b><span>均方根值、有效值：230 V 就是有效值</span></div>
+            <div class="row"><b>efficiency (η)</b><span>效率</span></div>
+          </div>
+          <div class="mg"><h4>② 变换器与电源 · Converters & supplies</h4>
+            <div class="row"><b>power supply (PSU)</b><span>电源</span></div>
+            <div class="row"><b>switched-mode power supply (SMPS)</b><span>开关电源</span></div>
+            <div class="row"><b>linear regulator</b><span>线性稳压器：简单、低噪声，但发热大</span></div>
+            <div class="row"><b>low-dropout regulator (LDO)</b><span>低压差稳压器</span></div>
+            <div class="row"><b>inverter</b><span>逆变器：直流变交流（太阳能、UPS）</span></div>
+            <div class="row"><b>buck / boost / buck-boost converter</b><span>降压 / 升压 / 升降压转换器</span></div>
+            <div class="row"><b>flyback converter</b><span>反激式转换器：小功率隔离电源常用</span></div>
+            <div class="row"><b>pulse-width modulation (PWM)</b><span>脉宽调制：调占空比来控制平均电压</span></div>
+            <div class="row"><b>switching frequency</b><span>开关频率</span></div>
+          </div>
+          <div class="mg"><h4>③ 损耗与电流特性 · Losses & currents</h4>
+            <div class="row"><b>switching loss / conduction loss</b><span>开关损耗 / 导通损耗</span></div>
+            <div class="row"><b>power dissipation</b><span>功率耗散：变成热量的那部分功率</span></div>
+            <div class="row"><b>inrush current</b><span>上电浪涌电流：刚通电那一下的大电流</span></div>
+            <div class="row"><b>leakage current</b><span>漏电流</span></div>
+            <div class="row"><b>quiescent current</b><span>静态电流：电路空闲时自己耗的电流</span></div>
+            <div class="row"><b>voltage drop</b><span>电压降：电缆越长、越细，压降越大</span></div>
+            <div class="row"><b>dropout voltage</b><span>压差：稳压器正常工作所需的最小输入输出差</span></div>
+            <div class="row"><b>breakdown voltage</b><span>击穿电压</span></div>
+          </div>
+          <div class="mg"><h4>④ 保护功能 · Protection</h4>
+            <div class="row"><b>surge protection (SPD)</b><span>浪涌保护（器）</span></div>
+            <div class="row"><b>reverse polarity protection</b><span>反极性保护：电源接反也不烧</span></div>
+            <div class="row"><b>short-circuit protection</b><span>短路保护</span></div>
+            <div class="row"><b>overvoltage / overcurrent protection</b><span>过压 / 过流保护</span></div>
+            <div class="row"><b>undervoltage lockout (UVLO)</b><span>欠压锁定：电压不够就不工作</span></div>
+            <div class="row"><b>thermal shutdown</b><span>过热关断</span></div>
+          </div>
+          <div class="mg"><h4>⑤ 额定值 · Ratings</h4>
+            <div class="row"><b>rated current / rated voltage</b><span>额定电流 / 额定电压</span></div>
+            <div class="row"><b>derating</b><span>降额使用：高温、密集安装时按比额定值低的值来用</span></div>
+            <div class="row"><b>nominal</b><span>标称的（230 V nominal）</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>kW vs kVA</b>：kW 是有功（真正做功），kVA 是视在（发电机、变压器按它选型），kW = kVA × PF。<b>inverter</b> 在澳洲口语里也常指<b>变频空调</b>（inverter air con）和太阳能逆变器，不一定是电力电子里的电路。<b>RMS</b> 读 R-M-S；PF 读 P-F；SMPS 读 S-M-P-S。🇦🇺 澳洲电压 230 V ±10%（AS 60038），三相 400 V；屋顶光伏极普及，“the inverter's showing a fault” 是家里常见的话；电缆压降一般按 AS/NZS 3008 计算，总压降不超过 5%。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-06">
+    <div class="sub-h"><h3 class="sub-title">6 · PCB 设计与制造 <span class="en">PCB design & manufacturing</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 via、footprint、clearance、laminate、adhesive 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="6">
+        <div class="card-h"><h3 class="hw">EE 词表 · PCB 设计与制造 · PCB design & manufacturing</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">画板子、打样、焊接、做防护时的说法：走线、过孔、焊盘、封装、铺铜、间隙与爬电、散热、EMC / ESD、焊接缺陷和三防处理。</p>
+        <p class="core">PCB layout, manufacturing, soldering defects, thermal design, EMC/ESD and protective coatings.</p>
+        <div class="map">
+          <div class="mg"><h4>① 板子结构 · Board structure</h4>
+            <div class="row"><b>printed circuit board (PCB)</b><span>印刷电路板</span></div>
+            <div class="row"><b>trace / track</b><span>走线（美 trace，英澳也说 track）</span></div>
+            <div class="row"><b>via</b><span>过孔（另见 via 卡）</span></div>
+            <div class="row"><b>pad</b><span>焊盘</span></div>
+            <div class="row"><b>footprint</b><span>封装焊盘布局：PCB 上给某个器件画的焊盘图形（另见 footprint 卡）</span></div>
+            <div class="row"><b>package</b><span>元器件封装：SOIC、QFN、TO-220……</span></div>
+            <div class="row"><b>pinout</b><span>引脚定义</span></div>
+            <div class="row"><b>ground plane / copper pour</b><span>接地平面 / 铺铜</span></div>
+            <div class="row"><b>layer stack-up</b><span>层叠结构：几层板、每层是什么</span></div>
+            <div class="row"><b>silkscreen / solder mask</b><span>丝印 / 阻焊层（绿油）</span></div>
+          </div>
+          <div class="mg"><h4>② 安装方式 · Mounting</h4>
+            <div class="row"><b>through-hole (THT)</b><span>通孔安装：引脚插过板子</span></div>
+            <div class="row"><b>surface-mount device (SMD)</b><span>表面贴装器件</span></div>
+            <div class="row"><b>surface-mount technology (SMT)</b><span>表面贴装技术</span></div>
+            <div class="row"><b>reflow soldering</b><span>回流焊</span></div>
+            <div class="row"><b>bill of materials (BOM)</b><span>物料清单，读 B-O-M 或 bom</span></div>
+          </div>
+          <div class="mg"><h4>③ 焊接缺陷 · Solder defects</h4>
+            <div class="row"><b>solder joint</b><span>焊点</span></div>
+            <div class="row"><b>solder bridge</b><span>连锡：相邻引脚被焊锡连在一起</span></div>
+            <div class="row"><b>cold solder joint</b><span>冷焊点、虚焊：看着灰暗、不光滑，接触不良</span></div>
+          </div>
+          <div class="mg"><h4>④ 间距与信号完整性 · Spacing & signal integrity</h4>
+            <div class="row"><b>clearance</b><span>电气间隙：空气中最短距离（另见 clearance 卡）</span></div>
+            <div class="row"><b>creepage distance</b><span>爬电距离：沿绝缘表面的最短距离</span></div>
+            <div class="row"><b>differential pair</b><span>差分对</span></div>
+            <div class="row"><b>controlled impedance</b><span>阻抗控制</span></div>
+            <div class="row"><b>crosstalk</b><span>串扰：相邻走线互相干扰</span></div>
+          </div>
+          <div class="mg"><h4>⑤ 散热 · Thermal</h4>
+            <div class="row"><b>heat sink</b><span>散热片</span></div>
+            <div class="row"><b>thermal resistance (°C/W)</b><span>热阻</span></div>
+            <div class="row"><b>thermal pad / thermal via</b><span>散热焊盘 / 散热过孔</span></div>
+          </div>
+          <div class="mg"><h4>⑥ EMC 与防护 · EMC & protection</h4>
+            <div class="row"><b>electromagnetic compatibility (EMC)</b><span>电磁兼容性</span></div>
+            <div class="row"><b>electromagnetic interference (EMI)</b><span>电磁干扰</span></div>
+            <div class="row"><b>electrostatic discharge (ESD)</b><span>静电放电</span></div>
+            <div class="row"><b>conformal coating</b><span>三防漆：薄薄一层，防潮、防盐雾、防霉</span></div>
+            <div class="row"><b>potting / encapsulation</b><span>灌封 / 包封：整块用胶封住</span></div>
+            <div class="row"><b>design rule check (DRC) / electrical rule check (ERC)</b><span>设计规则检查 / 电气规则检查</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>footprint vs package</b>：package 是器件本身的外形；footprint 是 PCB 上为它画的焊盘图形，两者要对得上。<b>clearance vs creepage</b>：clearance 量空气中的直线距离；creepage 量沿表面“爬”过去的距离，潮湿、脏污时更关键。<b>EMC vs EMI</b>：EMI 是干扰本身；EMC 是“不干扰别人，也不被别人干扰”的能力。读音：via VY-uh 或 VEE-uh 都有人读；silkscreen 一个词。🇦🇺 在澳洲卖的电子产品要满足 EMC 要求并贴 RCM 标志；矿区、海边设备常要求 conformal coating 防盐雾和粉尘。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-07">
+    <div class="sub-h"><h3 class="sub-title">7 · 嵌入式与通信 <span class="en">Embedded systems & communication</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 configure、configuration、integrate、implement、sentinel、acquire · acquisition 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="7">
+        <div class="card-h"><h3 class="hw">EE 词表 · 嵌入式与通信 · Embedded systems & communication</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">单片机、固件和通信总线的说法：MCU、寄存器、中断、看门狗、ADC / DAC，常见串口和工业总线（UART、SPI、I2C、CAN、RS-485、Modbus），以及波特率、校验、延迟、缓冲、休眠这些。</p>
+        <p class="core">Microcontrollers, firmware, interrupts, converters, serial and industrial buses, data integrity and power modes.</p>
+        <div class="map">
+          <div class="mg"><h4>① 芯片与软件 · Chips & firmware</h4>
+            <div class="row"><b>microcontroller (MCU)</b><span>微控制器、单片机</span></div>
+            <div class="row"><b>microprocessor</b><span>微处理器</span></div>
+            <div class="row"><b>firmware</b><span>固件：烧在芯片里的程序</span></div>
+            <div class="row"><b>bootloader</b><span>引导程序：上电先跑，负责加载或更新固件</span></div>
+            <div class="row"><b>peripheral</b><span>外设：定时器、UART、ADC 等片上功能</span></div>
+            <div class="row"><b>register</b><span>寄存器</span></div>
+            <div class="row"><b>GPIO</b><span>通用输入输出口，读 G-P-I-O</span></div>
+            <div class="row"><b>analogue-to-digital converter (ADC) / digital-to-analogue converter (DAC)</b><span>模数 / 数模转换器</span></div>
+            <div class="row"><b>flash memory</b><span>闪存</span></div>
+            <div class="row"><b>volatile / non-volatile memory</b><span>易失性（掉电丢）/ 非易失性存储器</span></div>
+            <div class="row"><b>memory allocation</b><span>内存分配</span></div>
+            <div class="row"><b>bitwise operation</b><span>位运算</span></div>
+          </div>
+          <div class="mg"><h4>② 时钟与中断 · Clock & interrupts</h4>
+            <div class="row"><b>clock source / clock signal / clock cycle</b><span>时钟源 / 时钟信号 / 时钟周期</span></div>
+            <div class="row"><b>interrupt</b><span>中断</span></div>
+            <div class="row"><b>interrupt service routine (ISR)</b><span>中断服务程序</span></div>
+            <div class="row"><b>polling</b><span>轮询：一遍遍去查状态</span></div>
+            <div class="row"><b>watchdog timer (WDT)</b><span>看门狗定时器：程序卡死就自动复位</span></div>
+            <div class="row"><b>timeout</b><span>超时</span></div>
+            <div class="row"><b>debouncing</b><span>消抖：按钮、触点弹跳的处理</span></div>
+          </div>
+          <div class="mg"><h4>③ 通信接口 · Interfaces & buses</h4>
+            <div class="row"><b>UART</b><span>通用异步收发器（串口），读 YOU-art</span></div>
+            <div class="row"><b>SPI</b><span>串行外设接口，读 S-P-I 或 spy</span></div>
+            <div class="row"><b>I2C</b><span>集成电路总线，读 I-squared-C 或 I-two-C</span></div>
+            <div class="row"><b>CAN bus</b><span>控制器局域网，汽车、矿卡常用</span></div>
+            <div class="row"><b>RS-485</b><span>差分串行通信标准，抗干扰、可走长线</span></div>
+            <div class="row"><b>Modbus (RTU / TCP)</b><span>工业通信协议，PLC、仪表最常见</span></div>
+            <div class="row"><b>handshake</b><span>握手</span></div>
+          </div>
+          <div class="mg"><h4>④ 数据与校验 · Data & integrity</h4>
+            <div class="row"><b>baud rate / bit rate</b><span>波特率 / 比特率</span></div>
+            <div class="row"><b>parity bit / stop bit</b><span>奇偶校验位 / 停止位（9600 8N1）</span></div>
+            <div class="row"><b>checksum / cyclic redundancy check (CRC)</b><span>校验和 / 循环冗余校验</span></div>
+            <div class="row"><b>payload</b><span>有效载荷：一帧里真正的数据</span></div>
+            <div class="row"><b>buffer</b><span>缓冲区</span></div>
+            <div class="row"><b>latency</b><span>延迟</span></div>
+            <div class="row"><b>throughput</b><span>吞吐量</span></div>
+            <div class="row"><b>packet loss</b><span>丢包</span></div>
+          </div>
+          <div class="mg"><h4>⑤ 省电与电源 · Power modes</h4>
+            <div class="row"><b>sleep mode / deep sleep</b><span>休眠 / 深度休眠</span></div>
+            <div class="row"><b>brownout</b><span>电源欠压：电压掉下去但没断电，芯片可能乱跑；BOD = brownout detection</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>baud rate vs bit rate</b>：简单串口里两者相等；带调制的系统里可能不同，日常配置说 baud rate（9600、115200）。<b>interrupt vs polling</b>：interrupt 是“有事叫我”，polling 是“我一直去问”。<b>brownout vs blackout</b>：blackout 是完全停电；brownout 是电压降低。“8N1” 读 eight-N-one：8 数据位、无校验、1 停止位。🇦🇺 澳洲矿区、水务现场 PLC 和仪表之间最常见的是 Modbus RTU over RS-485 和 Modbus TCP；排查通信故障常说 “check the baud rate and the termination resistor”。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-08">
+    <div class="sub-h"><h3 class="sub-title">8 · 测量与故障排查 <span class="en">Measurement & troubleshooting</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 probe、short circuit / short-circuit / short out、resolution、tolerance、drift、validation、commission、诊断 · 排查 · 词形大表 · diagnose, troubleshoot, inspect, verify &amp; co. 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="8">
+        <div class="card-h"><h3 class="hw">EE 词表 · 测量与故障排查 · Measurement & troubleshooting</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">测量仪器、故障类型、测量指标和排查流程：万用表、钳形表、示波器、绝缘电阻测试，开路短路接地故障，准确度、精密度、分辨率、漂移，以及根因分析、验证确认、调试投运。</p>
+        <p class="core">Test instruments, fault types, measurement quality terms and the troubleshooting process.</p>
+        <div class="map">
+          <div class="mg"><h4>① 仪器 · Instruments</h4>
+            <div class="row"><b>multimeter / DMM</b><span>万用表</span></div>
+            <div class="row"><b>clamp meter</b><span>钳形表：不断线测电流</span></div>
+            <div class="row"><b>oscilloscope (scope)</b><span>示波器</span></div>
+            <div class="row"><b>function generator</b><span>函数发生器、信号源</span></div>
+            <div class="row"><b>spectrum analyser</b><span>频谱分析仪</span></div>
+            <div class="row"><b>logic analyser</b><span>逻辑分析仪</span></div>
+            <div class="row"><b>electronic load</b><span>电子负载</span></div>
+            <div class="row"><b>probe / test point</b><span>探头 / 测试点（另见 probe 卡）</span></div>
+          </div>
+          <div class="mg"><h4>② 测试与故障 · Tests & faults</h4>
+            <div class="row"><b>continuity test</b><span>通断测试：蜂鸣档</span></div>
+            <div class="row"><b>insulation resistance (IR) test</b><span>绝缘电阻测试：澳洲口语 “megger it”</span></div>
+            <div class="row"><b>open circuit</b><span>开路</span></div>
+            <div class="row"><b>short circuit</b><span>短路（另见 short circuit / short-circuit / short out 卡）</span></div>
+            <div class="row"><b>earth fault</b><span>接地故障</span></div>
+            <div class="row"><b>intermittent fault</b><span>间歇性故障：时好时坏，最难查</span></div>
+          </div>
+          <div class="mg"><h4>③ 测量指标 · Measurement quality</h4>
+            <div class="row"><b>accuracy / precision</b><span>准确度 / 精密度（另见 测量 · 评估 · 词形大表 cluster）</span></div>
+            <div class="row"><b>resolution</b><span>分辨率：能分辨的最小变化（另见 resolution 卡）</span></div>
+            <div class="row"><b>sensitivity</b><span>灵敏度</span></div>
+            <div class="row"><b>tolerance</b><span>容差（另见 tolerance 卡）</span></div>
+            <div class="row"><b>repeatability</b><span>重复性</span></div>
+            <div class="row"><b>linearity</b><span>线性度</span></div>
+            <div class="row"><b>measurement uncertainty</b><span>测量不确定度</span></div>
+            <div class="row"><b>drift</b><span>漂移（另见 drift 卡）</span></div>
+            <div class="row"><b>full-scale range (FS)</b><span>满量程：±0.1% FS</span></div>
+            <div class="row"><b>detection limit</b><span>检测限</span></div>
+            <div class="row"><b>calibration</b><span>校准</span></div>
+          </div>
+          <div class="mg"><h4>④ 排查流程 · Troubleshooting process</h4>
+            <div class="row"><b>fault diagnosis</b><span>故障诊断</span></div>
+            <div class="row"><b>fault isolation</b><span>故障隔离：缩小范围，找到出问题的那一段</span></div>
+            <div class="row"><b>root cause analysis (RCA)</b><span>根本原因分析</span></div>
+            <div class="row"><b>verification</b><span>验证：是否符合规定要求</span></div>
+            <div class="row"><b>validation</b><span>确认：是否满足实际需求（另见 validation 卡）</span></div>
+            <div class="row"><b>commissioning</b><span>调试投运（另见 commission 卡）</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>accuracy vs precision</b>：accuracy 是“准不准”（离真值多远）；precision 是“稳不稳”（多次测量是否一致）。<b>resolution ≠ accuracy</b>：表能显示到 0.001 不代表它准到 0.001。<b>fault isolation</b> 是“定位故障”，不是电气上的 isolation（隔离断电）。🇦🇺 澳洲电工把绝缘测试叫 <b>megger</b>（品牌名当动词：Megger the cable before you energise it）；完工测试按 AS/NZS 3000 和 3017 做：continuity of earth、insulation resistance、polarity、correct connection、RCD trip time。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-09">
+    <div class="sub-h"><h3 class="sub-title">9 · 工业电气 <span class="en">Industrial electrical</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 enclosure、harness、gland、lug、shield、trip、energise、retrofit、power board 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">EE 词表 · 工业电气 · Industrial electrical</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">工厂、矿区、水务、楼宇里天天用的电气说法：配电柜和配线、电缆敷设、接地等电位、带电零线地线、各种保护和安全隔离，以及 VFD、PLC、HMI、SCADA 和 4–20 mA 控制回路。</p>
+        <p class="core">Industrial electrical terms: switchgear and wiring, earthing, protection and isolation, drives and control systems.</p>
+        <div class="map">
+          <div class="mg"><h4>① 配电与接线 · Distribution & wiring</h4>
+            <div class="row"><b>switchboard (SWB)</b><span>配电柜、总配电盘</span></div>
+            <div class="row"><b>distribution board (DB)</b><span>配电箱、分配电盘</span></div>
+            <div class="row"><b>busbar</b><span>母排</span></div>
+            <div class="row"><b>terminal block / terminal strip</b><span>接线端子排</span></div>
+            <div class="row"><b>junction box (JB)</b><span>接线盒</span></div>
+            <div class="row"><b>enclosure</b><span>外壳、箱体（另见 enclosure 卡）</span></div>
+            <div class="row"><b>wiring harness / loom</b><span>线束（澳洲也说 loom）（另见 harness 卡）</span></div>
+            <div class="row"><b>ingress protection (IP rating)</b><span>外壳防护等级：IP65、IP66、IP67</span></div>
+          </div>
+          <div class="mg"><h4>② 电缆敷设 · Cabling</h4>
+            <div class="row"><b>cable tray / cable ladder</b><span>电缆桥架 / 梯架</span></div>
+            <div class="row"><b>conduit</b><span>电缆保护管</span></div>
+            <div class="row"><b>cable gland</b><span>电缆格兰头、密封接头（另见 gland 卡）</span></div>
+            <div class="row"><b>cable lug</b><span>电缆接线鼻（另见 lug 卡）</span></div>
+            <div class="row"><b>shielding / screen</b><span>屏蔽（另见 shield 卡）</span></div>
+            <div class="row"><b>insulation</b><span>绝缘</span></div>
+          </div>
+          <div class="mg"><h4>③ 导体与接地 · Conductors & earthing</h4>
+            <div class="row"><b>live / active conductor</b><span>带电导体、相线：澳洲叫 active</span></div>
+            <div class="row"><b>neutral conductor</b><span>中性线、零线</span></div>
+            <div class="row"><b>protective earth (PE)</b><span>保护接地线</span></div>
+            <div class="row"><b>earthing</b><span>接地：把设备接到大地</span></div>
+            <div class="row"><b>bonding (equipotential bonding)</b><span>等电位连接：把金属部件连在一起，电位相等</span></div>
+          </div>
+          <div class="mg"><h4>④ 保护与安全 · Protection & safety</h4>
+            <div class="row"><b>residual current device (RCD)</b><span>剩余电流保护器、漏电保护器；澳洲口语 safety switch</span></div>
+            <div class="row"><b>overload</b><span>过载</span></div>
+            <div class="row"><b>interlock</b><span>联锁：A 没满足条件，B 就不能动作</span></div>
+            <div class="row"><b>emergency stop (E-stop)</b><span>紧急停止</span></div>
+            <div class="row"><b>isolation switch / isolator</b><span>隔离开关</span></div>
+            <div class="row"><b>lockout/tagout (LOTO)</b><span>上锁挂牌</span></div>
+          </div>
+          <div class="mg"><h4>⑤ 驱动与控制 · Drives & control</h4>
+            <div class="row"><b>variable frequency drive (VFD) / VSD</b><span>变频器（澳洲常说 VSD = variable speed drive）</span></div>
+            <div class="row"><b>programmable logic controller (PLC)</b><span>可编程逻辑控制器</span></div>
+            <div class="row"><b>human-machine interface (HMI)</b><span>人机界面</span></div>
+            <div class="row"><b>SCADA</b><span>监控与数据采集系统，读 SKAY-da</span></div>
+            <div class="row"><b>control loop</b><span>控制回路</span></div>
+            <div class="row"><b>setpoint (SP) / process variable (PV)</b><span>设定值 / 过程变量</span></div>
+            <div class="row"><b>transmitter</b><span>变送器：把测量值变成 4–20 mA 信号</span></div>
+            <div class="row"><b>current loop (4–20 mA)</b><span>电流环</span></div>
+            <div class="row"><b>differential / single-ended input</b><span>差分 / 单端输入</span></div>
+            <div class="row"><b>dry contact / volt-free contact</b><span>无源触点</span></div>
+            <div class="row"><b>normally open (NO) / normally closed (NC)</b><span>常开 / 常闭</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>earthing vs bonding</b>：earthing 是接到大地，让故障电流有路可走；bonding 是把金属件互相连起来，消除电位差，两者常一起做但不是一回事。<b>live / active</b>：澳洲规范和电工把相线叫 <b>active</b>（A），零线 neutral（N），地线 earth（E）；导线颜色：active 红 / 棕（三相红白蓝或棕黑灰），neutral 黑 / 蓝，earth 绿黄。<b>isolation</b> 在现场是“隔离断电、确保不能通电”，和 galvanic isolation（电气隔离）不是一个意思。🇦🇺 澳洲家里的漏电保护器叫 <b>safety switch</b>，按 AS/NZS 3000:2018，新装住宅的所有终端回路（final subcircuits）都要有 RCD 保护；现场常说 “Is it isolated and locked out?”、“Test before you touch.”；VSD 比 VFD 更常听到。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-10">
+    <div class="sub-h"><h3 class="sub-title">10 · 传感器与仪表 <span class="en">Sensors & instrumentation</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 proximity、strain、acquire · acquisition、drift、offset、inclinometer、sentinel 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="10">
+        <div class="card-h"><h3 class="hw">EE 词表 · 传感器与仪表 · Sensors & instrumentation</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">现场测温度、压力、位移、振动、重量用的传感器和仪表说法，以及数据采集、激励、电桥、补偿、零点这些。</p>
+        <p class="core">Sensors and instrumentation for temperature, pressure, position, vibration and load, plus data acquisition and compensation.</p>
+        <div class="map">
+          <div class="mg"><h4>① 传感器 · Sensors</h4>
+            <div class="row"><b>proximity sensor (prox)</b><span>接近传感器、接近开关（另见 proximity 卡）</span></div>
+            <div class="row"><b>displacement sensor</b><span>位移传感器</span></div>
+            <div class="row"><b>LVDT (linear variable differential transformer)</b><span>线性可变差动变压器：测直线位移</span></div>
+            <div class="row"><b>accelerometer</b><span>加速度计：振动监测常用</span></div>
+            <div class="row"><b>gyroscope</b><span>陀螺仪</span></div>
+            <div class="row"><b>vibration sensor</b><span>振动传感器</span></div>
+            <div class="row"><b>thermocouple (TC)</b><span>热电偶：K 型、J 型，测高温</span></div>
+            <div class="row"><b>resistance temperature detector (RTD) / PT100</b><span>热电阻：PT100 最常见，精度高</span></div>
+            <div class="row"><b>pressure transducer</b><span>压力换能器、压力传感器</span></div>
+          </div>
+          <div class="mg"><h4>② 采集与激励 · Acquisition & excitation</h4>
+            <div class="row"><b>signal acquisition</b><span>信号采集</span></div>
+            <div class="row"><b>data acquisition (DAQ)</b><span>数据采集（另见 acquire · acquisition 卡）</span></div>
+            <div class="row"><b>data logger</b><span>数据记录仪</span></div>
+            <div class="row"><b>excitation voltage / current</b><span>激励电压 / 电流：应变片、RTD 要外部供电才能测</span></div>
+            <div class="row"><b>Wheatstone bridge</b><span>惠斯通电桥：应变片、称重传感器的基本电路</span></div>
+          </div>
+          <div class="mg"><h4>③ 频率特性 · Frequency</h4>
+            <div class="row"><b>frequency sweep</b><span>扫频</span></div>
+            <div class="row"><b>resonant frequency</b><span>谐振频率</span></div>
+            <div class="row"><b>natural frequency</b><span>固有频率：结构自己“喜欢”振动的频率</span></div>
+          </div>
+          <div class="mg"><h4>④ 补偿与零点 · Compensation & zero</h4>
+            <div class="row"><b>sensitivity coefficient</b><span>灵敏度系数</span></div>
+            <div class="row"><b>temperature compensation</b><span>温度补偿</span></div>
+            <div class="row"><b>zero offset</b><span>零点偏移</span></div>
+            <div class="row"><b>zero drift</b><span>零点漂移（另见 drift、offset 卡）</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>thermocouple vs RTD</b>：thermocouple 量程大、耐高温、便宜但精度一般；RTD（PT100）精度高、稳定，适合常温到几百度。<b>resonant vs natural frequency</b>：natural frequency 是结构本身的固有频率；外力频率碰上它就发生 resonance（共振）。<b>transducer vs transmitter</b>：transducer 把物理量变成电信号；transmitter 再把信号变成标准的 4–20 mA 传出去。读音：accelerometer ak-sel-uh-ROM-i-ter；gyroscope JY-ruh-skope。🇦🇺 西澳矿区、选矿厂的泵、风机、球磨机普遍装 accelerometer 做 condition monitoring（状态监测）；“the prox isn't picking up” = 接近开关没检测到。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-11">
+    <div class="sub-h"><h3 class="sub-title">11 · 阴极保护与腐蚀 <span class="en">Cathodic protection & corrosion</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 anode、continuity、rot · rust、erode · erosion、rectifier 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="11">
+        <div class="card-h"><h3 class="hw">EE 词表 · 阴极保护与腐蚀 · Cathodic protection & corrosion</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">埋地管道、储罐、码头钢结构防腐的说法：阴极保护的两种方式（外加电流、牺牲阳极）、电极电位、极化、杂散电流、电偶腐蚀，以及断电电位测量和腐蚀监测。</p>
+        <p class="core">Cathodic protection systems, electrochemistry terms, stray current, galvanic corrosion and CP monitoring.</p>
+        <div class="map">
+          <div class="mg"><h4>① 系统类型 · CP systems</h4>
+            <div class="row"><b>cathodic protection (CP)</b><span>阴极保护</span></div>
+            <div class="row"><b>impressed current cathodic protection (ICCP)</b><span>外加电流阴极保护：用整流器供电</span></div>
+            <div class="row"><b>sacrificial anode / galvanic anode</b><span>牺牲阳极：锌、镁、铝块，自己腐蚀保护结构</span></div>
+            <div class="row"><b>transformer rectifier (TR unit)</b><span>变压整流器：ICCP 的电源</span></div>
+          </div>
+          <div class="mg"><h4>② 电化学基础 · Electrochemistry</h4>
+            <div class="row"><b>anode / cathode</b><span>阳极 / 阴极（另见 anode 卡）</span></div>
+            <div class="row"><b>electrolyte</b><span>电解质：土壤、海水</span></div>
+            <div class="row"><b>reference electrode</b><span>参比电极：Cu/CuSO₄ 硫酸铜参比电极、Ag/AgCl</span></div>
+            <div class="row"><b>electrode potential</b><span>电极电位</span></div>
+            <div class="row"><b>polarisation / depolarisation</b><span>极化 / 去极化</span></div>
+            <div class="row"><b>current density</b><span>电流密度：mA/m²</span></div>
+          </div>
+          <div class="mg"><h4>③ 腐蚀 · Corrosion</h4>
+            <div class="row"><b>corrosion rate</b><span>腐蚀速率：mm/year</span></div>
+            <div class="row"><b>stray current</b><span>杂散电流：电车、直流设备漏进地里的电流，会加速腐蚀</span></div>
+            <div class="row"><b>galvanic corrosion</b><span>电偶腐蚀：两种不同金属接触 + 电解质</span></div>
+            <div class="row"><b>coating defect / holiday</b><span>涂层缺陷（行业里叫 holiday 漏涂点）</span></div>
+          </div>
+          <div class="mg"><h4>④ 测量与监测 · Measurement & monitoring</h4>
+            <div class="row"><b>structure-to-electrolyte potential</b><span>结构对电解质电位</span></div>
+            <div class="row"><b>instant-off potential</b><span>瞬时断电电位：断电一瞬间测，排除 IR drop 影响</span></div>
+            <div class="row"><b>IR drop</b><span>欧姆电压降</span></div>
+            <div class="row"><b>electrical continuity</b><span>电气连续性（另见 continuity 卡）</span></div>
+            <div class="row"><b>corrosion monitoring</b><span>腐蚀监测</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>anode vs cathode</b>：在腐蚀里，anode 是被腐蚀的那一端，cathode 是被保护的一端——cathodic protection 就是让结构变成 cathode。<b>holiday</b> 在涂层检测里是“漏涂点、针孔”，不是假期；holiday detector 就是电火花检漏仪。<b>-isation</b>：澳、英拼 polarisation，美式 polarization。🇦🇺 西澳的输气管道、海水管线、码头桩基和储罐大量用 CP，按 AS 2832 系列标准设计和检测；电车和直流牵引系统附近要考虑 stray current。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-12">
+    <div class="sub-h"><h3 class="sub-title">12 · 工程动词 <span class="en">Engineering verbs</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 energise、conduct、discharge、rectify、attenuate、regulate、fluctuate、receive、configure、integrate、implement、retrofit、commission、compensate、exceed、trip 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="12">
+        <div class="card-h"><h3 class="hw">EE 词表 · 工程动词 · Engineering verbs</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">电气电子工作里最常用的动词：通断电、充放电、整流放大、隔离感应、采样传输、配置部署、排查校准、焊接压接剥线，以及跳闸复位、改造优化这些。</p>
+        <p class="core">Everyday verbs for electrical and electronics work, from energising and isolating to soldering, calibrating and commissioning.</p>
+        <div class="map">
+          <div class="mg"><h4>① 电本身 · Power & charge</h4>
+            <div class="row"><b>energise / de-energise</b><span>通电 / 断电（另见 energise 卡）</span></div>
+            <div class="row"><b>conduct</b><span>导电、导通（另见 conduct 卡）</span></div>
+            <div class="row"><b>charge / discharge</b><span>充电 / 放电（另见 discharge 卡）</span></div>
+            <div class="row"><b>induce</b><span>感应</span></div>
+            <div class="row"><b>dissipate</b><span>耗散（热量）</span></div>
+            <div class="row"><b>short out</b><span>使短路（另见 short circuit 卡）</span></div>
+            <div class="row"><b>burn out</b><span>烧坏</span></div>
+            <div class="row"><b>trip / reset</b><span>跳闸 / 复位（另见 trip 卡）</span></div>
+          </div>
+          <div class="mg"><h4>② 信号处理 · Signal handling</h4>
+            <div class="row"><b>rectify</b><span>整流；整改（另见 rectify 卡）</span></div>
+            <div class="row"><b>amplify / attenuate</b><span>放大 / 衰减（另见 attenuate 卡）</span></div>
+            <div class="row"><b>regulate</b><span>调节、稳压（另见 regulate 卡）</span></div>
+            <div class="row"><b>oscillate / fluctuate</b><span>振荡 / 波动（另见 fluctuate 卡）</span></div>
+            <div class="row"><b>suppress</b><span>抑制（噪声、浪涌）</span></div>
+            <div class="row"><b>modulate / demodulate</b><span>调制 / 解调</span></div>
+            <div class="row"><b>sample / quantise</b><span>采样 / 量化</span></div>
+            <div class="row"><b>transmit / receive</b><span>传输 / 接收（另见 receive 卡）</span></div>
+            <div class="row"><b>synchronise</b><span>同步</span></div>
+            <div class="row"><b>trigger</b><span>触发</span></div>
+            <div class="row"><b>saturate</b><span>饱和</span></div>
+            <div class="row"><b>propagate</b><span>传播（信号、故障、裂纹）</span></div>
+          </div>
+          <div class="mg"><h4>③ 接线与安装 · Wiring & installation</h4>
+            <div class="row"><b>isolate</b><span>隔离（断电上锁）</span></div>
+            <div class="row"><b>terminate (a cable)</b><span>端接：把电缆接到端子上</span></div>
+            <div class="row"><b>bridge / bypass</b><span>桥接、跨接 / 旁路、短接绕过</span></div>
+            <div class="row"><b>shield / insulate</b><span>屏蔽 / 做绝缘处理（另见 shield 卡）</span></div>
+            <div class="row"><b>solder</b><span>焊接（锡焊）</span></div>
+            <div class="row"><b>crimp</b><span>压接：用压线钳把端子压在线上</span></div>
+            <div class="row"><b>strip</b><span>剥线</span></div>
+            <div class="row"><b>assemble / fabricate</b><span>装配 / 制造、加工</span></div>
+            <div class="row"><b>retrofit</b><span>改造加装（另见 retrofit 卡）</span></div>
+          </div>
+          <div class="mg"><h4>④ 软件与系统 · Software & systems</h4>
+            <div class="row"><b>initialise</b><span>初始化</span></div>
+            <div class="row"><b>configure</b><span>配置（另见 configure 卡）</span></div>
+            <div class="row"><b>compile / deploy</b><span>编译 / 部署</span></div>
+            <div class="row"><b>integrate / interface</b><span>集成 / 对接（另见 integrate 卡）</span></div>
+            <div class="row"><b>implement</b><span>实现（另见 implement 卡）</span></div>
+            <div class="row"><b>override</b><span>强制、覆盖（越过自动控制或联锁）</span></div>
+          </div>
+          <div class="mg"><h4>⑤ 检查与改进 · Checking & improving</h4>
+            <div class="row"><b>troubleshoot / diagnose</b><span>排查故障 / 诊断（另见 诊断 · 排查 cluster）</span></div>
+            <div class="row"><b>verify / validate</b><span>验证 / 确认（另见 validation 卡）</span></div>
+            <div class="row"><b>calibrate</b><span>校准</span></div>
+            <div class="row"><b>commission</b><span>调试投运（另见 commission 卡）</span></div>
+            <div class="row"><b>optimise</b><span>优化</span></div>
+            <div class="row"><b>mitigate</b><span>缓解、降低（风险）</span></div>
+            <div class="row"><b>compensate</b><span>补偿（另见 compensate 卡）</span></div>
+            <div class="row"><b>exceed</b><span>超过（另见 exceed 卡）</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>isolate vs de-energise</b>：de-energise 只是“断了电”；isolate 是“断电并确保不会被意外送电”（上锁挂牌），现场安全要求的是 isolate。<b>bridge / bypass</b> 在安全场合要小心：“bypass the interlock” 是绕过联锁，通常需要正式审批。<b>override</b> 读 oh-ver-RIDE（动词），名词 OH-ver-ride。澳、英拼写：energise、initialise、synchronise、optimise、quantise（-ise）。🇦🇺 现场常听：“Isolate, lock out, test for dead.”（隔离、上锁、验电）；“Who bridged out the E-stop?”（谁把急停短接了？）是很严重的安全问题。</p>
+      </article>
+
+    </div>
+  </div>
+  <div class="sub" id="ee-13">
+    <div class="sub-h"><h3 class="sub-title">13 · 工程形容词 <span class="en">Engineering adjectives</span></h3><span class="sub-count"></span></div>
+    <p class="sub-see">本组已有词条：另见 linear、redundancy、compatible (with)、compliance · comply with 卡。</p>
+    <div class="grid">
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:28" data-level="2" data-topic="13">
+        <div class="card-h"><h3 class="hw">EE 词表 · 工程形容词 · Engineering adjectives</h3><span class="badge b-ee">EE 词表</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">描述元器件、电路、系统特性的形容词：导电绝缘、阻感容性、线性模拟数字、差分单端、浮地接地屏蔽、同步异步、瞬态稳态、冗余、故障安全、本质安全，以及标称额定、可忽略、过大不足这些评价词。</p>
+        <p class="core">Adjectives that describe electrical behaviour, signal types, grounding, safety design and specifications.</p>
+        <div class="map">
+          <div class="mg"><h4>① 电气特性 · Electrical behaviour</h4>
+            <div class="row"><b>conductive / insulating</b><span>导电的 / 绝缘的</span></div>
+            <div class="row"><b>resistive / capacitive / inductive</b><span>电阻性的 / 电容性的 / 电感性的（inductive load 感性负载）</span></div>
+            <div class="row"><b>linear / nonlinear</b><span>线性的 / 非线性的（另见 linear 卡）</span></div>
+            <div class="row"><b>parasitic</b><span>寄生的</span></div>
+            <div class="row"><b>regulated / unregulated</b><span>稳压的 / 非稳压的</span></div>
+            <div class="row"><b>saturated / attenuated / distorted</b><span>饱和的 / 衰减的 / 失真的</span></div>
+          </div>
+          <div class="mg"><h4>② 信号类型 · Signal types</h4>
+            <div class="row"><b>analogue / digital</b><span>模拟的 / 数字的（澳、英拼 analogue）</span></div>
+            <div class="row"><b>differential / single-ended</b><span>差分的 / 单端的</span></div>
+            <div class="row"><b>synchronous / asynchronous</b><span>同步的 / 异步的</span></div>
+            <div class="row"><b>bidirectional / unidirectional</b><span>双向的 / 单向的</span></div>
+            <div class="row"><b>transient / steady-state</b><span>瞬态的 / 稳态的</span></div>
+            <div class="row"><b>intermittent</b><span>间歇性的</span></div>
+          </div>
+          <div class="mg"><h4>③ 接地与屏蔽 · Grounding</h4>
+            <div class="row"><b>floating</b><span>悬浮的、浮地的</span></div>
+            <div class="row"><b>grounded / earthed</b><span>接地的（澳洲常说 earthed）</span></div>
+            <div class="row"><b>shielded / screened</b><span>屏蔽的</span></div>
+          </div>
+          <div class="mg"><h4>④ 安全与可靠性 · Safety & reliability</h4>
+            <div class="row"><b>redundant</b><span>冗余的（另见 redundancy 卡）</span></div>
+            <div class="row"><b>fail-safe</b><span>故障安全的：出故障时停在安全状态</span></div>
+            <div class="row"><b>intrinsically safe (IS / Ex i)</b><span>本质安全的：防爆区用，能量小到点不着火</span></div>
+            <div class="row"><b>compliant</b><span>合规的（另见 compliance · comply with 卡）</span></div>
+            <div class="row"><b>compatible</b><span>兼容的（另见 compatible (with) 卡）</span></div>
+            <div class="row"><b>proprietary / generic</b><span>专有的 / 通用的（另见 通用 cluster）</span></div>
+            <div class="row"><b>programmable / configurable</b><span>可编程的 / 可配置的</span></div>
+          </div>
+          <div class="mg"><h4>⑤ 规格与评价 · Specs & judgement</h4>
+            <div class="row"><b>nominal</b><span>标称的：名义上的值（230 V nominal）</span></div>
+            <div class="row"><b>rated</b><span>额定的：设计允许的值（rated current 额定电流）</span></div>
+            <div class="row"><b>negligible</b><span>可忽略不计的</span></div>
+            <div class="row"><b>insufficient / excessive</b><span>不足的 / 过大的</span></div>
+          </div>
+        </div>
+        <p class="note">⚠️ <b>nominal vs rated</b>：nominal 是“名义值、典型值”；rated 是“设计允许的最大连续值”，选型时看 rated。<b>fail-safe vs intrinsically safe</b>：fail-safe 是出故障时自动进入安全状态（断电刹车、阀门关闭）；intrinsically safe 是电路能量本身就小到不会引爆危险气体，用于防爆区（hazardous area）。<b>analogue</b>（澳、英）= analog（美）。<b>redundant</b> 在工程里是“冗余备份”（好事），在职场里 made redundant 是“被裁员”。🇦🇺 防爆区设备按 AS/NZS 60079 选型和检查，西澳油气、选矿厂常见 Ex d、Ex e、Ex i 标识。</p>
       </article>
 
     </div>

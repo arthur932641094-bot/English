@@ -57,8 +57,8 @@ for m in cards:
         err(f"line {line}: {hw!r} has no data-added date")
     elif not re.fullmatch(r"\d{4}-\d{2}-\d{2}", added.group(1)):
         err(f"line {line}: {hw!r} has a malformed date {added.group(1)!r}")
-    # topic sections: spatial (levels 1-3, topics 1-14, needs a 🔧 example) and re (levels 1-4, topics 1-10)
-    rules = {"spatial": ("123", 14, True), "re": ("1234", 10, False)}
+    # topic sections: spatial (levels 1-3, topics 1-14, needs a 🔧 example), re (levels 1-4, topics 1-10), ee (levels 1-4, topics 1-13)
+    rules = {"spatial": ("123", 14, True), "re": ("1234", 10, False), "ee": ("1234", 13, False)}
     if cat and cat.group(1) in rules:
         levels, ntopics, need_eng = rules[cat.group(1)]
         lv = re.search(r'data-level="([^"]*)"', attrs)

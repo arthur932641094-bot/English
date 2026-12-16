@@ -26,7 +26,7 @@ NOW = _now.strftime("%Y-%m-%dT%H:%M")       # data-updated: last real change (UT
 # section id -> data-cat of the cards that live in it
 SECTIONS = {"chunks": "chunk", "words": "word", "phrases": "phrase", "sentences": "sentence",
             "grammar": "grammar", "slang": "slang", "clusters": "cluster", "spatial": "spatial",
-            "re": "re"}
+            "re": "re", "ee": "ee"}
 
 # Spatial Vocabulary topic: level tags and the 14 sub-topics (id sp-01 … sp-14)
 LEVELS = {"1": "日常高频", "2": "工程高频", "3": "进阶专业"}
@@ -194,6 +194,61 @@ def compare_card(hw, level, zh, core, words, examples, note, added=None, topic=1
       </article>
 
 '''
+
+
+# Electrical & Electronics topic: same four levels as RE; 13 sub-topics (id ee-01 … ee-13)
+EE_TOPICS = {
+    1: ("电学基础", "Electrical fundamentals"),
+    2: ("电子元器件", "Electronic components"),
+    3: ("电路设计", "Circuit design"),
+    4: ("信号与信号处理", "Signals & signal processing"),
+    5: ("电力电子", "Power electronics"),
+    6: ("PCB 设计与制造", "PCB design & manufacturing"),
+    7: ("嵌入式与通信", "Embedded systems & communication"),
+    8: ("测量与故障排查", "Measurement & troubleshooting"),
+    9: ("工业电气", "Industrial electrical"),
+    10: ("传感器与仪表", "Sensors & instrumentation"),
+    11: ("阴极保护与腐蚀", "Cathodic protection & corrosion"),
+    12: ("工程动词", "Engineering verbs"),
+    13: ("工程形容词", "Engineering adjectives"),
+}
+
+
+def ee_card(hw, ipa, pos, level, topic, zh, core, examples, note="", added=None):
+    """A word card for the Electrical & Electronics section (levels as RE_LEVELS, topic 1-13).
+
+    examples = [(english with {target}, chinese), ...]; start the English with 🔧 for a site example.
+    """
+    assert str(level) in RE_LEVELS and int(topic) in EE_TOPICS and len(examples) >= 2, hw
+    tgt = lambda s: re.sub(r"\{(.+?)\}", lambda m: T(m.group(1)), s)
+    ph = f'{ipa} <i>{pos}</i>' if ipa else f'<i>{pos}</i>'
+    body = "\n".join(f"          <li>{tgt(en)}{cjk(zh)}</li>" for en, zh in examples)
+    n = f'\n        <p class="note">{note}</p>' if note else ""
+    return f'''      <article class="card" data-cat="ee" data-added="{added or D}" data-updated="{NOW}" data-level="{level}" data-topic="{int(topic)}">
+        <div class="card-h"><h3 class="hw">{hw} <span class="ph">{ph}</span></h3><span class="badge b-ee">EE</span><span class="lvl l{level}">{RE_LEVELS[str(level)]}</span></div>
+        <p class="zh">{zh}</p>
+        <p class="core">{core}</p>
+        <ul class="ex">
+{body}
+        </ul>{n}
+      </article>
+
+'''
+
+
+def ee_cluster(hw, topic, zh, core, groups, note, level="2", added=None):
+    """A word-list cluster for one Electrical & Electronics sub-topic. groups = [(heading, [(en, zh), ...]), ...]"""
+    assert int(topic) in EE_TOPICS, hw
+    return (f'''      <article class="card" data-cat="ee" data-added="{added or D}" data-updated="{NOW}" data-level="{level}" data-topic="{int(topic)}">
+        <div class="card-h"><h3 class="hw">{hw}</h3><span class="badge b-ee">EE 词表</span><span class="lvl l{level}">{RE_LEVELS[str(level)]}</span></div>
+        <p class="zh">{zh}</p>
+        <p class="core">{core}</p>
+        <div class="map">
+''' + "".join(mg(h, r) for h, r in groups) + f'''        </div>
+        <p class="note">{note}</p>
+      </article>
+
+''')
 
 
 def insert_topic(html, topic, block, top=False, prefix="sp"):
