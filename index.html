@@ -26495,7 +26495,67 @@
             <div class="row"><b>design rule check (DRC) / electrical rule check (ERC)</b><span>设计规则检查 / 电气规则检查</span></div>
           </div>
         </div>
-        <p class="note">⚠️ <b>footprint vs package</b>：package 是器件本身的外形；footprint 是 PCB 上为它画的焊盘图形，两者要对得上。<b>clearance vs creepage</b>：clearance 量空气中的直线距离；creepage 量沿表面“爬”过去的距离，潮湿、脏污时更关键。<b>EMC vs EMI</b>：EMI 是干扰本身；EMC 是“不干扰别人，也不被别人干扰”的能力。读音：via VY-uh 或 VEE-uh 都有人读；silkscreen 一个词。🇦🇺 在澳洲卖的电子产品要满足 EMC 要求并贴 RCM 标志；矿区、海边设备常要求 conformal coating 防盐雾和粉尘。</p>
+        <p class="note">⚠️ <b>footprint vs package</b>：package 是器件本身的外形；footprint 是 PCB 上为它画的焊盘图形，两者要对得上。<b>clearance vs creepage</b>：clearance 量空气中的直线距离；creepage 量沿表面“爬”过去的距离，潮湿、脏污时更关键。<b>EMC vs EMI</b>：EMI 是干扰本身；EMC 是“不干扰别人，也不被别人干扰”的能力。读音：via VY-uh 或 VEE-uh 都有人读；silkscreen 一个词。🇦🇺 在澳洲卖的电子产品要满足 EMC 要求并贴 RCM 标志；矿区、海边设备常要求 conformal coating 防盐雾和粉尘。 本组单词卡：另见 solder joint、creepage distance、heat sink、EMI · EMC、ESD 卡。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="6">
+        <div class="card-h"><h3 class="hw">solder joint <span class="ph">/ˈsɒldə dʒɔɪnt/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">焊点：用焊锡把元件引脚和焊盘连在一起的那个点；好焊点光亮、呈小山坡状，坏焊点会虚焊、连锡、开裂。</p>
+        <p class="core">The connection made with solder between a component lead and a pad or wire.</p>
+        <ul class="ex">
+          <li>🔧 The fault was a cracked <b class="t">solder joint</b> on the relay pin. <span class="cjk">故障是继电器引脚上的焊点开裂了。</span></li>
+          <li>🔧 That's a cold <b class="t">solder joint</b> — it's dull and grainy. Reflow it. <span class="cjk">那是个冷焊点，又暗又粗糙，重新熔一下。</span></li>
+          <li>Vibration can crack <b class="t">solder joints</b> over time. <span class="cjk">长期振动会让焊点开裂。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：solder 焊锡；动词“焊” · soldering iron 电烙铁 · flux 助焊剂 · cold / dry joint 冷焊、虚焊 · solder bridge 连锡 · reflow / rework 回流 / 返修 · lead-free solder 无铅焊锡。 ⚠️ solder 澳、英读 SOL-der 或 SOH-der，美式读 SOD-er（l 不发音）；三种都能听到。<b>solder vs weld</b>：solder 是低温锡焊（电子）；weld 是熔化母材的焊接（钢结构）。另见 weld 卡。 另见 EE 词表 · PCB 设计与制造 · PCB design &amp; manufacturing cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="4" data-topic="6">
+        <div class="card-h"><h3 class="hw">creepage distance <span class="ph">/ˈkriːpɪdʒ ˌdɪstəns/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l4">专业词汇</span></div>
+        <p class="zh">爬电距离：两个导电部分之间，沿着绝缘材料<b>表面</b>量的最短距离。表面有灰尘、潮气时电会“沿表面爬过去”，所以高压、潮湿、脏污环境要求更大的爬电距离。</p>
+        <p class="core">The shortest distance between two conductive parts measured along the surface of the insulation.</p>
+        <ul class="ex">
+          <li>🔧 Increase the <b class="t">creepage distance</b> between the 400 V and 24 V tracks. <span class="cjk">加大 400 伏和 24 伏走线之间的爬电距离。</span></li>
+          <li>🔧 Cut a slot in the PCB to increase the <b class="t">creepage</b>. <span class="cjk">在板子上开个槽来增加爬电距离。</span></li>
+          <li>Dusty, humid sites need more <b class="t">creepage</b> than a clean office. <span class="cjk">多尘潮湿的现场比干净的办公室需要更大的爬电距离。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：clearance 电气间隙（空气中的直线距离） · pollution degree 污染等级 · CTI（comparative tracking index）相比漏电起痕指数 · tracking 漏电起痕 · isolation slot 隔离槽。 ⚠️ <b>creepage vs clearance</b>：clearance 是“隔空”最短距离，防击穿；creepage 是“贴着表面”最短距离，防表面漏电起痕。同一处两个都要满足。另见 clearance 卡。 另见 EE 词表 · PCB 设计与制造 · PCB design &amp; manufacturing cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="6">
+        <div class="card-h"><h3 class="hw">heat sink <span class="ph">/ˈhiːt sɪŋk/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">散热片、散热器：贴在发热元件（MOSFET、IGBT、CPU）上的金属块，常带翅片，把热量导出去散掉。</p>
+        <p class="core">A metal part, usually finned, that draws heat away from a hot component.</p>
+        <ul class="ex">
+          <li>🔧 The IGBTs are overheating — the <b class="t">heat sink</b> fins are packed with dust. <span class="cjk">IGBT 过热，散热片翅片里全是灰。</span></li>
+          <li>🔧 Put thermal paste between the regulator and the <b class="t">heat sink</b>. <span class="cjk">在稳压器和散热片之间涂导热膏。</span></li>
+          <li>The drive derates if the <b class="t">heat sink</b> temperature goes over 80 °C. <span class="cjk">散热器温度超过 80 °C 时，变频器会降额。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：thermal paste / thermal compound 导热膏 · thermal pad 导热垫 · fins 散热翅片 · forced air / fan-cooled 强制风冷 · thermal resistance 热阻 · heat sink overtemperature 散热器过温（变频器故障代码常见）。 ⚠️ 也写 heatsink（一个词）。<b>heat sink vs heat shield</b>：sink 是把热“吸走”；shield 是把热“挡住”。 🇦🇺 西澳矿区红土粉尘多，变频器和电源的 heat sink 定期吹灰是保养重点，否则夏天高温很容易 “overtemp trip”。 另见 EE 词表 · PCB 设计与制造 · PCB design &amp; manufacturing cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="4" data-topic="6">
+        <div class="card-h"><h3 class="hw">EMI · EMC <span class="ph">/ˌiː em ˈaɪ/ · /ˌiː em ˈsiː/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l4">专业词汇</span></div>
+        <p class="zh"><b>EMI</b>（electromagnetic interference）电磁干扰：设备发出或受到的干扰；<b>EMC</b>（electromagnetic compatibility）电磁兼容：设备既不干扰别人、也不被别人干扰的能力。</p>
+        <p class="core">EMI is unwanted electromagnetic interference; EMC is a device's ability to work without causing or suffering from it.</p>
+        <ul class="ex">
+          <li>🔧 The VSD cable is causing <b class="t">EMI</b> on the instrument cables next to it. <span class="cjk">变频器电缆对旁边的仪表电缆造成了电磁干扰。</span></li>
+          <li>🔧 Use shielded motor cable and 360° glands for good <b class="t">EMC</b>. <span class="cjk">用屏蔽电机电缆和 360° 屏蔽格兰头，保证电磁兼容。</span></li>
+          <li>The product failed its <b class="t">EMC</b> test on radiated emissions. <span class="cjk">产品在辐射发射这项电磁兼容测试中没通过。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：emissions / immunity 发射 / 抗扰度 · conducted / radiated 传导 / 辐射 · EMC filter 滤波器 · ferrite core 磁环 · shielding / screening 屏蔽 · segregation 分开敷设（动力线和信号线分开）。 ⚠️ 两个缩写都读字母：E-M-I、E-M-C。<b>EMI</b> 是“问题”，<b>EMC</b> 是“能力 / 合规要求”。 🇦🇺 在澳洲销售的电子电气产品要符合 EMC 要求并贴 RCM 标志；现场布线常按 “segregate power and instrument cables” 做。 另见 EE 词表 · PCB 设计与制造 · PCB design &amp; manufacturing cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="6">
+        <div class="card-h"><h3 class="hw">ESD <span class="ph">/ˌiː es ˈdiː/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">静电放电（electrostatic discharge）：人或物体积累的静电突然放出，很小的火花就能打坏芯片；修电路板要戴防静电手环、用防静电袋。</p>
+        <p class="core">Electrostatic discharge: a sudden release of static electricity that can damage electronic components.</p>
+        <ul class="ex">
+          <li>🔧 Wear an <b class="t">ESD</b> wrist strap before you handle the PLC cards. <span class="cjk">拿 PLC 卡件之前戴上防静电手环。</span></li>
+          <li>🔧 Spare boards must stay in their <b class="t">ESD</b> bags until installed. <span class="cjk">备用电路板安装前必须放在防静电袋里。</span></li>
+          <li>You felt a zap from the door handle? That's <b class="t">ESD</b>. <span class="cjk">碰门把手被电了一下？那就是静电放电。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：static electricity 静电 · ESD wrist strap 防静电手环 · ESD mat 防静电垫 · antistatic bag 防静电袋 · ESD-sensitive 静电敏感 · TVS diode 防护二极管。 ⚠️ 读 E-S-D 三个字母；日常说“被静电电了一下”口语是 I got a static shock / a zap。 另见 EE 词表 · PCB 设计与制造 · PCB design &amp; manufacturing cluster。</p>
       </article>
 
     </div>
@@ -26557,7 +26617,79 @@
             <div class="row"><b>brownout</b><span>电源欠压：电压掉下去但没断电，芯片可能乱跑；BOD = brownout detection</span></div>
           </div>
         </div>
-        <p class="note">⚠️ <b>baud rate vs bit rate</b>：简单串口里两者相等；带调制的系统里可能不同，日常配置说 baud rate（9600、115200）。<b>interrupt vs polling</b>：interrupt 是“有事叫我”，polling 是“我一直去问”。<b>brownout vs blackout</b>：blackout 是完全停电；brownout 是电压降低。“8N1” 读 eight-N-one：8 数据位、无校验、1 停止位。🇦🇺 澳洲矿区、水务现场 PLC 和仪表之间最常见的是 Modbus RTU over RS-485 和 Modbus TCP；排查通信故障常说 “check the baud rate and the termination resistor”。</p>
+        <p class="note">⚠️ <b>baud rate vs bit rate</b>：简单串口里两者相等；带调制的系统里可能不同，日常配置说 baud rate（9600、115200）。<b>interrupt vs polling</b>：interrupt 是“有事叫我”，polling 是“我一直去问”。<b>brownout vs blackout</b>：blackout 是完全停电；brownout 是电压降低。“8N1” 读 eight-N-one：8 数据位、无校验、1 停止位。🇦🇺 澳洲矿区、水务现场 PLC 和仪表之间最常见的是 Modbus RTU over RS-485 和 Modbus TCP；排查通信故障常说 “check the baud rate and the termination resistor”。 本组单词卡：另见 firmware、interrupt、watchdog timer、baud rate、latency、debouncing 卡。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="7">
+        <div class="card-h"><h3 class="hw">firmware <span class="ph">/ˈfɜːmweə/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">固件：写在设备芯片里、直接控制硬件的程序（变频器、PLC、路由器、仪表里都有）；介于硬件和软件之间，更新叫“刷固件”。</p>
+        <p class="core">Software stored permanently in a device's chip that controls its hardware.</p>
+        <ul class="ex">
+          <li>🔧 Update the drive <b class="t">firmware</b> to fix the comms bug. <span class="cjk">更新变频器固件，修复通讯 bug。</span></li>
+          <li>🔧 Check the <b class="t">firmware</b> version matches the one in the configuration file. <span class="cjk">确认固件版本和配置文件里的一致。</span></li>
+          <li>Don't unplug the router during a <b class="t">firmware</b> update. <span class="cjk">路由器在更新固件时别拔电源。</span></li>
+        </ul>
+        <p class="note"><b>搭配</b>：firmware update / upgrade 固件升级 · flash the firmware 刷固件 · firmware version 固件版本 · roll back the firmware 固件回退 · bootloader 引导程序。 ⚠️ <b>firmware vs software</b>：software 一般指装在电脑上、可随便装卸的程序；firmware 嵌在设备里，比较“固定”。不可数，不说 a firmware。 另见 EE 词表 · 嵌入式与通信 · Embedded systems &amp; communication cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="4" data-topic="7">
+        <div class="card-h"><h3 class="hw">interrupt <span class="ph">/ˌɪntəˈrʌpt/ <i>n. / v.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l4">专业词汇</span></div>
+        <p class="zh">中断：芯片收到某个事件（按键、定时到、数据到达）时，暂停当前程序，先去执行一段处理程序（ISR），处理完再回来。日常 interrupt = 打断别人说话。</p>
+        <p class="core">A signal that makes a processor pause its current task to handle an event, then return.</p>
+        <ul class="ex">
+          <li>🔧 The encoder pulses are handled by an <b class="t">interrupt</b>, so we don't miss any. <span class="cjk">编码器脉冲用中断处理，一个都不会漏。</span></li>
+          <li>🔧 Keep the <b class="t">interrupt</b> routine short — don't put delays in an ISR. <span class="cjk">中断程序要写短，ISR 里不要加延时。</span></li>
+          <li>Sorry to <b class="t">interrupt</b>, but the client's on the phone. <span class="cjk">抱歉打断一下，客户来电话了。</span></li>
+        </ul>
+        <p class="note"><b>搭配</b>：interrupt service routine (ISR) 中断服务程序 · interrupt priority 中断优先级 · enable / disable interrupts 开 / 关中断 · external / timer interrupt 外部 / 定时器中断。 ⚠️ <b>interrupt vs polling</b>：interrupt 是“有事来通知我”；polling 是“我定时去问”。读 in-tuh-RUPT，重音在后。 另见 EE 词表 · 嵌入式与通信 · Embedded systems &amp; communication cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="4" data-topic="7">
+        <div class="card-h"><h3 class="hw">watchdog timer <span class="ph">/ˈwɒtʃdɒɡ ˌtaɪmə/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l4">专业词汇</span></div>
+        <p class="zh">看门狗定时器（WDT）：程序要定期“喂狗”（复位计时器）；如果程序卡死没按时喂，看门狗就自动复位系统，防止设备一直死机。</p>
+        <p class="core">A timer that resets a system automatically if the software stops responding.</p>
+        <ul class="ex">
+          <li>🔧 The RTU keeps rebooting — the <b class="t">watchdog</b> is timing out. <span class="cjk">RTU 一直重启，是看门狗超时了。</span></li>
+          <li>🔧 Kick the <b class="t">watchdog</b> in the main loop, not in an interrupt. <span class="cjk">在主循环里喂狗，别在中断里喂。</span></li>
+          <li>Without a <b class="t">watchdog timer</b>, a crashed controller could sit there doing nothing for days. <span class="cjk">没有看门狗的话，死机的控制器可能好几天都没人发现。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：feed / kick / pet the watchdog 喂狗 · watchdog reset 看门狗复位 · timeout 超时 · hang / freeze / lock up 卡死 · comms watchdog 通讯看门狗（通讯断了就进安全状态）。 ⚠️ 日常 <b>watchdog</b> 还指“监督机构”（the consumer watchdog，另见 sentinel 卡）。 另见 EE 词表 · 嵌入式与通信 · Embedded systems &amp; communication cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="7">
+        <div class="card-h"><h3 class="hw">baud rate <span class="ph">/ˈbɔːd reɪt/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">波特率：串口通信每秒传多少个符号（常见 9600、19200、115200）；通信双方必须设成一样，否则收到的全是乱码。</p>
+        <p class="core">The speed of a serial connection, in symbols per second; both ends must match.</p>
+        <ul class="ex">
+          <li>🔧 No comms with the flowmeter — check the <b class="t">baud rate</b> is 9600 on both ends. <span class="cjk">跟流量计通讯不上，检查两边波特率是不是都是 9600。</span></li>
+          <li>🔧 Set the Modbus slave to 19200 <b class="t">baud</b>, 8N1. <span class="cjk">把 Modbus 从站设成 19200 波特、8N1。</span></li>
+          <li>Garbage characters on the screen usually mean a <b class="t">baud rate</b> mismatch. <span class="cjk">屏幕上出现乱码通常是波特率不匹配。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：bit rate 比特率 · 8N1（8 data bits、no parity、1 stop bit） · parity 校验 · data bits / stop bits · serial port / COM port 串口 · comms 🇦🇺 口语“通讯”。 ⚠️ baud 读 /bɔːd/，跟 board 同音。复数也说 9600 baud（不加 s）。 另见 EE 词表 · 嵌入式与通信 · Embedded systems &amp; communication cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="7">
+        <div class="card-h"><h3 class="hw">latency <span class="ph">/ˈleɪtənsi/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">延迟：从发出到收到、从触发到响应所需的时间（ms）；网络、通信、控制系统里都看它。</p>
+        <p class="core">The delay between a signal being sent and it being received or acted on.</p>
+        <ul class="ex">
+          <li>🔧 The radio link adds about 200 ms of <b class="t">latency</b>, which is too slow for the interlock. <span class="cjk">无线链路大约有 200 毫秒延迟，用在联锁上太慢了。</span></li>
+          <li>Gamers want low <b class="t">latency</b> more than high bandwidth. <span class="cjk">打游戏的人更在意低延迟，而不是大带宽。</span></li>
+          <li>🔧 Check the network <b class="t">latency</b> between the PLC and SCADA. <span class="cjk">检查 PLC 和 SCADA 之间的网络延迟。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：lag 卡顿、滞后（口语） · ping 网络延迟测试 · response time 响应时间 · jitter 抖动 · throughput 吞吐量 · bandwidth 带宽。 ⚠️ <b>latency vs bandwidth</b>：bandwidth 是“管子有多粗”，latency 是“走一趟要多久”。读 LAY-ten-see。 🇦🇺 西澳偏远矿区很多靠卫星通信，“the latency on the satellite link is terrible” 是常见抱怨，新的低轨卫星（如 Starlink）延迟低得多。 另见 EE 词表 · 嵌入式与通信 · Embedded systems &amp; communication cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="4" data-topic="7">
+        <div class="card-h"><h3 class="hw">debouncing <span class="ph">/diːˈbaʊnsɪŋ/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l4">专业词汇</span></div>
+        <p class="zh">消抖、去抖：按钮、机械触点闭合时会快速弹跳好几下，程序或电路把这些弹跳过滤掉，只认一次动作。</p>
+        <p class="core">Filtering out the rapid on-off bouncing of a mechanical contact so it registers as one press.</p>
+        <ul class="ex">
+          <li>🔧 Add 20 ms of <b class="t">debouncing</b> to the limit switch input. <span class="cjk">给限位开关输入加 20 毫秒消抖。</span></li>
+          <li>🔧 Without <b class="t">debouncing</b>, one button press counts as five. <span class="cjk">不消抖的话，按一下按钮会算成五次。</span></li>
+          <li>You can <b class="t">debounce</b> in software or with an RC filter. <span class="cjk">可以用软件消抖，也可以用 RC 滤波电路。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：contact bounce 触点弹跳 · input filter time 输入滤波时间（PLC 输入设置） · RC filter · Schmitt trigger · chattering 抖动。 ⚠️ 动词 debounce，名词 debouncing。读 dee-BOWN-sing。 另见 EE 词表 · 嵌入式与通信 · Embedded systems &amp; communication cluster。</p>
       </article>
 
     </div>
@@ -26612,7 +26744,79 @@
             <div class="row"><b>commissioning</b><span>调试投运（另见 commission 卡）</span></div>
           </div>
         </div>
-        <p class="note">⚠️ <b>accuracy vs precision</b>：accuracy 是“准不准”（离真值多远）；precision 是“稳不稳”（多次测量是否一致）。<b>resolution ≠ accuracy</b>：表能显示到 0.001 不代表它准到 0.001。<b>fault isolation</b> 是“定位故障”，不是电气上的 isolation（隔离断电）。🇦🇺 澳洲电工把绝缘测试叫 <b>megger</b>（品牌名当动词：Megger the cable before you energise it）；完工测试按 AS/NZS 3000 和 3017 做：continuity of earth、insulation resistance、polarity、correct connection、RCD trip time。</p>
+        <p class="note">⚠️ <b>accuracy vs precision</b>：accuracy 是“准不准”（离真值多远）；precision 是“稳不稳”（多次测量是否一致）。<b>resolution ≠ accuracy</b>：表能显示到 0.001 不代表它准到 0.001。<b>fault isolation</b> 是“定位故障”，不是电气上的 isolation（隔离断电）。🇦🇺 澳洲电工把绝缘测试叫 <b>megger</b>（品牌名当动词：Megger the cable before you energise it）；完工测试按 AS/NZS 3000 和 3017 做：continuity of earth、insulation resistance、polarity、correct connection、RCD trip time。 本组单词卡：另见 multimeter、clamp meter、oscilloscope、open circuit、earth fault、insulation resistance 卡。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="8">
+        <div class="card-h"><h3 class="hw">multimeter <span class="ph">/ˈmʌltiˌmiːtə/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">万用表：一台表测电压、电流、电阻、通断等多种量；数字的叫 DMM。电工最基本的工具。</p>
+        <p class="core">A meter that measures voltage, current, resistance and continuity.</p>
+        <ul class="ex">
+          <li>🔧 Grab the <b class="t">multimeter</b> and check for 24 V at terminal 12. <span class="cjk">拿万用表量一下 12 号端子有没有 24 伏。</span></li>
+          <li>🔧 Make sure the <b class="t">multimeter</b> is CAT III rated before you test on the switchboard. <span class="cjk">在配电盘上测之前，确认万用表是 CAT III 等级。</span></li>
+          <li>Switch the <b class="t">multimeter</b> to continuity — it'll beep if the circuit's complete. <span class="cjk">把万用表打到通断档，回路通了它会响。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：DMM (digital multimeter) · test leads 表笔 · probe 探针 · continuity / buzzer setting 通断档 · CAT II / III / IV 安全等级 · prove the tester 验表（测前测后在已知电源上验证）。 ⚠️ 测电流要把表<b>串联</b>进回路，测电压要<b>并联</b>；表笔插在电流孔去测电压会短路。读 MUL-tee-mee-ter。 🇦🇺 澳洲电工的验电流程常说 “prove – test – prove”：先在已知带电体上验表，再测，再验一次表。 另见 EE 词表 · 测量与故障排查 · Measurement &amp; troubleshooting cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="8">
+        <div class="card-h"><h3 class="hw">clamp meter <span class="ph">/ˈklæmp ˌmiːtə/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">钳形表：钳口夹住一根导线就能测电流，不用断开电路；很多也能测电压、电阻。</p>
+        <p class="core">A meter with jaws that clamp around a conductor to measure current without breaking the circuit.</p>
+        <ul class="ex">
+          <li>🔧 Put the <b class="t">clamp meter</b> on each phase and compare the currents. <span class="cjk">用钳形表测每一相，比较一下电流。</span></li>
+          <li>🔧 Clamp one conductor only — if you clamp the whole cable you'll read zero. <span class="cjk">只夹一根线，整根电缆一起夹读数是零。</span></li>
+          <li>A leakage <b class="t">clamp meter</b> can pick up a few milliamps of earth leakage. <span class="cjk">漏电钳形表能测出几毫安的对地漏电。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：clamp-on ammeter 钳形电流表 · jaws 钳口 · leakage clamp 漏电钳表 · true RMS · inrush function 启动电流功能。 ⚠️ 夹整根电缆（相线 + 零线）读数接近零，因为电流互相抵消；这正是漏电钳表的原理。口语也叫 clamp-on 或 clamp。 另见 EE 词表 · 测量与故障排查 · Measurement &amp; troubleshooting cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="8">
+        <div class="card-h"><h3 class="hw">oscilloscope <span class="ph">/əˈsɪləskəʊp/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">示波器：把电压随时间的变化画成波形显示出来，看信号形状、频率、噪声、毛刺。口语叫 scope。</p>
+        <p class="core">An instrument that displays how a voltage changes over time as a waveform.</p>
+        <ul class="ex">
+          <li>🔧 Put the <b class="t">scope</b> on the encoder signal and look for noise. <span class="cjk">用示波器看编码器信号有没有噪声。</span></li>
+          <li>🔧 The <b class="t">oscilloscope</b> shows ringing on every rising edge. <span class="cjk">示波器显示每个上升沿都有振铃。</span></li>
+          <li>Set the <b class="t">scope</b> to trigger on the falling edge. <span class="cjk">把示波器设成下降沿触发。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：scope 口语 · probe 探头（×1 / ×10） · trigger 触发 · timebase 时基 · channel 通道 · bandwidth 带宽 · differential probe 差分探头（测高压、浮地信号）。 ⚠️ 读 uh-SIL-uh-skope，重音在 SIL。普通示波器的探头地线是接大地的，直接测市电或浮地电路可能短路，要用差分探头或隔离示波器。 另见 EE 词表 · 测量与故障排查 · Measurement &amp; troubleshooting cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="8">
+        <div class="card-h"><h3 class="hw">open circuit <span class="ph">/ˌəʊpən ˈsɜːkɪt/ <i>n. / adj.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">开路、断路：回路断开了，电流流不过去（线断了、端子松了、保险烧了、线圈烧断）；万用表量电阻显示 OL。</p>
+        <p class="core">A break in a circuit so current cannot flow.</p>
+        <ul class="ex">
+          <li>🔧 The coil reads <b class="t">open circuit</b> — it's burnt out. <span class="cjk">线圈量出来是开路，烧断了。</span></li>
+          <li>🔧 An <b class="t">open-circuit</b> 4–20 mA loop shows as 0 mA, so set the alarm for under 3.6 mA. <span class="cjk">4–20 mA 回路开路会显示 0 毫安，所以报警要设在低于 3.6 毫安。</span></li>
+          <li>The thermocouple has gone <b class="t">open circuit</b>. <span class="cjk">热电偶断线了。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：short circuit 短路 · broken wire / break in the cable 断线 · loose termination 端子松动 · OL (over limit) 万用表超量程 · wire break detection 断线检测。 ⚠️ <b>open vs closed circuit</b>：电路里 open = 断开（不通）、closed = 闭合（通），和“开灯”的直觉正好相反。作形容词放名词前加连字符：an open-circuit fault。另见 short circuit / short-circuit / short out 卡。 另见 EE 词表 · 测量与故障排查 · Measurement &amp; troubleshooting cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="8">
+        <div class="card-h"><h3 class="hw">earth fault <span class="ph">/ˈɜːθ fɔːlt/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">接地故障：带电导体意外碰到了地或设备外壳，电流流向大地；会让 RCD 或接地保护跳闸，也可能让外壳带电。美式说 ground fault。</p>
+        <p class="core">An unintended connection between a live conductor and earth or the equipment frame.</p>
+        <ul class="ex">
+          <li>🔧 The VSD tripped on <b class="t">earth fault</b> — megger the motor cable. <span class="cjk">变频器报接地故障跳了，摇一下电机电缆的绝缘。</span></li>
+          <li>🔧 Water in the junction box caused an <b class="t">earth fault</b>. <span class="cjk">接线盒进水导致接地故障。</span></li>
+          <li>The solar inverter is showing an <b class="t">earth fault</b> on the PV array. <span class="cjk">光伏逆变器显示光伏阵列有接地故障。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：ground fault（美） · earth leakage 对地漏电 · insulation failure 绝缘失效 · RCD / earth fault relay 漏电保护 / 接地故障继电器 · earth fault loop impedance 接地故障回路阻抗。 ⚠️ 澳、英说 <b>earth</b>，美式说 ground。earth fault 是“相线碰地”；short circuit 一般指“相线碰相线或零线”。 另见 EE 词表 · 测量与故障排查 · Measurement &amp; troubleshooting cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="8">
+        <div class="card-h"><h3 class="hw">insulation resistance <span class="ph">/ˌɪnsjuˈleɪʃn rɪˌzɪstəns/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">绝缘电阻：导体和地、导体和导体之间绝缘的电阻值（MΩ），用绝缘电阻表（megger）加 500 V / 1000 V 测；越高越好，太低说明受潮、老化、破损。</p>
+        <p class="core">The resistance of insulation between conductors or to earth, measured with a high-voltage insulation tester.</p>
+        <ul class="ex">
+          <li>🔧 <b class="t">Insulation resistance</b> on the motor windings is only 0.3 MΩ — it's got moisture in it. <span class="cjk">电机绕组绝缘电阻只有 0.3 MΩ，受潮了。</span></li>
+          <li>🔧 Disconnect the VSD before you do the <b class="t">insulation resistance</b> test, or you'll damage it. <span class="cjk">做绝缘电阻测试前先把变频器断开，否则会损坏它。</span></li>
+          <li>We record <b class="t">IR</b> readings for every circuit on the test sheet. <span class="cjk">每条回路的绝缘电阻读数都要记到测试表上。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：megger / insulation tester 绝缘电阻表、摇表 · IR test · test voltage 测试电压（500 V、1000 V） · polarisation index (PI) 极化指数 · dry out 烘干。 ⚠️ 澳洲口语把绝缘测试直接叫 <b>megger</b>（品牌名当动词：megger the cable）。读 MEG-er。IR 在这里是 insulation resistance，不是红外。 🇦🇺 按 AS/NZS 3000，低压回路的绝缘电阻一般不低于 1 MΩ；完工测试记录（test results）要和合规证书一起交。 另见 EE 词表 · 测量与故障排查 · Measurement &amp; troubleshooting cluster。</p>
       </article>
 
     </div>
@@ -26674,7 +26878,175 @@
             <div class="row"><b>normally open (NO) / normally closed (NC)</b><span>常开 / 常闭</span></div>
           </div>
         </div>
-        <p class="note">⚠️ <b>earthing vs bonding</b>：earthing 是接到大地，让故障电流有路可走；bonding 是把金属件互相连起来，消除电位差，两者常一起做但不是一回事。<b>live / active</b>：澳洲规范和电工把相线叫 <b>active</b>（A），零线 neutral（N），地线 earth（E）；导线颜色：active 红 / 棕（三相红白蓝或棕黑灰），neutral 黑 / 蓝，earth 绿黄。<b>isolation</b> 在现场是“隔离断电、确保不能通电”，和 galvanic isolation（电气隔离）不是一个意思。🇦🇺 澳洲家里的漏电保护器叫 <b>safety switch</b>，按 AS/NZS 3000:2018，新装住宅的所有终端回路（final subcircuits）都要有 RCD 保护；现场常说 “Is it isolated and locked out?”、“Test before you touch.”；VSD 比 VFD 更常听到。</p>
+        <p class="note">⚠️ <b>earthing vs bonding</b>：earthing 是接到大地，让故障电流有路可走；bonding 是把金属件互相连起来，消除电位差，两者常一起做但不是一回事。<b>live / active</b>：澳洲规范和电工把相线叫 <b>active</b>（A），零线 neutral（N），地线 earth（E）；导线颜色：active 红 / 棕（三相红白蓝或棕黑灰），neutral 黑 / 蓝，earth 绿黄。<b>isolation</b> 在现场是“隔离断电、确保不能通电”，和 galvanic isolation（电气隔离）不是一个意思。🇦🇺 澳洲家里的漏电保护器叫 <b>safety switch</b>，按 AS/NZS 3000:2018，新装住宅的所有终端回路（final subcircuits）都要有 RCD 保护；现场常说 “Is it isolated and locked out?”、“Test before you touch.”；VSD 比 VFD 更常听到。 本组单词卡：另见 switchboard、busbar、terminal block、cable tray、conduit、earthing · bonding、RCD、interlock、emergency stop、isolation switch · isolator、LOTO、VFD · VSD、PLC、dry contact 卡。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">switchboard <span class="ph">/ˈswɪtʃbɔːd/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">配电柜、配电盘：装断路器、RCD、母排、电表等的柜子或盘子，把电分配到各个回路；大型的叫 main switchboard (MSB)。澳洲家里墙上那个“电闸箱”也叫 switchboard。</p>
+        <p class="core">A panel or cabinet containing breakers, switches and busbars that distributes power to circuits.</p>
+        <ul class="ex">
+          <li>🔧 Isolate the pump at the main <b class="t">switchboard</b> before you start. <span class="cjk">开工之前在总配电柜把泵隔离掉。</span></li>
+          <li>🔧 The <b class="t">switchboard</b> is full — there's no room for another breaker. <span class="cjk">配电盘满了，没地方再加断路器。</span></li>
+          <li>Our <b class="t">switchboard</b> still has old ceramic fuses. <span class="cjk">我们家配电盘还是老式陶瓷保险。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：main switchboard (MSB) 总配电柜 · distribution board (DB) / sub-board 分配电箱 · meter box 电表箱 · MCC (motor control centre) 电机控制中心 · switchgear 开关设备 · switchboard upgrade 配电盘升级。 ⚠️ 美式常说 panel / breaker panel；澳洲统一说 switchboard。别和电话总机 switchboard 混（老式“总机”也是这个词）。 🇦🇺 澳洲买老房子常被建议做 “switchboard upgrade”（换成 breakers + safety switches），费用一般几百到两千多澳元。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="9">
+        <div class="card-h"><h3 class="hw">busbar <span class="ph">/ˈbʌsbɑː/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">母排、汇流排：配电柜里粗大的铜排或铝排，把大电流分配给各个开关；也有 neutral bar（零线排）、earth bar（地线排）。</p>
+        <p class="core">A thick strip of copper or aluminium that carries large currents and distributes them inside a switchboard.</p>
+        <ul class="ex">
+          <li>🔧 Torque the <b class="t">busbar</b> bolts to spec and mark them. <span class="cjk">按规定扭矩拧紧母排螺栓并做标记。</span></li>
+          <li>🔧 Thermal imaging picked up a hot joint on the <b class="t">busbar</b>. <span class="cjk">红外热成像发现母排上有个连接点发热。</span></li>
+          <li>Each breaker clips onto the <b class="t">busbar</b> at the back. <span class="cjk">每个断路器都卡在后面的母排上。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：copper busbar 铜排 · neutral bar / earth bar 零线排 / 地线排 · busbar chamber 母排室 · busbar shroud 母排护罩 · torque mark 扭矩标记 · thermal scan 红外热成像检查。 ⚠️ 也写 bus bar；bus 来自拉丁语 omnibus（“给所有人”），跟公交车无关。读 BUS-bar。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">terminal block <span class="ph">/ˈtɜːmɪnl blɒk/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">接线端子排：一排排卡在导轨（DIN rail）上的端子，用来把现场电缆和柜内线接在一起，每个端子有编号。</p>
+        <p class="core">A row of numbered connectors on a DIN rail used to join field wiring to panel wiring.</p>
+        <ul class="ex">
+          <li>🔧 Land the field cable on <b class="t">terminal block</b> X2, terminals 14 and 15. <span class="cjk">把现场电缆接到 X2 端子排的 14 和 15 号端子。</span></li>
+          <li>🔧 Check every screw on the <b class="t">terminals</b> — loose ones cause intermittent faults. <span class="cjk">每个端子螺丝都查一遍，松动会造成间歇性故障。</span></li>
+          <li>We ran out of space on the DIN rail for more <b class="t">terminals</b>. <span class="cjk">导轨上没地方再加端子了。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：terminal strip 端子排 · DIN rail 导轨 · spring-cage / screw terminal 弹簧 / 螺钉端子 · fused terminal 带保险端子 · link / jumper 短接片 · land a cable 把电缆接上（澳洲电工口语） · ferrule 线鼻（另见 ferrule 卡）。 ⚠️ terminal 单独用是“端子”；也有“航站楼”“晚期的”意思，看上下文。land 在这里是“接线”。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">cable tray <span class="ph">/ˈkeɪbl treɪ/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">电缆桥架：托着电缆走的金属槽或梯子形支架，沿墙、天花板、管廊敷设；梯子形的叫 cable ladder。</p>
+        <p class="core">A metal tray or ladder that supports cables along walls, ceilings or pipe racks.</p>
+        <ul class="ex">
+          <li>🔧 Run the new cable on the existing <b class="t">cable tray</b> and tie it every 600 mm. <span class="cjk">新电缆走现有桥架，每 600 毫米绑一次。</span></li>
+          <li>🔧 The <b class="t">cable tray</b> is overfilled — we need another run. <span class="cjk">桥架塞满了，得再加一路。</span></li>
+          <li>Keep the power and instrument cables on separate <b class="t">trays</b>. <span class="cjk">动力电缆和仪表电缆分开走不同的桥架。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：cable ladder 梯式桥架 · perforated tray 托盘式桥架 · wire basket / basket tray 网格桥架 · tray fill 填充率 · cable ties 扎带 · segregation 分开敷设 · suspended from the slab on threaded rod 用丝杆吊在楼板下（另见 rod、suspended from 卡）。 ⚠️ 美式也叫 cable rack；“桥架”不说 bridge。注意 stray（杂散）里也有 tray 这几个字母，两者无关。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">conduit <span class="ph">/ˈkɒndjuɪt/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">电缆保护管、线管：电缆穿在里面的管子（PVC 或金属），保护电缆不被压坏、晒坏；也泛指“管道、渠道、中间人”。</p>
+        <p class="core">A tube that protects electrical cables; (figuratively) a channel through which something passes.</p>
+        <ul class="ex">
+          <li>🔧 Run the cable in heavy-duty <b class="t">conduit</b> where it's exposed to sunlight. <span class="cjk">暴露在阳光下的地方，电缆要穿重型线管。</span></li>
+          <li>🔧 Leave a draw wire in the <b class="t">conduit</b> for future cables. <span class="cjk">线管里留一根引线，方便以后穿新电缆。</span></li>
+          <li>She acted as a <b class="t">conduit</b> between the client and the engineers. <span class="cjk">她在客户和工程师之间负责沟通传话。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：PVC / steel conduit 塑料 / 钢管 · flexible conduit 金属软管 · draw wire / draw string 引线 · conduit bend / elbow 弯头 · conduit fill 穿管率 · cable pit 电缆井。 ⚠️ 读音：澳、英常读 KON-dyoo-it 或 KON-dit，美式 KON-doo-it，都能听到。比喻义 conduit for = 传递……的渠道。 🇦🇺 澳洲地埋电缆管多用橙色重型 PVC（orange conduit 代表电力），白色是通讯、灰色常用于电气地上敷设。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="9">
+        <div class="card-h"><h3 class="hw">earthing · bonding <span class="ph">/ˈɜːθɪŋ/ · /ˈbɒndɪŋ/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh"><b>earthing</b> 接地：把设备外壳、系统接到大地，故障电流有路可走、保护装置能动作；<b>bonding</b> 等电位连接：把可导电的金属部件（水管、燃气管、金属框架）互相连起来，让它们电位相等，人同时碰到两件也不会触电。</p>
+        <p class="core">Earthing connects equipment to the ground so fault current can flow safely; bonding links metal parts together so they stay at the same potential.</p>
+        <ul class="ex">
+          <li>🔧 Check the main <b class="t">earthing</b> conductor is tight at the earth stake. <span class="cjk">检查主接地线在接地桩上是否拧紧。</span></li>
+          <li>🔧 The new metal water pipes need <b class="t">bonding</b> to the main earth. <span class="cjk">新装的金属水管要做等电位连接，接到总接地。</span></li>
+          <li>🔧 The tank, pipework and platform are all <b class="t">bonded</b> together. <span class="cjk">罐体、管道和平台全部做了等电位连接。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：earth stake / earth electrode 接地桩 · main earthing terminal (MET) 总接地端子 · equipotential bonding 等电位连接 · earth continuity 接地连续性 · MEN system（multiple earthed neutral）澳洲的多重接地中性系统。 ⚠️ <b>earthing vs bonding</b>：earthing 接到“大地”；bonding 把“金属件互相连”，两者常一起做但目的不同。美式说 grounding。另见 rod、resistivity 卡（土壤电阻率影响接地）。 🇦🇺 澳洲用 <b>MEN</b> 接地系统，零线和地线在总配电盘的 MEN link 处连接；完工测试第一项通常就是 earth continuity。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">RCD <span class="ph">/ˌɑː siː ˈdiː/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">剩余电流保护器、漏电保护器（residual current device）：检测相线和零线电流之差，一旦有电流漏到地（比如流过人体）超过 30 mA，就在零点几秒内跳闸。澳洲口语叫 <b>safety switch</b>。</p>
+        <p class="core">Residual current device: a safety switch that cuts power when it detects current leaking to earth.</p>
+        <ul class="ex">
+          <li>🔧 Press the test button on the <b class="t">RCD</b> every few months to make sure it trips. <span class="cjk">每隔几个月按一下漏电保护器的测试按钮，确认它会跳。</span></li>
+          <li>🔧 The <b class="t">RCD</b> trips every time it rains — there's water getting into an outdoor outlet. <span class="cjk">一下雨漏电保护器就跳，室外插座进水了。</span></li>
+          <li>The <b class="t">safety switch</b> saved him when the drill cut into a live cable. <span class="cjk">电钻钻到带电电缆时，漏电保护器救了他一命。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：safety switch（澳口语） · RCBO（RCD + 断路器二合一） · 30 mA trip current 30 毫安动作电流 · trip time 动作时间 · RCD test 漏电测试 · nuisance tripping 误跳。 ⚠️ RCD 防的是<b>触电和漏电</b>，不防过流短路（那是 breaker 的事）。美式叫 GFCI，英式也说 RCD。读 R-C-D。 🇦🇺 按 AS/NZS 3000:2018，新装住宅所有终端回路都要有 RCD 保护；工地用电设备和插座还要做定期 RCD 测试和 test and tag。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="9">
+        <div class="card-h"><h3 class="hw">interlock <span class="ph">/ˈɪntəlɒk/ <i>n. / v.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">联锁：一个设备的动作受另一个条件约束，条件不满足就动不了（门没关机器不启动、泵没开阀门不开、两个接触器不能同时合）。</p>
+        <p class="core">A safety arrangement that stops one action unless another condition is met.</p>
+        <ul class="ex">
+          <li>🔧 The guard door <b class="t">interlock</b> stops the conveyor if anyone opens it. <span class="cjk">防护门联锁保证有人打开门时输送机就停。</span></li>
+          <li>🔧 The pump is <b class="t">interlocked</b> with the suction valve — it won't start unless the valve's open. <span class="cjk">泵和进口阀联锁，阀门没开泵就启动不了。</span></li>
+          <li>Never bridge out an <b class="t">interlock</b> without a permit. <span class="cjk">没有许可证，绝不能短接联锁。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：safety interlock 安全联锁 · door interlock 门联锁 · electrical / mechanical interlock 电气 / 机械联锁 · permissive 允许条件 · bypass / bridge out / override 旁路、短接、强制 · trapped key interlock 钥匙联锁。 ⚠️ 读 IN-ter-lok。绕过联锁（bypass / defeat an interlock）在澳洲工地是严重安全违规，需要正式的 override permit。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">emergency stop <span class="ph">/ɪˌmɜːdʒənsi ˈstɒp/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">紧急停止（E-stop）：红色蘑菇头按钮，按下立刻让机器停下；要手动旋开或拉起才能复位。</p>
+        <p class="core">A red mushroom-head button that stops machinery immediately in an emergency.</p>
+        <ul class="ex">
+          <li>🔧 Hit the <b class="t">E-stop</b> if anyone gets near the rollers. <span class="cjk">有人靠近辊子就拍急停。</span></li>
+          <li>🔧 Test every <b class="t">emergency stop</b> on the conveyor before handover. <span class="cjk">交接前把输送机上每个急停都测一遍。</span></li>
+          <li>The <b class="t">E-stop</b> is latched — twist it to release. <span class="cjk">急停被锁住了，旋一下就能松开。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：E-stop · pull-wire / lanyard switch 拉绳开关（皮带机沿线） · mushroom-head button 蘑菇头按钮 · latched 锁住 · reset 复位 · safety relay 安全继电器 · category / SIL 安全等级。 ⚠️ E-stop 读 EE-stop。按急停后要<b>先找原因、再复位、再启动</b>，复位本身不应该让设备自动重启。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">isolation switch · isolator <span class="ph">/ˌaɪsəˈleɪʃn swɪtʃ/ · /ˈaɪsəleɪtə/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">隔离开关：把设备和电源完全断开、可以上锁的开关，检修前用它“隔离”设备；一般不用来带负载通断。现场常叫 isolator 或 local isolator（就地隔离开关）。</p>
+        <p class="core">A lockable switch that completely disconnects equipment from the supply for safe maintenance.</p>
+        <ul class="ex">
+          <li>🔧 Turn off the local <b class="t">isolator</b>, lock it and test for dead. <span class="cjk">关掉就地隔离开关、上锁，然后验电。</span></li>
+          <li>🔧 Every air con unit on the roof needs a rooftop <b class="t">isolator</b>. <span class="cjk">屋顶每台空调外机都要有隔离开关。</span></li>
+          <li>The <b class="t">isolation switch</b> for the pump is next to the motor. <span class="cjk">泵的隔离开关就在电机旁边。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：isolate 隔离 · lock out 上锁 · test for dead 验电 · point of isolation 隔离点 · rotary isolator 旋转隔离开关 · DC isolator 直流隔离开关（光伏）。 ⚠️ <b>isolator vs circuit breaker</b>：isolator 只负责“可靠断开、能上锁”，不一定有保护功能；breaker 负责过流保护。读 EYE-so-lay-ter。 🇦🇺 澳洲屋顶光伏的 <b>DC isolator</b> 曾因进水起火出过不少新闻，现在规范要求更严。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">LOTO <span class="ph">/ˈləʊtəʊ/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">上锁挂牌（lockout/tagout）：检修前把隔离点断开、用个人锁锁住、挂上写着名字的警示牌，确保没人能误送电或误启动；做完才由本人拆锁。</p>
+        <p class="core">Lockout/tagout: locking isolation points and tagging them so equipment can't be re-energised during work.</p>
+        <ul class="ex">
+          <li>🔧 Nobody touches the conveyor until it's under <b class="t">LOTO</b>. <span class="cjk">输送机没有上锁挂牌之前，谁都不准碰。</span></li>
+          <li>🔧 Each person puts their own lock on the group <b class="t">lockout</b> box. <span class="cjk">每个人都要把自己的锁挂到集体锁箱上。</span></li>
+          <li>Only the person who applied the <b class="t">lock</b> can remove it. <span class="cjk">只有挂锁的人本人才能取下锁。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：lock out / tag out 上锁 / 挂牌 · isolation lock / personal lock 个人锁 · personal danger tag (PDT) 个人危险牌（澳洲常用） · out of service tag 停用牌 · group lockbox 集体锁箱 · isolation permit 隔离许可 · test for dead 验电。 ⚠️ 读 LOH-toh。上锁之后一定要 <b>test for dead / try to start</b>（验电、试启动确认真的停了）。 🇦🇺 澳洲工地、矿区普遍用 “isolate, lock, tag, test” 流程，个人危险牌（personal danger tag）上写名字和日期，没人能替别人摘牌。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">VFD · VSD <span class="ph">/ˌviː ef ˈdiː/ · /ˌviː es ˈdiː/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">变频器：改变电源频率和电压来控制交流电机转速，省电、软启动、精确调速。美式常说 <b>VFD</b>（variable frequency drive），澳洲更常说 <b>VSD</b>（variable speed drive），口语直接叫 the drive。</p>
+        <p class="core">A drive that controls an AC motor's speed by varying the frequency and voltage of its supply.</p>
+        <ul class="ex">
+          <li>🔧 The <b class="t">VSD</b> tripped on overcurrent — check the motor and cable. <span class="cjk">变频器报过流跳了，查一下电机和电缆。</span></li>
+          <li>🔧 Set the <b class="t">drive</b> to ramp up over ten seconds. <span class="cjk">把变频器设成十秒内斜坡加速。</span></li>
+          <li>Putting the fan on a <b class="t">VSD</b> cut its power use by 40%. <span class="cjk">风机加上变频器后耗电少了 40%。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：drive 口语 · ramp up / ramp down 加 / 减速斜坡 · motor parameters 电机参数 · fault code 故障代码 · overcurrent / overvoltage / overtemp trip · bypass contactor 工频旁路 · harmonics 谐波 · EMC filter。 ⚠️ VFD 和 VSD 基本是同一个东西，澳洲现场说 <b>VSD</b> 更多。变频器断电后直流母线电容还带电，打开前要等几分钟放电。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="2" data-topic="9">
+        <div class="card-h"><h3 class="hw">PLC <span class="ph">/ˌpiː el ˈsiː/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l2">职场高频</span></div>
+        <p class="zh">可编程逻辑控制器（programmable logic controller）：工业现场的“控制电脑”，读输入（按钮、传感器）、按程序逻辑运算、控制输出（电机、阀门）。</p>
+        <p class="core">Programmable logic controller: an industrial computer that reads inputs and controls outputs using a program.</p>
+        <ul class="ex">
+          <li>🔧 The <b class="t">PLC</b> isn't seeing the level switch — check the input LED. <span class="cjk">PLC 没检测到液位开关，看一下输入指示灯。</span></li>
+          <li>🔧 We'll do the <b class="t">PLC</b> code changes during the shutdown. <span class="cjk">我们在停机检修期间改 PLC 程序。</span></li>
+          <li>The pump stations are all controlled by <b class="t">PLCs</b> talking back to SCADA. <span class="cjk">泵站全部由 PLC 控制，再把数据传回 SCADA。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：I/O (inputs / outputs) 输入输出 · digital / analogue I/O · ladder logic 梯形图 · rung 梯级 · scan time 扫描周期 · force an input / output 强制输入 / 输出 · download / upload 下载 / 上传程序 · RTU 远程终端单元。 ⚠️ 读 P-L-C。PLC 不是 PCB（电路板）。“force” 一个点就是绕过真实信号，用完一定要取消（remove forces）。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
+      </article>
+
+      <article class="card" data-cat="ee" data-added="2026-12-16" data-updated="2026-12-16T03:34" data-level="3" data-topic="9">
+        <div class="card-h"><h3 class="hw">dry contact <span class="ph">/ˌdraɪ ˈkɒntækt/ <i>n.</i></span></h3><span class="badge b-ee">EE</span><span class="lvl l3">进阶词汇</span></div>
+        <p class="zh">无源触点、干接点：只提供“通 / 断”的继电器触点，本身不带电，由接收方提供电源；常用来传运行、故障、报警信号。也叫 volt-free contact。</p>
+        <p class="core">A relay contact that switches but carries no voltage of its own; the receiving device supplies the power.</p>
+        <ul class="ex">
+          <li>🔧 The fire panel gives us a <b class="t">dry contact</b> to shut down the AHU. <span class="cjk">消防主机给我们一个无源触点，用来停空调机组。</span></li>
+          <li>🔧 Wire the VSD fault relay as a <b class="t">volt-free contact</b> into the PLC. <span class="cjk">把变频器故障继电器作为无源触点接进 PLC。</span></li>
+          <li>🔧 Make sure it's a <b class="t">dry contact</b> — don't put 230 V into a 24 V input. <span class="cjk">确认是无源触点，别把 230 伏接进 24 伏输入点。</span></li>
+        </ul>
+        <p class="note"><b>相关说法</b>：volt-free contact（澳、英常说） · potential-free contact · wet contact 有源触点 · NO / NC 常开 / 常闭 · run / fault / alarm signal 运行 / 故障 / 报警信号 · relay output 继电器输出。 ⚠️ dry 在这里是“不带电”的意思，跟干燥无关。<b>normally open (NO)</b> = 平时断开、动作时闭合；<b>normally closed (NC)</b> = 平时闭合、动作时断开——急停、安全回路一般用 NC，这样断线也会触发停机（fail-safe）。 另见 EE 词表 · 工业电气 · Industrial electrical cluster。</p>
       </article>
 
     </div>
