@@ -178,7 +178,8 @@
   table.tense td:first-child{white-space:nowrap;font-family:var(--cjk);color:var(--ink);font-weight:600;}
   table.tense td b{color:var(--teal);}
   table.tense td i{color:var(--muted);font-style:italic;}
-  table.tense td:last-child{font-family:var(--cjk);color:var(--muted);white-space:nowrap;}
+  table.tense td .cjk{font-family:var(--cjk);color:var(--muted);font-size:12.5px;}
+  table.tense td:last-child{font-family:var(--cjk);color:var(--muted);min-width:150px;}
   /* ---- added: utilities, links, controls, mobile ---- */
   [hidden]{display:none !important;}
   .card{content-visibility:auto;contain-intrinsic-size:auto 320px;}
@@ -15516,7 +15517,7 @@
           <li>My foot <b class="t">has been</b> numb since last night.</li>
           <li>I <b class="t">have been feeling</b> off all week.</li>
         </ul>
-        <p class="note"> 另见 <b>I've been away.</b> 句子卡（been away vs gone away）。</p>
+        <p class="note"> 另见 <b>I've been away.</b> 句子卡（been away vs gone away）。 另见 英语时态大表 · 12 tenses + 八大时态 · 时间 × 状态 卡。</p>
       </article>
 
       <article class="card" data-cat="grammar" data-added="2026-09-18">
@@ -15528,35 +15529,61 @@
           <li>She <b class="t">would have come</b>, but she was sick. <span class="cjk">她本来是会来的，但她生病了。</span></li>
           <li>I <b class="t">wouldn't have done</b> it that way. <span class="cjk">我要是我的话，不会那样做。</span></li>
         </ul>
-        <p class="note"> 另见 <b>What would you think of me?</b> 卡（What would you think of me if I…? 第二条件句）。</p>
+        <p class="note"> 另见 <b>What would you think of me?</b> 卡（What would you think of me if I…? 第二条件句）。 另见 英语时态大表 · 12 tenses + 八大时态 · 时间 × 状态 卡。</p>
       </article>
 
-      <article class="card" data-cat="grammar" data-added="2026-09-09">
-        <div class="card-h"><h3 class="hw">英语时态大表 · 12 tenses</h3><span class="badge b-grammar">grammar</span></div>
-        <p class="zh">英语一共12种时态，按"现在/过去/将来" × "一般/进行/完成/完成进行"四种状态组合出来。be动词和实义动词结构不一样，容易搞混，这张表一次性理清。</p>
-        <p class="core">The 12 English tenses, formed by crossing time (present/past/future) with aspect (simple/progressive/perfect/perfect progressive).</p>
+            <article class="card" data-cat="grammar" data-added="2026-09-09" data-updated="2026-12-16T11:44">
+        <div class="card-h"><h3 class="hw">英语时态大表 · 12 tenses + 八大时态 · 时间 × 状态</h3><span class="badge b-grammar">grammar</span></div>
+        <p class="zh">英语时态 = <b>时间</b>（现在 / 过去 / 将来）× <b>状态</b>（一般 / 进行 / 完成 / 完成进行，语法上叫“体” aspect），组合出 12 种，再加上过去将来时。标 ★ 的是中国教材常说的<b>八大时态</b>。关键：时态不只说“什么时候”，还说“事情处在什么状态”——所以将来的事可以用一般现在、现在完成，过去式也能说现在的事（见下面的例句）。</p>
+        <p class="core">Tense combines time (present / past / future) with aspect (simple / progressive / perfect / perfect progressive). The form shows how you see the event, not just when it happens.</p>
         <div class="tbl-wrap">
           <table class="tense">
             <thead>
-              <tr><th>时态</th><th>结构</th><th>be 动词例句</th><th>普通动词例句</th><th>核心意思</th></tr>
+              <tr><th>时态</th><th>结构</th><th>be 动词例句</th><th>普通动词例句</th><th>标志词</th><th>核心意思</th></tr>
             </thead>
             <tbody>
-              <tr><td>一般现在时</td><td>am/is/are；work/works</td><td>I <b>am</b> busy.</td><td>I <b>work</b> every day.</td><td>现在状态、习惯、事实</td></tr>
-              <tr><td>现在进行时</td><td>am/is/are + being；am/is/are + working</td><td>He <b>is being</b> rude.</td><td>I <b>am working</b> now.</td><td>现在正在发生</td></tr>
-              <tr><td>现在完成时</td><td>have/has + been；have/has + finished</td><td>I <b>have been</b> busy.</td><td>I <b>have finished</b>.</td><td>到现在已经发生/形成结果</td></tr>
-              <tr><td>现在完成进行时</td><td>have/has + been being；have/has + been working</td><td>He <b>has been being</b> rude. <i>(很少用)</i></td><td>I <b>have been working</b> for two hours.</td><td>从过去持续到现在</td></tr>
-              <tr><td>一般过去时</td><td>was/were；worked</td><td>I <b>was</b> busy.</td><td>I <b>worked</b> yesterday.</td><td>过去发生并结束</td></tr>
-              <tr><td>过去进行时</td><td>was/were + being；was/were + working</td><td>He <b>was being</b> rude.</td><td>I <b>was working</b> at 8.</td><td>过去某时正在发生</td></tr>
-              <tr><td>过去完成时</td><td>had + been；had + finished</td><td>I <b>had been</b> busy.</td><td>I <b>had finished</b> before he came.</td><td>到过去某点之前已经发生</td></tr>
-              <tr><td>过去完成进行时</td><td>had + been being；had + been working</td><td>He <b>had been being</b> rude. <i>(极少用)</i></td><td>I <b>had been working</b> for two hours.</td><td>到过去某点之前一直持续</td></tr>
-              <tr><td>一般将来时</td><td>will + be；will + work</td><td>I <b>will be</b> busy.</td><td>I <b>will work</b> tomorrow.</td><td>将来发生</td></tr>
-              <tr><td>将来进行时</td><td>will + be being；will + be working</td><td>He <b>will be being</b> rude. <i>(很少用)</i></td><td>I <b>will be working</b> at 8.</td><td>将来某时正在发生</td></tr>
-              <tr><td>将来完成时</td><td>will have + been；will have + finished</td><td>I <b>will have been</b> here for four years.</td><td>I <b>will have finished</b> by 8.</td><td>到将来某点已经完成</td></tr>
-              <tr><td>将来完成进行时</td><td>will have + been being；will have + been working</td><td>He <b>will have been being</b> rude. <i>(几乎不用)</i></td><td>I <b>will have been working</b> for two hours by 8.</td><td>到将来某点已经持续一段时间</td></tr>
+              <tr><td>★ 一般现在时</td><td>am/is/are；work/works</td><td>I <b>am</b> busy.</td><td>I <b>work</b> every day.<br><span class="cjk">我每天上班。</span></td><td>every day, usually, often, always, on Mondays</td><td>习惯、事实、状态；时刻表表将来</td></tr>
+              <tr><td>★ 现在进行时</td><td>am/is/are + being；am/is/are + working</td><td>He <b>is being</b> rude.</td><td>I <b>am working</b> now.<br><span class="cjk">我现在在干活。</span></td><td>now, right now, at the moment, Look!, this week</td><td>正在发生、临时状态；已约好的将来</td></tr>
+              <tr><td>★ 现在完成时</td><td>have/has + been；have/has + finished</td><td>I <b>have been</b> busy.</td><td>I <b>have finished</b>.<br><span class="cjk">我做完了。</span></td><td>already, yet, just, ever, never, since, for, so far, recently</td><td>过去发生、和现在有关（结果 / 经历）</td></tr>
+              <tr><td>现在完成进行时</td><td>have/has + been being；have/has + been working</td><td>He <b>has been being</b> rude. <i>(很少用)</i></td><td>I <b>have been working</b> for two hours.<br><span class="cjk">我已经连续干了两个小时。</span></td><td>for two hours, since 8, all day, lately</td><td>从过去持续到现在（可能还在继续）</td></tr>
+              <tr><td>★ 一般过去时</td><td>was/were；worked</td><td>I <b>was</b> busy.</td><td>I <b>worked</b> yesterday.<br><span class="cjk">我昨天上班了。</span></td><td>yesterday, ago, last week, in 2020, when I was a kid</td><td>过去某时发生并结束</td></tr>
+              <tr><td>★ 过去进行时</td><td>was/were + being；was/were + working</td><td>He <b>was being</b> rude.</td><td>I <b>was working</b> at 8.<br><span class="cjk">八点那会儿我正在干活。</span></td><td>at 8 last night, when …, while …</td><td>过去某时正在发生（常作背景）</td></tr>
+              <tr><td>★ 过去完成时</td><td>had + been；had + finished</td><td>I <b>had been</b> busy.</td><td>I <b>had finished</b> before he came.<br><span class="cjk">他来之前我就做完了。</span></td><td>before, by the time + 过去时, already</td><td>过去的过去：到过去某点前已发生</td></tr>
+              <tr><td>过去完成进行时</td><td>had + been being；had + been working</td><td>He <b>had been being</b> rude. <i>(极少用)</i></td><td>I <b>had been working</b> for two hours when he called.<br><span class="cjk">他打电话时，我已经连续干了两个小时。</span></td><td>for … before / when …</td><td>到过去某点之前一直持续</td></tr>
+              <tr><td>★ 一般将来时</td><td>will + be；will + work</td><td>I <b>will be</b> busy.</td><td>I <b>will work</b> tomorrow.<br><span class="cjk">我明天会上班。</span></td><td>tomorrow, next week, soon, in two days</td><td>将来发生（临时决定、预测、承诺）</td></tr>
+              <tr><td>将来进行时</td><td>will + be being；will + be working</td><td>He <b>will be being</b> rude. <i>(很少用)</i></td><td>I <b>will be working</b> at 8.<br><span class="cjk">八点那会儿我会正在干活。</span></td><td>at this time tomorrow, at 8 tonight</td><td>将来某时正在发生</td></tr>
+              <tr><td>将来完成时</td><td>will have + been；will have + finished</td><td>I <b>will have been</b> here for four years.</td><td>I <b>will have finished</b> by 8.<br><span class="cjk">八点前我就会做完。</span></td><td>by 8, by then, by the time + 一般现在</td><td>到将来某点已经完成</td></tr>
+              <tr><td>将来完成进行时</td><td>will have + been being；will have + been working</td><td>He <b>will have been being</b> rude. <i>(几乎不用)</i></td><td>I <b>will have been working</b> for two hours by 8.<br><span class="cjk">到八点我就连续干了两个小时。</span></td><td>for … by …</td><td>到将来某点已经持续一段时间</td></tr>
+              <tr><td>★ 过去将来时</td><td>would + be；would + do；was/were going to + do</td><td>He said he <b>would be</b> late.</td><td>She said she <b>would call</b> me.<br><span class="cjk">她说会给我打电话。</span></td><td>said, told, thought, promised（主句是过去时）</td><td>站在过去某点看将来</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="note">be 动词那一列（is being / has been being 之类）大多是理论上存在但极少实际使用的结构，重点记住"普通动词例句"那一列的用法。 另见 <b>I've been grinding all week.</b> 卡。 另见 <b>at the moment · moment 家族</b> 卡。</p>
+        <div class="tbl-wrap">
+          <table class="tense">
+            <thead>
+              <tr><th>状态（体）</th><th>英文名</th><th>看事情的角度</th><th>例句</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>一般</td><td>simple</td><td>把事情当成一个整体：事实、习惯、一次性发生，不看过程</td><td>I <b>drink</b> coffee.</td></tr>
+              <tr><td>进行</td><td>progressive / continuous</td><td>事情“进行中”：没做完、临时、正在发生</td><td>I'<b>m drinking</b> coffee.</td></tr>
+              <tr><td>完成</td><td>perfect</td><td>站在一个参照点回头看：已经做完、有结果、有经历</td><td>I'<b>ve drunk</b> three coffees today.</td></tr>
+              <tr><td>完成进行</td><td>perfect progressive</td><td>站在参照点回头看：一直在做，持续了多久</td><td>I'<b>ve been drinking</b> coffee all morning.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="ex">
+          <li>I'll call you when I <b class="t">finish</b> the report. <span class="cjk">我写完报告就给你打电话。（将来的事，从句用一般现在：只说“写完”这件事）</span></li>
+          <li>I'll call you when I<b class="t">'ve finished</b> the report. <span class="cjk">等我把报告写完了再给你打电话。（用现在完成：强调“先做完、再打电话”）</span></li>
+          <li>🔧 Don't energise the board until the sparky <b class="t">has signed off</b> the test sheet. <span class="cjk">电工在测试单上签字之前，不要给配电柜通电。（将来要完成的事，用现在完成）</span></li>
+          <li>As soon as you <b class="t">get</b> home, text me. <span class="cjk">你一到家就给我发信息。（不说 ❌ will get）</span></li>
+          <li>By the time you get here, I<b class="t">'ll have left</b>. <span class="cjk">等你到的时候，我已经走了。（主句用将来完成，从句用一般现在）</span></li>
+          <li>The train <b class="t">leaves</b> at 7:15 tomorrow. <span class="cjk">火车明早 7:15 开。（时刻表、日程：一般现在表将来）</span></li>
+          <li>I<b class="t">'m meeting</b> the client on Friday. <span class="cjk">我周五约了客户。（已经约好：现在进行表将来）</span></li>
+          <li>I<b class="t">'ve lost</b> my keys. <span class="cjk">我钥匙丢了。（事情发生在过去，重点是现在：现在没钥匙）</span></li>
+          <li>If I <b class="t">had</b> more time, I'd help you. <span class="cjk">要是我有时间就帮你了。（过去式说现在：表示“不是真的”）</span></li>
+          <li>I <b class="t">was wondering</b> if you could help me. <span class="cjk">不知道你能不能帮我一下。（过去进行说现在：表示客气）</span></li>
+        </ul>
+        <p class="note">⚠️ <b>时间、条件从句里不用 will</b>：when / after / before / as soon as / once / until / by the time / if / unless 引导的从句，就算说的是将来，也用<b>一般现在</b>（只说那件事发生）或<b>现在完成</b>（强调那件事先做完）；will 放在主句里。⚠️ 易混对比：① <b>一般过去 vs 现在完成</b>：I lost my keys yesterday.（讲过去那件事，有具体过去时间）/ I've lost my keys.（重点是现在没钥匙）；现在完成不能和 yesterday、ago、last week、in 2020 连用，不说 ❌ I've lost my keys yesterday。② <b>will vs be going to vs 现在进行</b>：临时决定、预测用 will（I'll get it!）；早就打算好用 be going to（I'm going to buy a ute.）；已经约好时间地点用现在进行（I'm flying to Perth on Monday.）。③ <b>现在完成 vs 现在完成进行</b>：I've painted the fence.（刷完了，看结果）/ I've been painting the fence.（一直在刷，可能还没刷完，看过程，所以身上全是油漆）。be 动词那一列（is being / has been being 之类）大多是理论上存在、实际极少用的结构，重点记“普通动词例句”那一列。🇦🇺 澳洲口语偏英式，Have you eaten yet? / Have you had lunch? 比美式的 Did you eat yet? 常见。另见 have been + doing / adj、would have done、by Friday、unless 卡。 另见 <b>I've been grinding all week.</b> 卡。 另见 <b>at the moment · moment 家族</b> 卡。</p>
       </article>
 
       <article class="card" data-cat="grammar" data-added="2026-09-19">
@@ -15697,6 +15724,7 @@
         <ul class="ex">
           <li>Send it <b class="t">by Friday</b>. / <b class="t">By the end of Friday</b> at the latest.</li>
         </ul>
+        <p class="note"> 另见 英语时态大表 · 12 tenses + 八大时态 · 时间 × 状态 卡。</p>
       </article>
 
       <article class="card" data-cat="grammar" data-added="2026-08-25">
@@ -15755,6 +15783,7 @@
           <li>I won't go <b class="t">unless</b> you come with me. <span class="cjk">除非你跟我一起去，不然我不去。</span></li>
           <li><b class="t">Unless</b> something changes, we'll miss the deadline. <span class="cjk">除非有什么变化，不然我们会错过截止日期。</span></li>
         </ul>
+        <p class="note"> 另见 英语时态大表 · 12 tenses + 八大时态 · 时间 × 状态 卡。</p>
       </article>
 
     </div>
